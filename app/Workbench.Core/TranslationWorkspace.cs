@@ -132,6 +132,49 @@ public sealed partial class TranslationWorkspace
                 .GroupBy(TranslationGroups.ContentKey)
                 .Where(g => g.Select(x => x.Translation).Distinct().Count() == 1 && g.All(x => ValidationRules.Check(x).Count == 0))
                 .ToDictionary(g => g.Key, g => g.First().Translation);
+            // Only reuse a numeric template for a countdown or deadline field where a prior
+            // translation in that category demonstrates exactly this wording.
+            // Keep ambiguous patterns, unknown fields and changed identities in review.
+            UiTextFormatPattern[]? timers = null;
+            var evidence = new Dictionary<(string Category,string Field,UiTextFormatPattern Pattern),bool>();
+            bool ReuseTimer(TranslationEntry next)
+            {
+                timers ??= StaticUiCatalog.Read(Root).Where(row => row.Template)
+                    .Select(row => new UiTextFormatPattern(row.Source,row.Translation)).ToArray();
+                string? translation = null;
+                foreach (var pattern in timers)
+                {
+                    if (!pattern.TryTranslate(next.Source,out var result)) continue;
+                    var key = (next.Category,next.Field,pattern);
+                    if (!evidence.TryGetValue(key, out var safe))
+                    {
+                        foreach (var previous in entries.Values)
+                        {
+                            if (previous.Category != next.Category || previous.Field != next.Field ||
+                                !TranslationGroups.IsReady(previous) || !pattern.TryTranslate(previous.Source,out var expected)) continue;
+                            safe = previous.Translation == expected && ValidationRules.Check(previous).Count == 0;
+                            if (!safe) break;
+                        }
+                        evidence[key] = safe;
+                    }
+                    if (!safe || translation != null && translation != result) return false;
+                    translation = result;
+                }
+                if (translation == null) return false;
+                next.Translation = translation;
+                if (ValidationRules.Check(next).Count == 0) return true;
+                next.Translation = "";
+                return false;
+            }
+            RewardNames? names = null;
+            MainQuestNames? quests = null;
+            HomeNames? home = null;
+            // An import may change a source row after a dependent title.
+            // Invalidate the old evidence regardless of line order.
+            HashSet<string>? changedKeys = null;
+            HashSet<string> Changes() => changedKeys ??= captured
+                .Where(x => entries.TryGetValue(x.Key.Key,out var stored) && stored.SourceHash != x.Row.SourceHash)
+                .Select(x => x.Key.Key).ToHashSet(StringComparer.Ordinal);
             int added = 0, changed = 0, reused = 0, conflicts = 0;
             foreach (var group in captured.GroupBy(x => x.Key.Key))
             {
@@ -155,8 +198,25 @@ public sealed partial class TranslationWorkspace
                     else added++;
                     if (variants.Length > 1) { next.Status = "conflict"; conflicts++; }
                     else if (next.Protected) next.Status = "excluded";
+                    else if (old == null && RewardNames.Applies(next))
+                    {
+                        if ((names ??= new RewardNames(entries.Values)).TryReuse(next))
+                        { next.Status = "translated"; reused++; }
+                    }
+                    else if (old == null && MainQuestNames.Applies(next))
+                    {
+                        if ((quests ??= new MainQuestNames(entries.Values,Changes())).TryReuse(next))
+                        { next.Status = "translated"; reused++; }
+                    }
+                    else if (old == null && HomeNames.Applies(next))
+                    {
+                        if ((home ??= new HomeNames(entries.Values,Changes())).TryReuse(next))
+                        { next.Status = "translated"; reused++; }
+                    }
                     else if (old == null && reusable.TryGetValue(TranslationGroups.ContentKey(next), out var reusedText))
                     { next.Translation = reusedText; next.Status = "translated"; reused++; }
+                    else if (old == null && next.Field is "limit_date_text" or "limit_time" or "end_date_text" && ReuseTimer(next))
+                    { next.Status = "translated"; reused++; }
                     working[identity] = next;
                 }
             }
@@ -187,16 +247,28 @@ public sealed partial class TranslationWorkspace
             var eligible = entries.Values.Where(x => x.Status is "translated" or "reviewed" or "verified")
                 .Where(x => !string.IsNullOrWhiteSpace(x.Translation)).OrderBy(x => x.Key, StringComparer.Ordinal).ToArray();
             var staticUi = StaticUiCatalog.Read(Root);
+            var articles = HandbookCatalog.Read(Root,staticUi);
             var issues = eligible.Concat(staticUi.Select(x => x.ForValidation())).SelectMany(ValidationRules.Check).ToList();
             if (issues.Any(x => x.Fatal)) throw new InvalidDataException($"编译被 {issues.Count(x => x.Fatal)} 个结构错误阻止：{issues.First(x => x.Fatal).Key}");
             if (eligible.Length + staticUi.Count == 0) throw new InvalidDataException("没有可发布的译文。");
             var runtime = eligible.Select(x => new RuntimeRow { Key = x.Key, SourceHash = x.SourceHash, Translation = x.Translation })
-                .Concat(staticUi.Select(x => x.Runtime())).OrderBy(x => x.Key, StringComparer.Ordinal).ToArray();
+                .Concat(staticUi.Select(x => x.Runtime())).Concat(articles).OrderBy(x => x.Key, StringComparer.Ordinal).ToArray();
             var text = string.Join(Environment.NewLine, runtime.Select(JsonData.Write)) + Environment.NewLine;
             AtomicData.Write(path, text);
-            RuntimeAsset.Load(path);
+            var loaded = RuntimeAsset.Load(path);
+            issues.AddRange(StaticUiCatalog.CheckCoverage(staticUi,eligible,loaded));
             AtomicData.Write(Path.Combine(Path.GetDirectoryName(Path.GetFullPath(path))!, "validation.json"), JsonData.Write(issues));
-            return new(path, runtime.Length, issues);
+            // The pattern limit, range delimiter and source-qualified episode identities changed
+            // in 1.8.0. Derive the requirement from this compilation, not from
+            // a second read of the possibly edited workspace.
+            var extendedTemplates = staticUi.Count(x => x.Template) > 64 || staticUi.Any(x => x.Template &&
+                (x.Source.Contains("}～{", StringComparison.Ordinal) || x.Source.Contains("}~{", StringComparison.Ordinal)));
+            var variants = eligible.Any(x => x.Identity.ContainsKey("source_hash") &&
+                x.Field is "scenario_name" or "scenario_no" or "unlock_condition_text" or "banner_text" or "bonus_name" or "tab_name");
+            return new(path, runtime.Length, issues)
+            {
+                MinimumPluginVersion = extendedTemplates || variants || staticUi.Any(x=>x.Handbook) ? "1.8.0" : staticUi.Count > 0 ? "1.4.6" : "1.4.3"
+            };
         }
     }
 
@@ -207,7 +279,7 @@ public sealed partial class TranslationWorkspace
         var directory = Path.Combine(Root, ".local/packages", version);
         var result = Compile(Path.Combine(directory, "ui_translations.jsonl"));
         using var stream = File.OpenRead(result.AssetPath);
-        var manifest = new TranslationManifest { Version = version, MinimumPluginVersion = StaticUiCatalog.Read(Root).Count > 0 ? "1.4.6" : "1.4.3", Size = stream.Length, Entries = result.Entries,
+        var manifest = new TranslationManifest { Version = version, MinimumPluginVersion = result.MinimumPluginVersion, Size = stream.Length, Entries = result.Entries,
             Sha256 = Convert.ToHexString(SHA256.HashData(stream)).ToLowerInvariant(),
             DownloadUrl = $"https://github.com/{repository}/releases/download/translations-{version}/ui_translations.jsonl" };
         AtomicData.Write(Path.Combine(directory, "manifest.json"), JsonData.Write(manifest));
@@ -241,7 +313,8 @@ public sealed partial class TranslationWorkspace
     }
     private IEnumerable<string> DataFiles() => (File.Exists(SourcePath) ? new[] { SourcePath } : [])
         .Concat(Directory.Exists(CategoryDirectory) ? Directory.EnumerateFiles(CategoryDirectory, "*.jsonl") : [])
-        .Concat(File.Exists(Path.Combine(Root, StaticUiCatalog.RelativePath)) ? new[] { Path.Combine(Root, StaticUiCatalog.RelativePath) } : []);
+        .Concat(new[] { StaticUiCatalog.RelativePath, StaticUiCatalog.HandbookPath, HandbookCatalog.RelativePath }
+            .Select(x=>Path.Combine(Root,x)).Where(File.Exists));
     private void RememberFiles() => fingerprints = DataFiles().ToDictionary(x => x, x => { var f = new FileInfo(x); return (f.Length, f.LastWriteTimeUtc); });
     private void EnsureUnchanged()
     {

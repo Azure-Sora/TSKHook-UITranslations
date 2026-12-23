@@ -1,11 +1,19 @@
 # 翻译工作台使用说明
 
+## 只想改自己看到的字
+
+安装 TSKHook-Plus 1.8.0，进入游戏后按 F1，在 Updates 中打开“本地预览模式”。运行 `TSKHook-UITranslations.exe --labels "游戏根目录"` 可直接打开“本地修词”，无需克隆仓库、配置模型或登录。常规工作台的“预览与发布”也有相同入口。
+
+添加一行，左边填当前屏幕上的完整文字，右边填想要的写法。按 Ctrl+S 保存，通常下次两秒检查后生效。需要时按游戏内 F10，缓存了旧数据的页面要重新打开。删除对应行并保存即可恢复。个人词表保存在游戏 `BepInEx/plugins/TSKHook/ui_labels.json`，不会进入公共包。
+
+只支持单行纯文本。原文须含中文或日文，每格最多 512 字，整份文件最多 256 KiB。数字、符号和顺序必须保持一致。不会连锁替换，也不改游戏数据、控制标识、图片里的字和富文本。旧窗口检测到文件已被其他程序改动时，请重新打开再编辑。
+
 ## 首次运行
 
 1. 将翻译仓库克隆到本机：`git clone --recurse-submodules https://github.com/Azure-Sora/TSKHook-UITranslations.git`。
 2. 解压 Windows 工作台，运行 `TSKHook-UITranslations.exe`。自包含发行包无需另装 .NET。
 3. 在“模型与路径”选择刚克隆的仓库根目录和游戏根目录。捕获目录通常为 `游戏/BepInEx/plugins/TSKHook/ui_capture`。
-4. 填写兼容 Chat Completions 的完整模型地址、模型名、API Key、每批数量、并发数和输出 token 上限，然后“保存设置并加载”。接口地址可使用 HTTPS；本机模型允许 loopback HTTP。
+4. 如需模型翻译，填写兼容 Chat Completions 的完整模型地址、模型名、API Key、每批数量、并发数和输出 token 上限，然后“保存设置并加载”。接口地址可使用 HTTPS，本机模型允许 loopback HTTP。手动审校和安装现有资源无需模型。
 
 模型 API Key 与 GitHub Token 使用 Windows DPAPI 加密，存在当前账户的 `%LOCALAPPDATA%/TSKHook-UITranslations/credentials.bin`；路径及非秘密配置存在旁边的 `settings.json`。不要共享这个目录。GitHub Token 只用于发布，不需要提供给玩家。
 
@@ -39,11 +47,27 @@
 
 “复用已有译文”也识别楼层：至少两个不同楼层已有结构合格且归一后完全一致的译文时，可直接填充同系列其他待办；不同模板、人工译文分歧均不强行覆盖。
 
-当前仅启用上述塔层名称规则，不替换任意数字，不对技能伤害、日期、金额、多数字句子做类推。不同塔名、字段、审校状态分组保留；取消合并可以逐位置编辑或实机确认。
+塔层模板只对塔层名生效。不同塔名、字段、审校状态分组保留，取消合并可以逐位置编辑或实机确认。
+
+主线地图、关卡和解锁条件在导入或“复用已有译文”时也会查找已有译文。工作台从主线和装备掉落列表核对任务编号、关卡编号、难度和日文地名。至少两个不同关卡的地名译法一致时，才为这张地图补齐新的位置。解锁条件中引用的每个关卡都要有对应译文，保留原来的前导空格和换行。改名、编号错位或译名冲突的行留待人工确认。该规则不处理技能数值和商品价格。
+
+首页轮换星骑士时，角色名和卡面称号分别从星骑士词库复用。只有原文、字段一致且已有译法全部相同才会自动填入。人名和卡面称号不会互相套用。
 
 “编译并检查”产生 `.local/packages/<版本>/` 中的 JSONL、manifest 和完整校验报告。编译器使用主文件的 key/sourceHash，分类文件负责 translation/status；标签和占位符错误会阻止编译。new/stale/conflict/needs_review/excluded 不发布。
 
-“安装到本机预览”将包原子写入游戏 `BepInEx/plugins/TSKHook/ui_preview.jsonl`。在游戏 F1 设置中开启“本地预览模式”后，插件每两秒检查文件变化，期间暂停公共翻译更新。已经打开的界面可能需要重新进入。此按钮不替换 DLL，也不修改正式远程包。
+### 安装本机预览（0.6.0）
+
+主线、巡逻、联合演习中的关卡名与地图名，以及任务名和兑换商品名，在当前列表能唯一还原原文时可以原地更新。这种情况下本地修词也能直接用日文原文。其他缓存数据如未变化，重新打开对应页面即可。
+
+“预览与发布”中的三个安装按钮彼此独立。下列文件均在游戏的 `BepInEx/plugins/TSKHook/` 下。安装只改预览文件，保留插件、用户设置和正式包。
+
+| 操作 | 目标 | 生效范围 |
+| --- | --- | --- |
+| 安装文字预览 | `ui_preview.jsonl` | 结构化译文、固定标签、模板与帮助 |
+| 安装图片预览 | `ui_images_preview/manifest.json` 及其引用文件 | 先校验图片，再切换清单。新旧版本可能并存，勿按文件名自行删图 |
+| 安装剧情人名 | `story_preview/names.json` | 用工作目录的 `TskNames.json` 覆盖人名预览，保留个人章节文件 |
+
+开启预览期间会暂停公共文字包和图片包更新，社区剧情词典仍独立刷新。战斗中暂缓应用整包。个人章节可另存成 `story_preview/<章节标识小写>.json`，内容为原文到中文的 JSON 对象。F10 会重读资源，也可能尝试更新社区词典。已解析的剧情需要重新打开。导出中文手册只生成可离线打开的 HTML 文件。
 
 ## 发布
 
@@ -67,10 +91,16 @@
 dotnet run --project app/Workbench
 dotnet run --project tools/CompileUiTranslations -- path/to/ui_texts_v2.jsonl .
 dotnet run --project tools/CompileUiRuntime -- . .local/compiled/ui_translations.jsonl
+dotnet run --project tools/CompileUiTranslations -- --check-identities .
+dotnet run --project tools/CompileUiRuntime -- --preview-images . "游戏根目录"
+dotnet run --project tools/CompileUiRuntime -- --preview-names . "游戏根目录"
+dotnet run --project tools/CompileUiRuntime -- --export-handbook . .local/handbook.html
 dotnet run --project tools/BuildPackage -- 2026.10.13.1 . Azure-Sora/TSKHook-UITranslations
 dotnet run --project tests/WorkbenchTests -c Release -- .
 ./scripts/Build-Workbench.ps1
 ```
+
+旧捕获中相同编号可能对应不同活动章节或解锁说明。先用 `--check-identities` 查看可迁移数量。确认后运行 `dotnet run --project tools/CompileUiTranslations -- --repair-identities .`，它会先备份再更新工作文件。重复运行检查应无新增迁移。名称复用只采用能够核实的装备或商品身份，冲突留待人工处理。
 
 `tools/BuildPackage` 的 `--publish` 开关用于显式命令行发布，凭据从进程环境变量 `TSKHOOK_GITHUB_TOKEN` 读取。普通使用建议直接操作工作台。
 

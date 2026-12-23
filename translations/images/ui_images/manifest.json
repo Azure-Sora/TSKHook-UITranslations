@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2026.10.14.3",
+  "version": "2026.12.23.14",
   "sprites": [
     {
       "sprite": "btn_beginner_mission",
@@ -24,7 +24,7 @@
       "width": 196,
       "height": 64,
       "sha256": "23040b1163e721771b72f2b3fc9efc851cd9d902f4ba85c7a82c8666cfe163cf",
-      "sourceRgbaSha256": "22e906317daa43604fdac7bc7433a1b4e62a2020f37365a0cbe5e0073c7be148"
+      "sourceRgbaSha256": "a9074c5a276146546e41f4092b173e545aa5f8910e6e9c40314a1909f761f7ed"
     },
     {
       "sprite": "btn_enhance_on",
@@ -32,7 +32,7 @@
       "width": 196,
       "height": 64,
       "sha256": "6cb78b168a37b488c3618683371eb38e94e6250628f448c1c6cf7927d080dfb1",
-      "sourceRgbaSha256": "04d52f4f7eb99b475c9e460156143337995d771623d84885c38c48ff3e90fd67"
+      "sourceRgbaSha256": "e0abde0d44b8a7a560a3f9050b3662596cfa7240e60c20d4c2825dc2d3cf02ea"
     },
     {
       "sprite": "btn_exchange",
@@ -40,7 +40,7 @@
       "width": 48,
       "height": 28,
       "sha256": "15b5b324c8f4972ca25aaccbebc5ce0f5e9c0183d42752e9248c953667f74826",
-      "sourceRgbaSha256": "869f752205f6d4b42c1f46fc3e25c590995c6c74aac81a8b611898396635da3e"
+      "sourceRgbaSha256": "5749fb3c820017eee2977727e3b2da7ec394560fb96c39743c092c2973c06900"
     },
     {
       "sprite": "btn_exchange_event_0001",
@@ -95,7 +95,7 @@
       "file": "btn_exchange_shop_2009.png",
       "width": 240,
       "height": 90,
-      "sha256": "332c912abd31f4e8e060c8ff01e72361c50df46d860f7b52fef8320fbedf60c8",
+      "sha256": "60caa77e11dc6fc83de854bfc737ca6ce02b19f59b37a3fe3effa151add897a2",
       "sourceRgbaSha256": "9430f2d55eb513f11d3d8cccccebed4ff64216ebe23bd89e61d6b16ecd504d85"
     },
     {
@@ -104,7 +104,7 @@
       "width": 196,
       "height": 64,
       "sha256": "38cc34d7095936e6ade28a7292bcd5afe8f66cf99ad0cc15ce70bcfac1f56ee8",
-      "sourceRgbaSha256": "911c1a49b715b0e67ad2dda530a9239cd6943fa7013b1e2af5323fba51a45fc9"
+      "sourceRgbaSha256": "738b114c79bb6f63790d45b47bef2532dcd01a46b21e479facbc389a70ceb1a0"
     },
     {
       "sprite": "btn_gacha_on",
@@ -112,7 +112,7 @@
       "width": 196,
       "height": 64,
       "sha256": "ff832d6efc47f13d1dc00b485647360b85c08813c7d530b621639c19f78d2f8b",
-      "sourceRgbaSha256": "687b67656afee40817b9212f4f09011eaf1283c476e14f4763089dc02346c9a6"
+      "sourceRgbaSha256": "51e3a60fce0b35b42d699e30a4482de7eeb2ff6f7b26f96d25a304485a831778"
     },
     {
       "sprite": "btn_home",
@@ -120,7 +120,7 @@
       "width": 196,
       "height": 64,
       "sha256": "35dde779214c781310da379daeb854adeda2ffe082d63c579b10ee3d13893603",
-      "sourceRgbaSha256": "345d345deae37e7c86195139fd296baed74a1caa3c09b18a788143129601e3a5"
+      "sourceRgbaSha256": "8c5c2c2b83c37319f113289bff34b563cb01f964c5d57eecda26cac8efe53839"
     },
     {
       "sprite": "btn_home_on",
@@ -128,7 +128,7 @@
       "width": 196,
       "height": 64,
       "sha256": "41db4eb20b9ad7a09f49466988237ee54c8bc28762617737b314724fac949824",
-      "sourceRgbaSha256": "08eb9994fa903cb1a772062203f87d348a49cd7ab948ca1a46b0ab972d09fddf"
+      "sourceRgbaSha256": "53545f03890e36d3db8184ec12ec97b062cfa60692737c4465d1c8931c8f9335"
     },
     {
       "sprite": "btn_information",
@@ -160,7 +160,7 @@
       "width": 196,
       "height": 64,
       "sha256": "4976c16423a5e5a9b818514558ff695ff360873b65cb4a6df3e74a6ca0ade885",
-      "sourceRgbaSha256": "58404444b83862475507e96a8e58976ff982a30a38aec508663d13cac352c29d"
+      "sourceRgbaSha256": "3b22eb078785b2c8f99fbd9a8dc9cfd9c1a07d65f6ad6bb5c0e5171c569b231b"
     },
     {
       "sprite": "btn_quest_on",
@@ -207,7 +207,7 @@
       "file": "btn_quest_plate_upper limit.png",
       "width": 660,
       "height": 133,
-      "sha256": "e6193a4bd99d1bceb8e178a7cd0ed32b5b477e2a6438957cb053f987bea200d6",
+      "sha256": "f6b090b3e33e5eddd3940e0fa9594ddd581783fb86d9a9fd13aeaca0dc9a20a6",
       "sourceRgbaSha256": "fda08c9c70c24438ffac9cfb7f4a861e96520457f3c20ede4ffaa489ad123bdf"
     },
     {
@@ -224,7 +224,7 @@
       "width": 196,
       "height": 64,
       "sha256": "d2009858ce3da01b9f5358de0ed991a4859fa33d477e9d15620ffa6a6b716962",
-      "sourceRgbaSha256": "56b858e24f59c0dd5f7c231c7301792400731e0d0616d71d897c0e272d4700cb"
+      "sourceRgbaSha256": "df98b96df4c3268beec4b2941bbf25060abf9beabf727499874ad102c04e3f6c"
     },
     {
       "sprite": "btn_shop_on",
@@ -232,7 +232,7 @@
       "width": 196,
       "height": 64,
       "sha256": "5eb3fb9a8ac7303d725871e24d971fe0c5cb69d219d82a94b421282da6f6d5aa",
-      "sourceRgbaSha256": "160022d361b4e2a9308c00c7b9dbe2a20905083d17eefec76207f6613e9eac51"
+      "sourceRgbaSha256": "30a6fc17722ea940568bb995109a82145211ed92afceb269b54c67b871995552"
     },
     {
       "sprite": "btn_stampcard",
@@ -240,7 +240,7 @@
       "width": 117,
       "height": 94,
       "sha256": "dcb7bb928c6fc678ceb0e7e11662868c1cc8134927e06ac10ae0400967924f25",
-      "sourceRgbaSha256": "18e54fa7f7c3d2f4fbaa2264f8415964cfe5e60ad2a2577c526fa7f8a68e2e12"
+      "sourceRgbaSha256": "fe04db0daa27b172b4ef4eb447506bf519596c10b5c5d37002e9500502861bc7"
     },
     {
       "sprite": "btn_story",
@@ -248,7 +248,7 @@
       "width": 196,
       "height": 64,
       "sha256": "13a1ac98bcc285497166ace5c47c667e082e0ce114a35199dfd67e24f1bb7a8e",
-      "sourceRgbaSha256": "1a52064b7297c6b624a43405eacbf19fa350f1bb40d342d3b2c6d8048c0bed17"
+      "sourceRgbaSha256": "9987c46f26c12e222c4c887928a90e3e7bc54d582f6673610d799e6743bfe359"
     },
     {
       "sprite": "btn_story_on",
@@ -256,7 +256,7 @@
       "width": 196,
       "height": 64,
       "sha256": "922db0d2c43f382b24d5829d922bb0c33a99ecc36998b888cbfeb42e605964d8",
-      "sourceRgbaSha256": "923b403e97a43adfc947cf6ffbfb48fd8621b6784a04a1d82eb7643f9b92d6a1"
+      "sourceRgbaSha256": "f55114fe37d8386395c3209bc3a7c111cb384e3bb2243824c68d9fb2979f1921"
     },
     {
       "sprite": "filter_off",
@@ -264,7 +264,7 @@
       "width": 56,
       "height": 27,
       "sha256": "d41c1e84d6860d6fe49001aad5f845affa18ff477c5b87550c1ee961a8b31870",
-      "sourceRgbaSha256": "0e9671e2dd42bd567f0ab6abedcc4041bf248a10a1535c7e9d3343851405065b"
+      "sourceRgbaSha256": "471e458858dfa7a5b80cdcd42531ba7a95474998f4f2290c567268fa1d2b2ea8"
     },
     {
       "sprite": "filter_on",
@@ -272,7 +272,7 @@
       "width": 56,
       "height": 27,
       "sha256": "98b4d68963410b09f5df46456e5e11b3fa251a1628939ff3a8ac207718f7c442",
-      "sourceRgbaSha256": "14ba17bdd3b8e0a8a0ff124fcbaef5e0f394aa4e39be7d79f5450c2f2357bcbe"
+      "sourceRgbaSha256": "c0c19410d2dff49f9011001d222edb962ca25f277b38c579aec030e6db7546b2"
     },
     {
       "sprite": "free_gacha",
@@ -296,7 +296,7 @@
       "width": 76,
       "height": 72,
       "sha256": "17c66afaadf84e5fd5692e092c5d5d67ec796f7019491bb73ac5cbdcd39b7df1",
-      "sourceRgbaSha256": "7b5e2e45732090de7fd649127213b5b5f15885f6323b14288f5299b4bd8eae38"
+      "sourceRgbaSha256": "491338a0a121a23cf791a392734014d67477e81269186b94b765116acfc4086d"
     },
     {
       "sprite": "m_gacha_0002",
@@ -329,6 +329,254 @@
       "height": 90,
       "sha256": "69de77c9258da0c863f0b701cce04979eb9ab7597e9bc443067ea2f238066e31",
       "sourceRgbaSha256": "a7509c0dd7192e1b84c7fc2492e76ddffd74aec1d1797710724e894f69a2c84f"
+    },
+    {
+      "sprite": "icon_recommendation",
+      "file": "icon_recommendation.png",
+      "width": 108,
+      "height": 84,
+      "sha256": "c0e80c4d8f16f73011072cf496f63027396fbe42cec960b506f5db1628095f1e",
+      "sourceRgbaSha256": "07cdce0e4f909356fdf06fd824b5541b7e097cba715e1cb3f74ecd64e93c1731"
+    },
+    {
+      "sprite": "btn_exchange_shop_2007",
+      "file": "btn_exchange_shop_2007.png",
+      "width": 240,
+      "height": 90,
+      "sha256": "b84f203998b1e262f4e7a846b825b10fbbbcbb105efed514a5eebdbecbb5eac4",
+      "sourceRgbaSha256": "d18d4cdd18cd3ab0b66efa884b58e7c8c68cf31babd429ef2397dbc7021aea87"
+    },
+    {
+      "sprite": "btn_exchange_shop_2011",
+      "file": "btn_exchange_shop_2011.png",
+      "width": 240,
+      "height": 90,
+      "sha256": "8f9c55171a882d70e4aca466bdeb8cc34bda32cc58e4c78efe3f19b33aa7002a",
+      "sourceRgbaSha256": "5de3e076e601f07e427f119eb1fb1f0f0b22ec6652c129151cc7f7d247b32de7"
+    },
+    {
+      "sprite": "btn_exchange_shop_2010",
+      "file": "btn_exchange_shop_2010.png",
+      "width": 240,
+      "height": 90,
+      "sha256": "6798732f893303d28155f35a296ff8566af08284b3259d554b0dc83eda7e1f64",
+      "sourceRgbaSha256": "833a82fe3a76b9c3fc00993f689282d224a40bd1465d703544678106d0e98eca"
+    },
+    {
+      "sprite": "btn_common_exchange_gacha_0021",
+      "file": "btn_common_exchange_gacha_0021.png",
+      "width": 240,
+      "height": 90,
+      "sha256": "9bf0a6ded21d8fd6844258776468e3d3b7af6127aaa372d332de29e35477e315",
+      "sourceRgbaSha256": "02a166534a3e9b01d0080740c7249f6646276f396fd41cbdbfdae5dd5e0fbb7e"
+    },
+    {
+      "sprite": "btn_common_exchange_gacha_0027",
+      "file": "btn_common_exchange_gacha_0027.png",
+      "width": 240,
+      "height": 90,
+      "sha256": "befac5604cbddf74c78335a8f13f9d471a18253b231284e4b495d0c3fd29f9d9",
+      "sourceRgbaSha256": "86fb2fb87a033fc808a74aa39e63aa4354f847e4b3c8c7e43c3e31de13b4111a"
+    },
+    {
+      "sprite": "btn_exchange_gacha_0018",
+      "file": "btn_exchange_gacha_0018.png",
+      "width": 240,
+      "height": 90,
+      "sha256": "e45f9350047c75456571a21c2390e71245209ea4a3bed236a7e09e5a1c275ff2",
+      "sourceRgbaSha256": "f6611c6683fb43198adafc0255099c5f2bba43d9e71c2b87f94e619abd5ae007"
+    },
+    {
+      "sprite": "btn_exchange_gacha_0019",
+      "file": "btn_exchange_gacha_0019.png",
+      "width": 240,
+      "height": 90,
+      "sha256": "3f248acda76716797d475d43ef27aa703614a13a5a32cd6e3907bd27728f417c",
+      "sourceRgbaSha256": "991733215813187e4160aca32b6fe47ed35d09e528d603a3e94a6a2614822aa4"
+    },
+    {
+      "sprite": "btn_exchange_gacha_0020",
+      "file": "btn_exchange_gacha_0020.png",
+      "width": 240,
+      "height": 90,
+      "sha256": "81f996cbdef5847311aaa3e6315bfd47a0d62a80812b077fd8d154c4c9594dee",
+      "sourceRgbaSha256": "233d43886aa7c9a5607c7571d88d48e5013821888dc48afaeb0c33e2e6382a7e"
+    },
+    {
+      "sprite": "recommended_window",
+      "file": "recommended_window.png",
+      "width": 431,
+      "height": 272,
+      "sha256": "f7b744cba1ceb04a6b3ecf37008c4009a4834e55db93ffc4c9e395dc63792457",
+      "sourceRgbaSha256": "ba37c03535482d67c14c9ae4ee4b8b31c56a172cd97046a3a021b268687a0f12"
+    },
+    {
+      "sprite": "page_bg_0002_logo",
+      "file": "page_bg_0002_logo.png",
+      "width": 534,
+      "height": 246,
+      "sha256": "0611f8f9b39b7351e7c656dffb13ca6bdf5299da8cb389ced72617a8443fcf14",
+      "sourceRgbaSha256": "eec6f0902e7d17b6b22c760b36d363f824f12dc51be687c6e69a1173c0fa34f7"
+    },
+    {
+      "sprite": "page_bg_0003_logo",
+      "file": "page_bg_0003_logo.png",
+      "width": 534,
+      "height": 246,
+      "sha256": "318318cdf8aaa325fc7ed10893d1cb5a88f433c0140de415978fa5af09966329",
+      "sourceRgbaSha256": "75c4bce0d1842e455e3a47127589b2aaea00887e654fd7f7c3833d8493a6675f"
+    },
+    {
+      "sprite": "page_bg_0005_logo",
+      "file": "page_bg_0005_logo.png",
+      "width": 534,
+      "height": 246,
+      "sha256": "06c7df47f0d52ed4b56a376de872bff590cf42dcbb3b9ec9ec6891dda22aac66",
+      "sourceRgbaSha256": "92d475dce58a0d2bbceaf83cd0e63e3b16a16d9e6af3719f0b891dd18bfa57ad"
+    },
+    {
+      "sprite": "page_bg_0059_logo",
+      "file": "page_bg_0059_logo.png",
+      "width": 600,
+      "height": 250,
+      "sha256": "7121a05c6adaa8284bf9b072e5e3e5cfa3e929cfb46c30259d677c5cbc4d86d1",
+      "sourceRgbaSha256": "ae75cd00f82a8d14d439cbe3fc0fa88d3b2691d05616ab3904d8056083a3becd"
+    },
+    {
+      "sprite": "page_bg_0355_logo",
+      "file": "page_bg_0355_logo.png",
+      "width": 534,
+      "height": 246,
+      "sha256": "e7ba56f66712916e857ac42bcdc1d645361cde8366f86ebe8f09b19391d0b3b0",
+      "sourceRgbaSha256": "e147473a6688f0a008ecda46d278ca5368359097dce4ff780fd78fc108d33faa"
+    },
+    {
+      "sprite": "page_bg_0356_logo",
+      "file": "page_bg_0356_logo.png",
+      "width": 534,
+      "height": 246,
+      "sha256": "e27cb2759b3155b71bf5ea4268f15ed3ae3e6be3b833dbff5a8fccf3a4bcf91a",
+      "sourceRgbaSha256": "bea1989a058eb6c55244822cf63fb2ac0b7422cf7bfec90135a7226a111817c4"
+    },
+    {
+      "sprite": "page_bg_0357_logo",
+      "file": "page_bg_0357_logo.png",
+      "width": 534,
+      "height": 246,
+      "sha256": "205075148ab22996c39ca6e2ad63ebbe9d106afac94ba4f7692400483e206f37",
+      "sourceRgbaSha256": "5f3db899ac54f5c7b7481cffb6015b10de0187d77679223bf58f96caf10f6f4b"
+    },
+    {
+      "sprite": "page_bg_0358_logo",
+      "file": "page_bg_0358_logo.png",
+      "width": 534,
+      "height": 246,
+      "sha256": "244b163cab6a203c7f71b8fa49ae703b88f32691d030a0e2370c8ac72fd54f1f",
+      "sourceRgbaSha256": "8b1937e1882c9b17ba7baafbbd08f211f0dabe1733dcf323dad1b26735bb91e7"
+    },
+    {
+      "sprite": "page_common_bg_0021_logo",
+      "file": "page_common_bg_0021_logo.png",
+      "width": 534,
+      "height": 246,
+      "sha256": "358e610477f51468c79e6d4f7bad4ac3b6c478b49e44cf702ae3a2c0bdb2c672",
+      "sourceRgbaSha256": "d976c16bc616a56e93e8f9c9bd92921c41ffb0765edf165f18929715154f06ab"
+    },
+    {
+      "sprite": "btn_pickup_ticket_0036033",
+      "file": "btn_pickup_ticket_0036033.png",
+      "width": 132,
+      "height": 108,
+      "sha256": "5191cde6cc45f83f31cf0ffcd75641d8a618d46271b69edde067c5be01487446",
+      "sourceRgbaSha256": "2a30a3a1f09829a3109d4bd4686631f479f0189c8fd6ddeec0f37f9cffc8b68c"
+    },
+    {
+      "sprite": "btn_pickup_ticket_0036028",
+      "file": "btn_pickup_ticket_0036028.png",
+      "width": 132,
+      "height": 108,
+      "sha256": "84e8a870ca3ecc65a6a01b8c3629b2d00453e265a80c6eab137994591df7d58a",
+      "sourceRgbaSha256": "be433c4b02b83a6ed233582cca6be4b6979a2783c38e6fd4a4fba61d58c2106d"
+    },
+    {
+      "sprite": "item_0099001",
+      "file": "item_0099001.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "c46317fa67b3498136cdb963fb5747a4312fb3fe34a79b785f8eb38759214cce",
+      "sourceRgbaSha256": "b61a8ebbf2ec8c831e9d55e6945ebcfc78c47d47f5042606d57810f23b81f05f"
+    },
+    {
+      "sprite": "gacha_special_favor",
+      "file": "gacha_special_favor.png",
+      "width": 372,
+      "height": 115,
+      "sha256": "fdd6895d5fc33bc28689fb18969a3af5592247f4711931e540a3f508a51f08d4",
+      "sourceRgbaSha256": "234aa268f310271e26a09227d6688c05d8a1c8e49a4d4c79a7c5a7d627c95e40"
+    },
+    {
+      "sprite": "btn_quest_plate_skip_A",
+      "file": "btn_quest_plate_skip_A.png",
+      "width": 660,
+      "height": 133,
+      "sha256": "53c7c51efdbbf1abc612e72bcf3ece372e0cf5b71b1e8995f8decc302e49e19c",
+      "sourceRgbaSha256": "8002ae0763cd61ff49456088ce778a7ca571addcb3d9690dd1ff2621fafb4cf4"
+    },
+    {
+      "sprite": "btn_quest_plate_exp_point",
+      "file": "btn_quest_plate_exp_point.png",
+      "width": 660,
+      "height": 133,
+      "sha256": "4b62638ae97f9a9d37800193a1e04367ca759b6fd4573b23b75c15306c774203",
+      "sourceRgbaSha256": "80915d49266902f01011c1cd019243ea956d80a0ec62feeaded757d6c057cbc7"
+    },
+    {
+      "sprite": "btn_quest_plate_tellus",
+      "file": "btn_quest_plate_tellus.png",
+      "width": 660,
+      "height": 133,
+      "sha256": "ab626afda9ef87afd58f3ba7158455adb6e5f4e627a0cc2e1437c6da0bbc3dda",
+      "sourceRgbaSha256": "5370c3ce3492f4595cbed4aef8f75cd5b91a2c13f920075b071e774ab962f6cd"
+    },
+    {
+      "sprite": "btn_quest_plate_upper limit_darkness",
+      "file": "btn_quest_plate_upper limit_darkness.png",
+      "width": 660,
+      "height": 133,
+      "sha256": "117518b7afee676cbe66ccc8f8dc4159665b7aab4b630e24ddea6921c81fca58",
+      "sourceRgbaSha256": "baf061148e155a56bd3146af3a50b10d82d35318ea7c9729abb3046ce1fadf1a"
+    },
+    {
+      "sprite": "btn_quest_plate_upper limit_flame",
+      "file": "btn_quest_plate_upper limit_flame.png",
+      "width": 660,
+      "height": 133,
+      "sha256": "edb612acc83b35e8da685ab5f77f4b9ec48ace53c40db11eba8eb7fa2fbd3703",
+      "sourceRgbaSha256": "193af5dff335688051a864cd93c99120e71730b054aadb82fbd013f2fb709221"
+    },
+    {
+      "sprite": "btn_quest_plate_upper limit_light",
+      "file": "btn_quest_plate_upper limit_light.png",
+      "width": 660,
+      "height": 133,
+      "sha256": "4c2d4f12853305755043391cf52eda34cd2e8654c6fa6326db096b84e1dadd3c",
+      "sourceRgbaSha256": "ad9b6992eb3981fb46fa646aab73f6816eb6ba322aee2d66b6f58182b8c21f70"
+    },
+    {
+      "sprite": "btn_quest_plate_upper limit_thunder",
+      "file": "btn_quest_plate_upper limit_thunder.png",
+      "width": 660,
+      "height": 133,
+      "sha256": "4753da20232c95e855ed47cfc1cde426056a080a4b389b836e071e076fde045d",
+      "sourceRgbaSha256": "129626d6f3060a3e8178c9a836e26f3a41c3bc042d0ec0b1a97513a2ee070370"
+    },
+    {
+      "sprite": "btn_quest_plate_upper limit_water",
+      "file": "btn_quest_plate_upper limit_water.png",
+      "width": 660,
+      "height": 133,
+      "sha256": "5f7c4729d4440031b18ffebaf6020d0eedff4e13f1a61e17fc4236afd016bae8",
+      "sourceRgbaSha256": "d9967478ee5dc26a6105f588c3d3dd5b01964c614cc79804840268e8318b4e47"
     }
   ],
   "spine": [
@@ -830,6 +1078,5134 @@
           "offsetY": 0
         }
       ]
+    },
+    {
+      "asset": "btn_campaign_SkeletonData",
+      "texture": "btn_campaign",
+      "regions": [
+        {
+          "name": "cmp_ribbon_B",
+          "file": "spine-cmp_ribbon_B.png",
+          "sha256": "8ffa62c0318347ba17c89921f8ad8f343ffbff7d09a46103100e135703034b2e",
+          "sourceRgbaSha256": "cb819e9ededf6844f2a2a5ca40f176545147319fcbdc3d6eb3912530da311035",
+          "width": 96,
+          "height": 42,
+          "degrees": 90,
+          "originalWidth": 96,
+          "originalHeight": 42,
+          "offsetX": 0,
+          "offsetY": 0
+        },
+        {
+          "name": "cmp_ribbon",
+          "file": "spine-cmp_ribbon.png",
+          "sha256": "9451220c5c82e45388f0effd35d669ce8e0b7af2ed7866435fc66fb1ab49af25",
+          "sourceRgbaSha256": "c2b6c684669c6bf27f09a92924a0a30c1ee256b06ff4557733613aaec9bd0dfb",
+          "width": 92,
+          "height": 36,
+          "degrees": 90,
+          "originalWidth": 92,
+          "originalHeight": 36,
+          "offsetX": 0,
+          "offsetY": 0
+        }
+      ]
+    }
+  ],
+  "tutorials": [
+    {
+      "sprite": "001_01",
+      "sourceRgbaSha256": "a49f60425fdce264357f9475b12536192187aa39cff5627437fe8ddae66bd645",
+      "title": "星骑士",
+      "summary": "在这里编组出战队伍、培养星骑士和 Sister，也可以强化装备。",
+      "labels": [
+        {
+          "x": 16,
+          "y": 264,
+          "width": 490,
+          "height": 124,
+          "text": "提升队伍实力",
+          "style": "focus"
+        },
+        {
+          "x": 122,
+          "y": 535,
+          "width": 185,
+          "height": 48,
+          "text": "队伍编组",
+          "style": "focus"
+        },
+        {
+          "x": 426,
+          "y": 518,
+          "width": 194,
+          "height": 72,
+          "text": "星骑士与\nSister 强化",
+          "style": "focus"
+        },
+        {
+          "x": 741,
+          "y": 539,
+          "width": 173,
+          "height": 46,
+          "text": "装备强化",
+          "style": "focus"
+        },
+        {
+          "x": 130,
+          "y": 658,
+          "width": 162,
+          "height": 35,
+          "text": "队伍编组",
+          "style": "tag"
+        },
+        {
+          "x": 43,
+          "y": 694,
+          "width": 311,
+          "height": 57,
+          "text": "选择参加战斗的队员",
+          "style": "note"
+        },
+        {
+          "x": 418,
+          "y": 657,
+          "width": 228,
+          "height": 37,
+          "text": "角色强化",
+          "style": "tag"
+        },
+        {
+          "x": 385,
+          "y": 694,
+          "width": 276,
+          "height": 57,
+          "text": "强化星骑士和 Sister",
+          "style": "note"
+        },
+        {
+          "x": 766,
+          "y": 657,
+          "width": 154,
+          "height": 37,
+          "text": "装备强化",
+          "style": "tag"
+        },
+        {
+          "x": 735,
+          "y": 694,
+          "width": 238,
+          "height": 57,
+          "text": "强化装备或解放等级上限",
+          "style": "note"
+        }
+      ]
+    },
+    {
+      "sprite": "002_01",
+      "sourceRgbaSha256": "092c59d5efeeb9f7788bd1f2c4a022e30c3dfdffd61f8efb74b118605b144411",
+      "title": "队伍编组",
+      "summary": "把星骑士和 Sister 编入同一支队伍。",
+      "labels": [
+        {
+          "x": 553,
+          "y": 324,
+          "width": 300,
+          "height": 41,
+          "text": "选择要上阵的星骑士",
+          "style": "note"
+        },
+        {
+          "x": 431,
+          "y": 546,
+          "width": 105,
+          "height": 52,
+          "text": "自动",
+          "style": "note"
+        },
+        {
+          "x": 253,
+          "y": 627,
+          "width": 235,
+          "height": 62,
+          "text": "选择「自动」即可快速编组",
+          "style": "note"
+        },
+        {
+          "x": 501,
+          "y": 657,
+          "width": 511,
+          "height": 131,
+          "text": "组建你的出战队伍",
+          "style": "focus"
+        }
+      ]
+    },
+    {
+      "sprite": "002_02",
+      "sourceRgbaSha256": "c08f3aa68011b0f7e816df845aab4ec1f4880ba5086d819979caea4838af1458",
+      "title": "查看队员",
+      "summary": "在编组画面确认星骑士的星级、等级、属性和类型。",
+      "labels": [
+        {
+          "x": 77,
+          "y": 286,
+          "width": 319,
+          "height": 42,
+          "text": "稀有度为 1 至 5 星",
+          "style": "note"
+        },
+        {
+          "x": 722,
+          "y": 284,
+          "width": 198,
+          "height": 43,
+          "text": "共有五种属性",
+          "style": "note"
+        },
+        {
+          "x": 721,
+          "y": 327,
+          "width": 37,
+          "height": 38,
+          "text": "火",
+          "style": "note"
+        },
+        {
+          "x": 830,
+          "y": 327,
+          "width": 35,
+          "height": 38,
+          "text": "水",
+          "style": "note"
+        },
+        {
+          "x": 934,
+          "y": 327,
+          "width": 36,
+          "height": 38,
+          "text": "雷",
+          "style": "note"
+        },
+        {
+          "x": 761,
+          "y": 378,
+          "width": 38,
+          "height": 40,
+          "text": "光",
+          "style": "note"
+        },
+        {
+          "x": 899,
+          "y": 378,
+          "width": 37,
+          "height": 40,
+          "text": "暗",
+          "style": "note"
+        },
+        {
+          "x": 707,
+          "y": 449,
+          "width": 193,
+          "height": 39,
+          "text": "共有五种类型",
+          "style": "note"
+        },
+        {
+          "x": 684,
+          "y": 488,
+          "width": 101,
+          "height": 41,
+          "text": "攻击",
+          "style": "note"
+        },
+        {
+          "x": 829,
+          "y": 488,
+          "width": 143,
+          "height": 41,
+          "text": "防御",
+          "style": "note"
+        },
+        {
+          "x": 684,
+          "y": 530,
+          "width": 101,
+          "height": 41,
+          "text": "速度",
+          "style": "note"
+        },
+        {
+          "x": 829,
+          "y": 530,
+          "width": 132,
+          "height": 41,
+          "text": "辅助",
+          "style": "note"
+        },
+        {
+          "x": 684,
+          "y": 573,
+          "width": 81,
+          "height": 39,
+          "text": "治疗",
+          "style": "note"
+        },
+        {
+          "x": 257,
+          "y": 644,
+          "width": 136,
+          "height": 68,
+          "text": "星骑士等级",
+          "style": "note"
+        },
+        {
+          "x": 553,
+          "y": 657,
+          "width": 463,
+          "height": 141,
+          "text": "查看星骑士资料",
+          "style": "focus"
+        }
+      ]
+    },
+    {
+      "sprite": "002_03",
+      "sourceRgbaSha256": "60b74581d149207fe2d5e1317867469b6fcda147bfb06f7aed55cc15bf3617b4",
+      "title": "查看 Sister",
+      "summary": "在队伍右侧选择「Sister 详情」，即可查看技能和效果。",
+      "labels": [
+        {
+          "x": 656,
+          "y": 291,
+          "width": 325,
+          "height": 65,
+          "text": "查看主动技能和队伍技能",
+          "style": "note"
+        },
+        {
+          "x": 62,
+          "y": 678,
+          "width": 245,
+          "height": 65,
+          "text": "查看已上阵的 Sister",
+          "style": "note"
+        },
+        {
+          "x": 18,
+          "y": 278,
+          "width": 541,
+          "height": 115,
+          "text": "查看 Sister 资料",
+          "style": "focus"
+        }
+      ]
+    },
+    {
+      "sprite": "003_01",
+      "sourceRgbaSha256": "68f71a140d37873573b58e0c7d49e9ad4899ca49fa71965486e1bbde93b9e7b1",
+      "title": "星骑士强化",
+      "summary": "选择要培养的星骑士或 Sister。",
+      "labels": [
+        {
+          "x": 21,
+          "y": 265,
+          "width": 674,
+          "height": 140,
+          "text": "选择强化对象",
+          "style": "focus"
+        }
+      ]
+    },
+    {
+      "sprite": "003_02",
+      "sourceRgbaSha256": "b1c527e62b74526c3b4aa0ff48231099645ae36aee43586f5b7b9199b659f4fe",
+      "title": "Sister 强化",
+      "summary": "切换到「Sister」页签，选择要强化的角色。",
+      "labels": [
+        {
+          "x": 47,
+          "y": 274,
+          "width": 557,
+          "height": 91,
+          "text": "选择要强化的 Sister",
+          "style": "focus"
+        }
+      ]
+    },
+    {
+      "sprite": "004_01",
+      "sourceRgbaSha256": "cfeaf12b35fd651cef9d9f1b14adb3c1e6f54c2044e22f5591634705509e775e",
+      "title": "星骑士状态",
+      "summary": "在状态页查看角色资料，点击上方各页签进入对应强化页面。",
+      "labels": [
+        {
+          "x": 21,
+          "y": 266,
+          "width": 544,
+          "height": 118,
+          "text": "查看星骑士状态",
+          "style": "focus"
+        },
+        {
+          "x": 709,
+          "y": 370,
+          "width": 233,
+          "height": 41,
+          "text": "选择强化项目",
+          "style": "tag"
+        },
+        {
+          "x": 666,
+          "y": 413,
+          "width": 318,
+          "height": 104,
+          "text": "可查看等级、亲密度、各项能力值、\nEX 技能和已穿戴的装备",
+          "style": "note"
+        }
+      ]
+    },
+    {
+      "sprite": "005_01",
+      "sourceRgbaSha256": "71d685d175e6ddae1817953224c0156cb27bbeb30d9cd9dee00f1a85c8700014",
+      "title": "等级强化",
+      "summary": "选择经验道具及使用数量，再按「强化」提升星骑士等级。",
+      "labels": [
+        {
+          "x": 147,
+          "y": 294,
+          "width": 238,
+          "height": 70,
+          "text": "选择经验道具\n并指定数量",
+          "style": "note"
+        },
+        {
+          "x": 662,
+          "y": 296,
+          "width": 253,
+          "height": 48,
+          "text": "星骑士等级提升！",
+          "style": "tag"
+        },
+        {
+          "x": 158,
+          "y": 681,
+          "width": 345,
+          "height": 86,
+          "text": "等级越高，星骑士的能力值越高",
+          "style": "tip"
+        },
+        {
+          "x": 529,
+          "y": 666,
+          "width": 469,
+          "height": 124,
+          "text": "提升星骑士等级",
+          "style": "focus"
+        }
+      ]
+    },
+    {
+      "sprite": "006_01",
+      "sourceRgbaSha256": "a119c41e953f5fd9ba063d09708403687fab87812e45d486753978ec63ae5c0b",
+      "title": "EX 技能强化",
+      "summary": "消耗所需素材和费用，提高 EX 技能的等级和效果。",
+      "labels": [
+        {
+          "x": 86,
+          "y": 296,
+          "width": 217,
+          "height": 71,
+          "text": "准备好所需道具",
+          "style": "note"
+        },
+        {
+          "x": 615,
+          "y": 296,
+          "width": 282,
+          "height": 49,
+          "text": "EX 技能等级提升！",
+          "style": "tag"
+        },
+        {
+          "x": 184,
+          "y": 665,
+          "width": 276,
+          "height": 121,
+          "text": "随着 EX 技能等级提升，\n技能效果也会增强",
+          "style": "tip"
+        },
+        {
+          "x": 579,
+          "y": 661,
+          "width": 418,
+          "height": 128,
+          "text": "强化 EX 技能",
+          "style": "focus"
+        }
+      ]
+    },
+    {
+      "sprite": "007_01",
+      "sourceRgbaSha256": "ee94bbcff00aae2f4fca825c79bdf987ddf85df86312bd2f69274fa0c5aa6122",
+      "title": "上限解放",
+      "summary": "消耗所需素材，提升星骑士的等级上限。",
+      "labels": [
+        {
+          "x": 68,
+          "y": 300,
+          "width": 376,
+          "height": 43,
+          "text": "备齐所需道具",
+          "style": "note"
+        },
+        {
+          "x": 621,
+          "y": 301,
+          "width": 270,
+          "height": 54,
+          "text": "即可解放等级上限！",
+          "style": "tag"
+        },
+        {
+          "x": 111,
+          "y": 667,
+          "width": 300,
+          "height": 121,
+          "text": "解放上限后，\n星骑士可升至更高等级",
+          "style": "tip"
+        },
+        {
+          "x": 497,
+          "y": 665,
+          "width": 512,
+          "height": 125,
+          "text": "解放星骑士等级上限",
+          "style": "focus"
+        }
+      ]
+    },
+    {
+      "sprite": "008_01",
+      "sourceRgbaSha256": "39f47ab10a0fa69907a124e1bf3f8950ad7c6c13f415461421eda03b5b85dfee",
+      "title": "界限突破",
+      "summary": "消耗对应星骑士的碎片，提高星级和能力值。",
+      "labels": [
+        {
+          "x": 102,
+          "y": 296,
+          "width": 289,
+          "height": 70,
+          "text": "收集足够的星骑士碎片",
+          "style": "note"
+        },
+        {
+          "x": 620,
+          "y": 296,
+          "width": 275,
+          "height": 58,
+          "text": "即可进行界限突破！",
+          "style": "tag"
+        },
+        {
+          "x": 160,
+          "y": 670,
+          "width": 319,
+          "height": 115,
+          "text": "突破后，星级和能力值都会提升",
+          "style": "tip"
+        },
+        {
+          "x": 535,
+          "y": 657,
+          "width": 475,
+          "height": 133,
+          "text": "提升星骑士的星级",
+          "style": "focus"
+        }
+      ]
+    },
+    {
+      "sprite": "008_02",
+      "sourceRgbaSha256": "b2d9bfc928a364b82e07432d0379d557853bfc61a71c9665e8d954f95a26b2e6",
+      "title": "能力解锁",
+      "summary": "从 ★3 突破至 ★4 解锁能力，从 ★4 突破至 ★5 强化能力。",
+      "labels": [
+        {
+          "x": 71,
+          "y": 286,
+          "width": 380,
+          "height": 71,
+          "text": "★3 时进行界限突破\n即可解锁能力",
+          "style": "note"
+        },
+        {
+          "x": 524,
+          "y": 284,
+          "width": 439,
+          "height": 96,
+          "text": "★4 时突破可强化能力\n之后还能消耗角色碎片继续强化",
+          "style": "note"
+        },
+        {
+          "x": 225,
+          "y": 667,
+          "width": 216,
+          "height": 107,
+          "text": "战斗中自动\n触发能力效果",
+          "style": "tip"
+        },
+        {
+          "x": 514,
+          "y": 644,
+          "width": 481,
+          "height": 145,
+          "text": "界限突破，解锁新能力",
+          "style": "focus"
+        }
+      ]
+    },
+    {
+      "sprite": "008_03",
+      "sourceRgbaSha256": "83d52282bae02a2ca847af2cc446556c3af5e545ba92b070ede81140b7855d9e",
+      "title": "核心等级",
+      "summary": "消耗角色碎片提升核心等级，增强能力效果。",
+      "labels": [
+        {
+          "x": 102,
+          "y": 297,
+          "width": 289,
+          "height": 69,
+          "text": "集齐所需角色碎片",
+          "style": "note"
+        },
+        {
+          "x": 604,
+          "y": 299,
+          "width": 302,
+          "height": 55,
+          "text": "即可强化核心等级！",
+          "style": "tag"
+        },
+        {
+          "x": 192,
+          "y": 668,
+          "width": 294,
+          "height": 120,
+          "text": "核心等级越高，\n能力效果越强",
+          "style": "tip"
+        },
+        {
+          "x": 493,
+          "y": 668,
+          "width": 525,
+          "height": 127,
+          "text": "进一步强化核心",
+          "style": "focus"
+        }
+      ]
+    },
+    {
+      "sprite": "009_01",
+      "sourceRgbaSha256": "08e2a8a2f0a29a8c54733f6ff2a379041dea39c18122a59a836ee88ef132374e",
+      "title": "穿戴装备",
+      "summary": "为星骑士选择武器、防具和专属饰品，也可以使用「自动装备」。",
+      "labels": [
+        {
+          "x": 32,
+          "y": 267,
+          "width": 482,
+          "height": 133,
+          "text": "选择武器、防具和饰品",
+          "style": "focus"
+        },
+        {
+          "x": 609,
+          "y": 319,
+          "width": 270,
+          "height": 73,
+          "text": "在列表中选择\n要穿戴的装备",
+          "style": "note"
+        },
+        {
+          "x": 350,
+          "y": 618,
+          "width": 123,
+          "height": 32,
+          "text": "自动装备",
+          "style": "note"
+        },
+        {
+          "x": 35,
+          "y": 692,
+          "width": 182,
+          "height": 68,
+          "text": "每位星骑士都有\n自己的专属饰品",
+          "style": "note"
+        },
+        {
+          "x": 273,
+          "y": 692,
+          "width": 257,
+          "height": 70,
+          "text": "选择「自动装备」\n即可快速穿戴",
+          "style": "note"
+        }
+      ]
+    },
+    {
+      "sprite": "010_01",
+      "sourceRgbaSha256": "182ad76ca945326047811eb9d6b767f5d99010aea6dc0a38ed36c40b34910f1c",
+      "title": "亲密度",
+      "summary": "给星骑士赠送礼物，提高亲密度等级。",
+      "labels": [
+        {
+          "x": 113,
+          "y": 297,
+          "width": 249,
+          "height": 69,
+          "text": "选择礼物及数量",
+          "style": "note"
+        },
+        {
+          "x": 628,
+          "y": 300,
+          "width": 256,
+          "height": 54,
+          "text": "亲密度等级提升！",
+          "style": "tag"
+        },
+        {
+          "x": 316,
+          "y": 538,
+          "width": 150,
+          "height": 36,
+          "text": "赠送",
+          "style": "note"
+        },
+        {
+          "x": 110,
+          "y": 678,
+          "width": 434,
+          "height": 106,
+          "text": "提升亲密度可解锁星骑士故事和语音，\n还能获得能力值加成",
+          "style": "tip"
+        },
+        {
+          "x": 592,
+          "y": 668,
+          "width": 410,
+          "height": 117,
+          "text": "增进与星骑士的感情",
+          "style": "focus"
+        }
+      ]
+    },
+    {
+      "sprite": "011_01",
+      "sourceRgbaSha256": "8a31bf679477b45cb9bf5e049c9b2899e1df9d63159e6abaf5fe8cac92d4e1ab",
+      "title": "装备一览",
+      "summary": "选中装备后，可查看能力值和能力效果，也可以强化、解放上限或出售。",
+      "labels": [
+        {
+          "x": 93,
+          "y": 295,
+          "width": 298,
+          "height": 44,
+          "text": "选择要强化的装备",
+          "style": "note"
+        },
+        {
+          "x": 663,
+          "y": 295,
+          "width": 192,
+          "height": 44,
+          "text": "进入装备强化",
+          "style": "note"
+        },
+        {
+          "x": 111,
+          "y": 687,
+          "width": 411,
+          "height": 75,
+          "text": "查看装备详情后，\n可进行强化、解放上限或出售",
+          "style": "tip"
+        },
+        {
+          "x": 546,
+          "y": 672,
+          "width": 470,
+          "height": 115,
+          "text": "查看装备状态",
+          "style": "focus"
+        }
+      ]
+    },
+    {
+      "sprite": "012_01",
+      "sourceRgbaSha256": "158cfcd33ab151fb15fac35918eeb3a886e63e16a4073dce4eac95715b10f657",
+      "title": "装备强化",
+      "summary": "使用强化道具提升装备等级，进一步提高能力值。",
+      "labels": [
+        {
+          "x": 56,
+          "y": 294,
+          "width": 382,
+          "height": 45,
+          "text": "选择要使用的道具及数量",
+          "style": "note"
+        },
+        {
+          "x": 633,
+          "y": 300,
+          "width": 244,
+          "height": 53,
+          "text": "装备等级提升！",
+          "style": "tag"
+        },
+        {
+          "x": 171,
+          "y": 685,
+          "width": 290,
+          "height": 80,
+          "text": "装备等级越高，能力值越高",
+          "style": "tip"
+        },
+        {
+          "x": 591,
+          "y": 691,
+          "width": 412,
+          "height": 93,
+          "text": "强化装备",
+          "style": "focus"
+        }
+      ]
+    },
+    {
+      "sprite": "013_01",
+      "sourceRgbaSha256": "43e47e9535880ebebc285bc17e2bb7ff5e306aa80fc58dc05204a744a28dbac3",
+      "title": "装备上限解放",
+      "summary": "使用指定道具或相同装备解放上限，增强装备的能力效果。",
+      "labels": [
+        {
+          "x": 71,
+          "y": 294,
+          "width": 344,
+          "height": 73,
+          "text": "选择解放所需的道具\n或相同装备",
+          "style": "note"
+        },
+        {
+          "x": 588,
+          "y": 299,
+          "width": 331,
+          "height": 57,
+          "text": "即可解放装备上限！",
+          "style": "tag"
+        },
+        {
+          "x": 150,
+          "y": 685,
+          "width": 334,
+          "height": 79,
+          "text": "解放上限后，\n装备的能力效果也会增强",
+          "style": "tip"
+        },
+        {
+          "x": 551,
+          "y": 668,
+          "width": 455,
+          "height": 118,
+          "text": "解放装备上限",
+          "style": "focus"
+        }
+      ]
+    },
+    {
+      "sprite": "014_01",
+      "sourceRgbaSha256": "50a1b1a8f1c4c94700c89877bdc36a86c569be5474f9c65e7e111ae8412bacda",
+      "title": "出售装备",
+      "summary": "开启出售模式后，选中不需要的装备，再按「出售」。",
+      "labels": [
+        {
+          "x": 16,
+          "y": 267,
+          "width": 442,
+          "height": 107,
+          "text": "出售闲置装备",
+          "style": "focus"
+        },
+        {
+          "x": 497,
+          "y": 290,
+          "width": 242,
+          "height": 68,
+          "text": "点击按钮\n切换到出售模式",
+          "style": "note"
+        },
+        {
+          "x": 412,
+          "y": 411,
+          "width": 161,
+          "height": 33,
+          "text": "装备出售已开启",
+          "style": "tip"
+        },
+        {
+          "x": 782,
+          "y": 490,
+          "width": 192,
+          "height": 53,
+          "text": "出售装备",
+          "style": "tag"
+        },
+        {
+          "x": 41,
+          "y": 701,
+          "width": 366,
+          "height": 77,
+          "text": "出售后可获得特尔斯和装备币",
+          "style": "tip"
+        },
+        {
+          "x": 599,
+          "y": 701,
+          "width": 270,
+          "height": 78,
+          "text": "前往装备币兑换所\n换取道具",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "015_01",
+      "sourceRgbaSha256": "a57b3fb2d965b8243a6aaff9a406c7ad7b8812f05e33a8c790dc7afe540db194",
+      "title": "任务一览",
+      "summary": "从这里进入主线任务、活动、巡逻、联合演习、种族交流会和菲尼斯塔。",
+      "labels": [
+        {
+          "x": 24,
+          "y": 273,
+          "width": 544,
+          "height": 122,
+          "text": "挑战各类关卡",
+          "style": "focus"
+        }
+      ]
+    },
+    {
+      "sprite": "016_01",
+      "sourceRgbaSha256": "1b5bdb85b36698d338cbcb9e1f19d3afba339062d3946949a3ba950960c7463a",
+      "title": "选择任务",
+      "summary": "消耗体力挑战主线任务，可选择普通或困难难度。",
+      "labels": [
+        {
+          "x": 14,
+          "y": 268,
+          "width": 551,
+          "height": 116,
+          "text": "推进主线任务",
+          "style": "focus"
+        },
+        {
+          "x": 586,
+          "y": 288,
+          "width": 396,
+          "height": 70,
+          "text": "选择「普通」或「困难」\n消耗体力发起挑战",
+          "style": "note"
+        },
+        {
+          "x": 54,
+          "y": 702,
+          "width": 416,
+          "height": 85,
+          "text": "任务中会掉落武器和防具，\n可反复挑战来获取稀有装备",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "016_02",
+      "sourceRgbaSha256": "3c8fc538ca3eba338adb27ff06b2989ad4208abce6c5283c8878c14058f189ec",
+      "title": "一键解锁",
+      "summary": "通关第 1 任务 J 后，可通过「一键解锁关卡」一次通关多关。",
+      "labels": [
+        {
+          "x": 9,
+          "y": 265,
+          "width": 605,
+          "height": 146,
+          "text": "一键解锁，批量通关任务",
+          "style": "focus"
+        },
+        {
+          "x": 53,
+          "y": 694,
+          "width": 402,
+          "height": 68,
+          "text": "通关第 1 任务 J 后，\n选择新出现的「一键解锁关卡」",
+          "style": "note"
+        },
+        {
+          "x": 508,
+          "y": 690,
+          "width": 481,
+          "height": 77,
+          "text": "也可以用任务解锁券代替体力挑战",
+          "style": "tag"
+        }
+      ]
+    },
+    {
+      "sprite": "017_01",
+      "sourceRgbaSha256": "565ab73c38ce7a76e11f1052aed0c592fec56e6bbf7d40fd7f85aeb8390ddb64",
+      "title": "活动任务",
+      "summary": "选择正在举办的限时活动，挑战其中的关卡。",
+      "labels": [
+        {
+          "x": 21,
+          "y": 266,
+          "width": 597,
+          "height": 111,
+          "text": "限时活动任务",
+          "style": "focus"
+        },
+        {
+          "x": 623,
+          "y": 490,
+          "width": 150,
+          "height": 47,
+          "text": "活动",
+          "style": "tip"
+        },
+        {
+          "x": 212,
+          "y": 697,
+          "width": 600,
+          "height": 85,
+          "text": "参加活动，有机会获得活动限定星骑士和装备",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "018_01",
+      "sourceRgbaSha256": "7c3cc49eeb0025967b5787d62b06569ed68117e4d401c3df9b2cab8f13f9ab01",
+      "title": "巡逻",
+      "summary": "巡逻分为经验值副本和特尔斯获取副本，可按需要选择。",
+      "labels": [
+        {
+          "x": 20,
+          "y": 270,
+          "width": 542,
+          "height": 104,
+          "text": "巡逻街区，守护治安",
+          "style": "focus"
+        },
+        {
+          "x": 720,
+          "y": 352,
+          "width": 274,
+          "height": 68,
+          "text": "获得星骑士升级道具",
+          "style": "note"
+        },
+        {
+          "x": 767,
+          "y": 660,
+          "width": 176,
+          "height": 40,
+          "text": "获得特尔斯",
+          "style": "note"
+        },
+        {
+          "x": 300,
+          "y": 699,
+          "width": 426,
+          "height": 82,
+          "text": "每个副本通常每天可挑战 2 次，\n活动期间次数可能增加",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "018_02",
+      "sourceRgbaSha256": "15ccc21f58c84c00dba55102224404f99dcb90ecd52f587761bd3abc1483a4aa",
+      "title": "经验值副本",
+      "summary": "每个敌人都有独立的 HP。在时限内击败全部敌人。",
+      "labels": [
+        {
+          "x": 36,
+          "y": 269,
+          "width": 533,
+          "height": 122,
+          "text": "迎击不断出现的敌人",
+          "style": "focus"
+        },
+        {
+          "x": 711,
+          "y": 301,
+          "width": 278,
+          "height": 70,
+          "text": "击败一个敌人后，\n下一个敌人就会出现",
+          "style": "note"
+        },
+        {
+          "x": 49,
+          "y": 684,
+          "width": 261,
+          "height": 70,
+          "text": "在时限内消灭所有敌人",
+          "style": "note"
+        },
+        {
+          "x": 414,
+          "y": 763,
+          "width": 603,
+          "height": 33,
+          "text": "范围技能可同时命中多个敌人，适合这类战斗",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "018_03",
+      "sourceRgbaSha256": "0aac01c5e65cd2574d466a0bf9232dd26e6c72a76bdb2679ae3ca9027211efa4",
+      "title": "特尔斯获取副本",
+      "summary": "尽快打倒每一波敌人，争取在倒计时结束前通过最后一波。",
+      "labels": [
+        {
+          "x": 641,
+          "y": 288,
+          "width": 311,
+          "height": 95,
+          "text": "波次越靠后，敌人的 HP 越高\n目标是通过最后一波",
+          "style": "note"
+        },
+        {
+          "x": 641,
+          "y": 684,
+          "width": 330,
+          "height": 43,
+          "text": "倒计时归零时会发生大爆炸",
+          "style": "note"
+        },
+        {
+          "x": 18,
+          "y": 634,
+          "width": 578,
+          "height": 164,
+          "text": "在时限内击败敌人",
+          "style": "focus"
+        },
+        {
+          "x": 596,
+          "y": 751,
+          "width": 421,
+          "height": 47,
+          "text": "优先编入单次攻击伤害高的星骑士",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "018_04",
+      "sourceRgbaSha256": "37953c113c59c9a686ca20c00a0aa2f171cefbd9492c0ab40b51bb6aac12acb8",
+      "title": "巡逻批量扫荡",
+      "summary": "任意巡逻关卡获得 GOD 评价后，即可解锁批量扫荡。",
+      "labels": [
+        {
+          "x": 18,
+          "y": 272,
+          "width": 525,
+          "height": 116,
+          "text": "批量扫荡巡逻",
+          "style": "focus"
+        },
+        {
+          "x": 263,
+          "y": 450,
+          "width": 277,
+          "height": 43,
+          "text": "批量扫荡巡逻",
+          "style": "tip"
+        },
+        {
+          "x": 38,
+          "y": 699,
+          "width": 429,
+          "height": 73,
+          "text": "任意巡逻关卡达到 GOD 评价\n即可解锁此功能",
+          "style": "note"
+        },
+        {
+          "x": 529,
+          "y": 699,
+          "width": 434,
+          "height": 74,
+          "text": "自动选择已获得 GOD 评价的最高关卡",
+          "style": "tag"
+        }
+      ]
+    },
+    {
+      "sprite": "019_01",
+      "sourceRgbaSha256": "31398ec18316dc67da3eaf01f2d6c1bc378cd194496360f75efb7699ec83271d",
+      "title": "联合演习",
+      "summary": "挑战不同的素材副本，获取养成所需的道具。",
+      "labels": [
+        {
+          "x": 9,
+          "y": 264,
+          "width": 617,
+          "height": 122,
+          "text": "收集养成素材",
+          "style": "focus"
+        },
+        {
+          "x": 673,
+          "y": 345,
+          "width": 283,
+          "height": 72,
+          "text": "获取各属性的上限解放道具",
+          "style": "note"
+        },
+        {
+          "x": 695,
+          "y": 497,
+          "width": 291,
+          "height": 45,
+          "text": "获取技能强化道具",
+          "style": "note"
+        },
+        {
+          "x": 676,
+          "y": 617,
+          "width": 286,
+          "height": 42,
+          "text": "获取装备强化道具",
+          "style": "note"
+        },
+        {
+          "x": 27,
+          "y": 696,
+          "width": 378,
+          "height": 79,
+          "text": "每个副本每天可挑战 2 次",
+          "style": "tip"
+        },
+        {
+          "x": 439,
+          "y": 696,
+          "width": 514,
+          "height": 79,
+          "text": "副本掉落的联合演习币\n可在联合演习兑换所换取道具",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "019_02",
+      "sourceRgbaSha256": "c6b445cea7332c79b476cfb387a5bc4f36383ecc09dfd9cf702faa3a538bcc09",
+      "title": "联合演习批量扫荡",
+      "summary": "任意联合演习关卡达到 GOD 评价后，即可解锁批量扫荡。",
+      "labels": [
+        {
+          "x": 51,
+          "y": 268,
+          "width": 493,
+          "height": 115,
+          "text": "批量扫荡联合演习",
+          "style": "focus"
+        },
+        {
+          "x": 265,
+          "y": 440,
+          "width": 267,
+          "height": 40,
+          "text": "批量扫荡联合演习",
+          "style": "tip"
+        },
+        {
+          "x": 832,
+          "y": 333,
+          "width": 154,
+          "height": 40,
+          "text": "选择属性",
+          "style": "note"
+        },
+        {
+          "x": 38,
+          "y": 699,
+          "width": 430,
+          "height": 73,
+          "text": "任意联合演习关卡达到 GOD 评价\n即可解锁此功能",
+          "style": "note"
+        },
+        {
+          "x": 529,
+          "y": 699,
+          "width": 434,
+          "height": 74,
+          "text": "自动选择已获得 GOD 评价的最高关卡",
+          "style": "tag"
+        }
+      ]
+    },
+    {
+      "sprite": "020_01",
+      "sourceRgbaSha256": "2aa6bfca07cd9bca67ffe4a3206c678d1c60524beb5fc74486a7655a8e6073b9",
+      "title": "种族交流会",
+      "summary": "用交流会券解锁首领。必须在 1 小时内、最多 3 次挑战中将其击败。",
+      "labels": [
+        {
+          "x": 13,
+          "y": 265,
+          "width": 515,
+          "height": 114,
+          "text": "使用交流会券解锁首领",
+          "style": "focus"
+        },
+        {
+          "x": 528,
+          "y": 278,
+          "width": 113,
+          "height": 72,
+          "text": "挑战！",
+          "style": "focus"
+        },
+        {
+          "x": 533,
+          "y": 358,
+          "width": 455,
+          "height": 76,
+          "text": "解锁后仅有 1 小时挑战时间\n最多可挑战 3 次",
+          "style": "note"
+        },
+        {
+          "x": 252,
+          "y": 701,
+          "width": 213,
+          "height": 68,
+          "text": "选择并解锁\n想挑战的首领",
+          "style": "note"
+        },
+        {
+          "x": 481,
+          "y": 763,
+          "width": 536,
+          "height": 34,
+          "text": "3 次挑战中，每名星骑士和 Sister 各限使用 1 次",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "020_02",
+      "sourceRgbaSha256": "fc0d453512b554132d1eb7532e4de97d78628519551cd5153882b90c40fbc7fc",
+      "title": "种族交流会",
+      "summary": "人界、天界、魔界各有强敌。派出当地种族的角色可获得攻击加成。",
+      "labels": [
+        {
+          "x": 24,
+          "y": 282,
+          "width": 637,
+          "height": 134,
+          "text": "迎战三界首领",
+          "style": "focus"
+        },
+        {
+          "x": 661,
+          "y": 394,
+          "width": 334,
+          "height": 99,
+          "text": "3 次挑战会继承首领的剩余 HP，\n可分多次将其击败",
+          "style": "note"
+        },
+        {
+          "x": 692,
+          "y": 542,
+          "width": 66,
+          "height": 41,
+          "text": "人类",
+          "style": "tag"
+        },
+        {
+          "x": 792,
+          "y": 542,
+          "width": 69,
+          "height": 41,
+          "text": "神族",
+          "style": "tag"
+        },
+        {
+          "x": 894,
+          "y": 542,
+          "width": 70,
+          "height": 41,
+          "text": "魔族",
+          "style": "tag"
+        },
+        {
+          "x": 648,
+          "y": 672,
+          "width": 355,
+          "height": 72,
+          "text": "派出与当前场地对应的种族，\n可获得攻击力加成",
+          "style": "note"
+        },
+        {
+          "x": 675,
+          "y": 763,
+          "width": 343,
+          "height": 34,
+          "text": "场地和首领会定期轮换",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "020_03",
+      "sourceRgbaSha256": "35dae008a4307e9367f8f34432ee63bdef400581e0b18e19774efa303ee073b2",
+      "title": "讨伐奖励",
+      "summary": "击败首领可获得讨伐之证，用于兑换星骑士专属饰品。",
+      "labels": [
+        {
+          "x": 11,
+          "y": 265,
+          "width": 715,
+          "height": 152,
+          "text": "用讨伐之证兑换专属饰品",
+          "style": "focus"
+        }
+      ]
+    },
+    {
+      "sprite": "020_04",
+      "sourceRgbaSha256": "4659f3a71438868a377b7862350b7fca1e3399b4bec0c40efc9f70664bda7452",
+      "title": "挑战保险",
+      "summary": "每天有 1 次保险机会。挑战失败时，可按低一档的难度获得奖励。",
+      "labels": [
+        {
+          "x": 24,
+          "y": 274,
+          "width": 612,
+          "height": 133,
+          "text": "挑战失败也有机会获得奖励",
+          "style": "focus"
+        },
+        {
+          "x": 666,
+          "y": 306,
+          "width": 289,
+          "height": 47,
+          "text": "保险每天仅生效 1 次",
+          "style": "note"
+        },
+        {
+          "x": 189,
+          "y": 723,
+          "width": 314,
+          "height": 48,
+          "text": "挑战失败时也能领取奖励",
+          "style": "note"
+        },
+        {
+          "x": 529,
+          "y": 761,
+          "width": 489,
+          "height": 36,
+          "text": "保险奖励按本次挑战低一档的难度计算",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "021_01",
+      "sourceRgbaSha256": "77f69c4de58af6ef98b612434f995283985f326c1d2ad9a44eeaf4d2e0e761a9",
+      "title": "菲尼斯塔",
+      "summary": "挑战新月之塔，按各层通关分数获得奖励。",
+      "labels": [
+        {
+          "x": 8,
+          "y": 269,
+          "width": 632,
+          "height": 107,
+          "text": "挑战新月之塔",
+          "style": "focus"
+        },
+        {
+          "x": 654,
+          "y": 325,
+          "width": 348,
+          "height": 94,
+          "text": "逐层挑战强敌，\n根据本层得分领取奖励",
+          "style": "note"
+        },
+        {
+          "x": 716,
+          "y": 672,
+          "width": 269,
+          "height": 70,
+          "text": "总分达到目标\n还可获得特别奖励",
+          "style": "note"
+        },
+        {
+          "x": 276,
+          "y": 717,
+          "width": 390,
+          "height": 61,
+          "text": "可获得多种培养素材",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "021_02",
+      "sourceRgbaSha256": "33306da853824b49f8b9bd14270578296dc0de750c3691464659183c1c8966bf",
+      "title": "属性塔",
+      "summary": "各塔只允许对应属性的星骑士出战。每座塔在开放日可挑战 3 次。",
+      "labels": [
+        {
+          "x": 17,
+          "y": 268,
+          "width": 645,
+          "height": 108,
+          "text": "挑战五座属性塔",
+          "style": "focus"
+        },
+        {
+          "x": 92,
+          "y": 615,
+          "width": 123,
+          "height": 36,
+          "text": "炎帝之塔",
+          "style": "tag"
+        },
+        {
+          "x": 91,
+          "y": 651,
+          "width": 124,
+          "height": 37,
+          "text": "周二、周六",
+          "style": "note"
+        },
+        {
+          "x": 272,
+          "y": 615,
+          "width": 123,
+          "height": 36,
+          "text": "水神之塔",
+          "style": "tag"
+        },
+        {
+          "x": 271,
+          "y": 651,
+          "width": 124,
+          "height": 37,
+          "text": "周三、周六",
+          "style": "note"
+        },
+        {
+          "x": 452,
+          "y": 615,
+          "width": 123,
+          "height": 36,
+          "text": "雷鸣之塔",
+          "style": "tag"
+        },
+        {
+          "x": 451,
+          "y": 651,
+          "width": 124,
+          "height": 37,
+          "text": "周四、周六",
+          "style": "note"
+        },
+        {
+          "x": 632,
+          "y": 615,
+          "width": 123,
+          "height": 36,
+          "text": "光辉之塔",
+          "style": "tag"
+        },
+        {
+          "x": 631,
+          "y": 651,
+          "width": 124,
+          "height": 37,
+          "text": "周五、周日",
+          "style": "note"
+        },
+        {
+          "x": 812,
+          "y": 615,
+          "width": 123,
+          "height": 36,
+          "text": "常暗之塔",
+          "style": "tag"
+        },
+        {
+          "x": 811,
+          "y": 651,
+          "width": 124,
+          "height": 37,
+          "text": "周一、周日",
+          "style": "note"
+        },
+        {
+          "x": 62,
+          "y": 710,
+          "width": 377,
+          "height": 79,
+          "text": "高难度关卡，仅限对应属性的星骑士",
+          "style": "tip"
+        },
+        {
+          "x": 556,
+          "y": 709,
+          "width": 399,
+          "height": 81,
+          "text": "各塔按星期轮换开放\n每座塔每天最多挑战 3 次",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "022_01",
+      "sourceRgbaSha256": "f14c3601886b0ca11c8480263bc761398f4bf28fe31880c6908df901f15e8838",
+      "title": "出战队伍",
+      "summary": "编组出战队伍，核对推荐战力和关卡奖励后再出击。",
+      "labels": [
+        {
+          "x": 23,
+          "y": 270,
+          "width": 637,
+          "height": 118,
+          "text": "编组出战队伍",
+          "style": "focus"
+        },
+        {
+          "x": 22,
+          "y": 390,
+          "width": 180,
+          "height": 69,
+          "text": "选择上阵的星骑士",
+          "style": "note"
+        },
+        {
+          "x": 696,
+          "y": 341,
+          "width": 271,
+          "height": 102,
+          "text": "队伍战力超过推荐战力时，\n获胜的机会更大",
+          "style": "note"
+        },
+        {
+          "x": 23,
+          "y": 691,
+          "width": 218,
+          "height": 71,
+          "text": "查看关卡资料和奖励",
+          "style": "note"
+        },
+        {
+          "x": 770,
+          "y": 702,
+          "width": 205,
+          "height": 71,
+          "text": "用当前队伍开始战斗",
+          "style": "note"
+        }
+      ]
+    },
+    {
+      "sprite": "022_02",
+      "sourceRgbaSha256": "44bb5d345fc2b859a4a9cce12564a54203380e47d7414bd4708594b75d79733a",
+      "title": "扫荡关卡",
+      "summary": "获得 S 或以上评价的关卡可以扫荡，简短演出后即可获得奖励。",
+      "labels": [
+        {
+          "x": 56,
+          "y": 292,
+          "width": 392,
+          "height": 72,
+          "text": "仅限曾获得 S 或以上评价的关卡",
+          "style": "note"
+        },
+        {
+          "x": 667,
+          "y": 293,
+          "width": 319,
+          "height": 69,
+          "text": "播放简短演出后\n即可结算战斗并获得奖励",
+          "style": "note"
+        },
+        {
+          "x": 281,
+          "y": 499,
+          "width": 162,
+          "height": 33,
+          "text": "扫荡",
+          "style": "note"
+        },
+        {
+          "x": 22,
+          "y": 651,
+          "width": 564,
+          "height": 134,
+          "text": "用扫荡快速完成战斗",
+          "style": "focus"
+        }
+      ]
+    },
+    {
+      "sprite": "022_03",
+      "sourceRgbaSha256": "64436ee01ce1f180ce465bbcba9442b7c0d7e44f0c208248b90b47bc159c4c42",
+      "title": "战斗规则",
+      "summary": "敌我双方沿各自的行动轨道向中央移动，按到达 ACT 线的顺序行动。",
+      "labels": [
+        {
+          "x": 32,
+          "y": 282,
+          "width": 498,
+          "height": 73,
+          "text": "敌人从上方、我方从下方接近 ACT 线\n先到达的角色先行动",
+          "style": "note"
+        },
+        {
+          "x": 144,
+          "y": 415,
+          "width": 52,
+          "height": 47,
+          "text": "敌人",
+          "style": "tag"
+        },
+        {
+          "x": 6,
+          "y": 503,
+          "width": 126,
+          "height": 47,
+          "text": "ACT 线",
+          "style": "tag"
+        },
+        {
+          "x": 132,
+          "y": 592,
+          "width": 77,
+          "height": 46,
+          "text": "我方",
+          "style": "tag"
+        },
+        {
+          "x": 61,
+          "y": 701,
+          "width": 390,
+          "height": 71,
+          "text": "行动后按 CT 值后退相应距离，\n再向 ACT 线前进",
+          "style": "note"
+        },
+        {
+          "x": 738,
+          "y": 703,
+          "width": 261,
+          "height": 72,
+          "text": "在攻击、蓄力和合击中\n选择一种行动",
+          "style": "note"
+        }
+      ]
+    },
+    {
+      "sprite": "022_04",
+      "sourceRgbaSha256": "8de93d7bb6bb94ed71b7a5cebdc20395e72e68ff341d0d05e27ec00530fcbcf6",
+      "title": "攻击",
+      "summary": "攻击可将敌人击退。优先攻击靠近 ACT 线的敌人，为我方争取行动机会。",
+      "labels": [
+        {
+          "x": 728,
+          "y": 326,
+          "width": 137,
+          "height": 40,
+          "text": "EX 技能",
+          "style": "tag"
+        },
+        {
+          "x": 637,
+          "y": 366,
+          "width": 318,
+          "height": 90,
+          "text": "根据战况，\n从两种 EX 技能中选择一种",
+          "style": "note"
+        },
+        {
+          "x": 774,
+          "y": 501,
+          "width": 78,
+          "height": 40,
+          "text": "攻击",
+          "style": "tag"
+        },
+        {
+          "x": 631,
+          "y": 541,
+          "width": 359,
+          "height": 95,
+          "text": "先发动普通攻击。EX 槽足够时，\n还可以接着发动 EX 技能",
+          "style": "note"
+        },
+        {
+          "x": 129,
+          "y": 574,
+          "width": 184,
+          "height": 38,
+          "text": "EX 技能槽",
+          "style": "tag"
+        },
+        {
+          "x": 181,
+          "y": 703,
+          "width": 666,
+          "height": 83,
+          "text": "将即将行动的敌人击退，增加我方的攻击次数",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "022_05",
+      "sourceRgbaSha256": "6c025243ff51e15e60307925417d7ce7baaa42253311605285e9956850d1b3d2",
+      "title": "合击与蓄力",
+      "summary": "合击能让队友一起进攻，蓄力则为下次行动积攒力量。",
+      "labels": [
+        {
+          "x": 191,
+          "y": 270,
+          "width": 115,
+          "height": 38,
+          "text": "合击",
+          "style": "tag"
+        },
+        {
+          "x": 41,
+          "y": 308,
+          "width": 409,
+          "height": 141,
+          "text": "与我方星骑士并排时进入合击状态。\n受到攻击被击退后，合击会解除。\n在合击状态下攻击，最后会发动合击攻击。",
+          "style": "note"
+        },
+        {
+          "x": 686,
+          "y": 270,
+          "width": 127,
+          "height": 39,
+          "text": "蓄力",
+          "style": "tag"
+        },
+        {
+          "x": 514,
+          "y": 310,
+          "width": 469,
+          "height": 124,
+          "text": "后退一段距离，提高攻击力并大量积攒 EX。\n受到攻击就会解除蓄力。\n适合准备在下回合扭转战局时使用。",
+          "style": "note"
+        }
+      ]
+    },
+    {
+      "sprite": "022_06",
+      "sourceRgbaSha256": "4e41b137de492a62686eac20252573bc79428c4643e713bf9d866952709181d6",
+      "title": "合击攻击",
+      "summary": "处于合击状态的星骑士完成各自的攻击后，还会一起发动全体攻击。",
+      "labels": [
+        {
+          "x": 26,
+          "y": 305,
+          "width": 509,
+          "height": 120,
+          "text": "参与合击的成员依次进行普通攻击和 EX 技能攻击，\n最后一起发动合击攻击，\n对全体敌人造成大量伤害！",
+          "style": "note"
+        },
+        {
+          "x": 282,
+          "y": 702,
+          "width": 459,
+          "height": 86,
+          "text": "集齐 5 人发动全员合击（FULL UNISON），\n一举扭转战局",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "022_07",
+      "sourceRgbaSha256": "23d5c1b95519c00666427bde3cba800228d62ed8f3be8ad1e4b3a05c564b70c1",
+      "title": "对决",
+      "summary": "敌我双方同时抵达 ACT 线时，触发对决（RUMBLE）。",
+      "labels": [
+        {
+          "x": 48,
+          "y": 309,
+          "width": 484,
+          "height": 72,
+          "text": "双方同时到达 ACT 线，\n便会进入对决状态",
+          "style": "note"
+        },
+        {
+          "x": 615,
+          "y": 311,
+          "width": 352,
+          "height": 94,
+          "text": "双方比拼攻击力，ATK 较高的一方获胜。\n胜方将发动攻击，并强制使对手眩晕。",
+          "style": "note"
+        }
+      ]
+    },
+    {
+      "sprite": "023_01",
+      "sourceRgbaSha256": "77cbecf80739554105c5d63789f28072d5f65c693f93dfd2c6aa6e19e599daef",
+      "title": "故事",
+      "summary": "阅读主线、星骑士和活动故事，了解星骑士们的经历。",
+      "labels": [
+        {
+          "x": 19,
+          "y": 268,
+          "width": 565,
+          "height": 116,
+          "text": "阅读星骑士的故事",
+          "style": "focus"
+        },
+        {
+          "x": 701,
+          "y": 310,
+          "width": 204,
+          "height": 40,
+          "text": "星骑士故事",
+          "style": "tag"
+        },
+        {
+          "x": 656,
+          "y": 350,
+          "width": 294,
+          "height": 61,
+          "text": "阅读各位星骑士的个人故事",
+          "style": "note"
+        },
+        {
+          "x": 655,
+          "y": 517,
+          "width": 320,
+          "height": 40,
+          "text": "活动故事档案",
+          "style": "tag"
+        },
+        {
+          "x": 636,
+          "y": 557,
+          "width": 362,
+          "height": 63,
+          "text": "回顾往期活动在内的各类活动故事",
+          "style": "note"
+        },
+        {
+          "x": 147,
+          "y": 668,
+          "width": 190,
+          "height": 43,
+          "text": "主线故事",
+          "style": "tag"
+        },
+        {
+          "x": 64,
+          "y": 711,
+          "width": 361,
+          "height": 50,
+          "text": "阅读主线剧情",
+          "style": "note"
+        },
+        {
+          "x": 611,
+          "y": 697,
+          "width": 301,
+          "height": 81,
+          "text": "阅读故事还能获得奖励",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "024_01",
+      "sourceRgbaSha256": "550bf7c7cbf3ce99f91829b7e5d8a0d06a02754fdcb78368ff590c1eb7c13d92",
+      "title": "招募",
+      "summary": "通过招募与新伙伴相遇。",
+      "labels": [
+        {
+          "x": 15,
+          "y": 267,
+          "width": 615,
+          "height": 128,
+          "text": "招募新的伙伴",
+          "style": "focus"
+        },
+        {
+          "x": 291,
+          "y": 730,
+          "width": 437,
+          "height": 52,
+          "text": "收集陆续登场的星骑士",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "025_01",
+      "sourceRgbaSha256": "c64121a31b6f8f463f1f145a368aba8345f076d40f85f2b1cbd814de2e428e72",
+      "title": "商店",
+      "summary": "购买星之宝石请前往购买部，使用道具换取奖励请前往兑换所。",
+      "labels": [
+        {
+          "x": 24,
+          "y": 268,
+          "width": 625,
+          "height": 130,
+          "text": "在商店获取各种道具",
+          "style": "focus"
+        },
+        {
+          "x": 281,
+          "y": 398,
+          "width": 102,
+          "height": 38,
+          "text": "购买部",
+          "style": "tag"
+        },
+        {
+          "x": 232,
+          "y": 436,
+          "width": 210,
+          "height": 92,
+          "text": "使用 DMM 点数\n购买星之宝石",
+          "style": "note"
+        },
+        {
+          "x": 777,
+          "y": 398,
+          "width": 102,
+          "height": 38,
+          "text": "兑换所",
+          "style": "tag"
+        },
+        {
+          "x": 710,
+          "y": 436,
+          "width": 245,
+          "height": 92,
+          "text": "使用兑换道具\n换取各种奖励",
+          "style": "note"
+        }
+      ]
+    },
+    {
+      "sprite": "026_01",
+      "sourceRgbaSha256": "96815e3bf212f177e3106dc42a5a5af4fec06e636776a3c88f6254c812d27570",
+      "title": "任务",
+      "summary": "按各项任务要求达成目标，完成后即可领取相应奖励。",
+      "labels": [
+        {
+          "x": 12,
+          "y": 266,
+          "width": 570,
+          "height": 109,
+          "text": "完成任务，领取奖励",
+          "style": "focus"
+        },
+        {
+          "x": 38,
+          "y": 395,
+          "width": 463,
+          "height": 98,
+          "text": "任务分为多种类型。\n每日任务每天刷新，每周任务每周刷新。",
+          "style": "note"
+        },
+        {
+          "x": 617,
+          "y": 393,
+          "width": 278,
+          "height": 72,
+          "text": "达成指定目标\n即可领取任务奖励",
+          "style": "note"
+        }
+      ]
+    },
+    {
+      "sprite": "026_02",
+      "sourceRgbaSha256": "8fc9eed6ae38398f64ced1ea4e5d414bed6c0775564e8594c8efea1da799b827",
+      "title": "特别任务",
+      "summary": "在「特殊」页签查看任务。部分任务需要使用 DMM 点数购买后才能解锁。",
+      "labels": [
+        {
+          "x": 13,
+          "y": 267,
+          "width": 594,
+          "height": 127,
+          "text": "挑战特别任务",
+          "style": "focus"
+        },
+        {
+          "x": 619,
+          "y": 335,
+          "width": 351,
+          "height": 69,
+          "text": "部分特别任务需要使用\nDMM 点数购买后才能解锁",
+          "style": "note"
+        }
+      ]
+    },
+    {
+      "sprite": "027_01",
+      "sourceRgbaSha256": "5adea3800f4a434407b54b0ca1988aca4b5f01e1d8fa9ec4c4b49758808ff4ac",
+      "title": "个人资料",
+      "summary": "在个人资料页更改公开资料，在详细信息页查看游戏记录。",
+      "labels": [
+        {
+          "x": 82,
+          "y": 304,
+          "width": 355,
+          "height": 67,
+          "text": "可修改玩家名、生日和个人留言",
+          "style": "note"
+        },
+        {
+          "x": 606,
+          "y": 303,
+          "width": 311,
+          "height": 70,
+          "text": "查看玩家资料和各项记录",
+          "style": "note"
+        },
+        {
+          "x": 29,
+          "y": 684,
+          "width": 543,
+          "height": 98,
+          "text": "还可更换喜爱的角色和头像框",
+          "style": "note"
+        },
+        {
+          "x": 572,
+          "y": 680,
+          "width": 437,
+          "height": 112,
+          "text": "查看个人资料",
+          "style": "focus"
+        }
+      ]
+    },
+    {
+      "sprite": "028_01",
+      "sourceRgbaSha256": "3e56ce8c90b88ec15d6e5eb5d3ccfe70d38aed0d0aeee435b301e81adbe201ce",
+      "title": "持有道具",
+      "summary": "选择道具、强化素材或碎片等分类，即可查看持有情况。",
+      "labels": [
+        {
+          "x": 41,
+          "y": 303,
+          "width": 336,
+          "height": 71,
+          "text": "查看在游戏中获得的道具",
+          "style": "note"
+        },
+        {
+          "x": 89,
+          "y": 687,
+          "width": 315,
+          "height": 68,
+          "text": "点击图标可查看道具说明",
+          "style": "note"
+        },
+        {
+          "x": 465,
+          "y": 670,
+          "width": 548,
+          "height": 119,
+          "text": "查看持有道具",
+          "style": "focus"
+        }
+      ]
+    },
+    {
+      "sprite": "029_01",
+      "sourceRgbaSha256": "6792c3c3b371487b3e682368d5c3ebef62354a1b63f0eb11c97cf8eed90cb3b9",
+      "title": "好友",
+      "summary": "关注其他玩家，也可以查看自己的粉丝。",
+      "labels": [
+        {
+          "x": 34,
+          "y": 270,
+          "width": 506,
+          "height": 108,
+          "text": "关注好友",
+          "style": "focus"
+        },
+        {
+          "x": 569,
+          "y": 317,
+          "width": 345,
+          "height": 70,
+          "text": "关注其他玩家后，\n对方会出现在关注列表中",
+          "style": "note"
+        },
+        {
+          "x": 586,
+          "y": 658,
+          "width": 314,
+          "height": 69,
+          "text": "关注你的玩家会成为你的粉丝",
+          "style": "note"
+        },
+        {
+          "x": 153,
+          "y": 715,
+          "width": 322,
+          "height": 75,
+          "text": "获得关注后可领取友情点数",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "030_01",
+      "sourceRgbaSha256": "af75419190f4d971300dcae6383e2fb7b9011ddb366c347f42596a792abfef90",
+      "title": "图鉴",
+      "summary": "查看星骑士、Sister 和装备资料，或在回忆相册中重温已看过的插图。",
+      "labels": [
+        {
+          "x": 12,
+          "y": 270,
+          "width": 656,
+          "height": 126,
+          "text": "查阅角色与装备资料",
+          "style": "focus"
+        },
+        {
+          "x": 65,
+          "y": 426,
+          "width": 153,
+          "height": 63,
+          "text": "角色图鉴",
+          "style": "tag"
+        },
+        {
+          "x": 28,
+          "y": 489,
+          "width": 219,
+          "height": 88,
+          "text": "查看星骑士和 Sister\n的个人资料",
+          "style": "note"
+        },
+        {
+          "x": 797,
+          "y": 441,
+          "width": 180,
+          "height": 43,
+          "text": "回忆相册",
+          "style": "tag"
+        },
+        {
+          "x": 801,
+          "y": 484,
+          "width": 179,
+          "height": 91,
+          "text": "查看已解锁的\n剧情插图",
+          "style": "note"
+        },
+        {
+          "x": 452,
+          "y": 672,
+          "width": 124,
+          "height": 40,
+          "text": "装备图鉴",
+          "style": "tag"
+        },
+        {
+          "x": 411,
+          "y": 712,
+          "width": 200,
+          "height": 64,
+          "text": "查看所有装备的资料",
+          "style": "note"
+        }
+      ]
+    },
+    {
+      "sprite": "031_01",
+      "sourceRgbaSha256": "25cb59dd1590e734d0b4dc9dab11787c5a40134e057291360375ad344011fe35",
+      "title": "剧情活动",
+      "summary": "通关活动关卡收集首领券，再使用首领券挑战活动首领。",
+      "labels": [
+        {
+          "x": 18,
+          "y": 274,
+          "width": 489,
+          "height": 136,
+          "text": "通关关卡后挑战首领",
+          "style": "focus"
+        },
+        {
+          "x": 322,
+          "y": 679,
+          "width": 285,
+          "height": 84,
+          "text": "使用收集到的首领券\n挑战活动首领",
+          "style": "tip"
+        },
+        {
+          "x": 415,
+          "y": 763,
+          "width": 603,
+          "height": 35,
+          "text": "首领和界面因活动而异",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "031_02",
+      "sourceRgbaSha256": "6c6bc9082cd83ffa9196906ab27d1b466a0fc43260b495cfe570880c47b71c2e",
+      "title": "活动兑换",
+      "summary": "收集活动道具，兑换活动星骑士等丰厚奖励。",
+      "labels": [
+        {
+          "x": 20,
+          "y": 270,
+          "width": 600,
+          "height": 144,
+          "text": "收集活动道具，兑换奖励",
+          "style": "focus"
+        },
+        {
+          "x": 527,
+          "y": 667,
+          "width": 334,
+          "height": 72,
+          "text": "核心奖励是本期活动星骑士",
+          "style": "note"
+        },
+        {
+          "x": 424,
+          "y": 762,
+          "width": 594,
+          "height": 36,
+          "text": "活动道具和奖励因活动而异",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "031_03",
+      "sourceRgbaSha256": "46b0cc1812b0f9951949924c821a128e255527ad1b65f6bff54203b8754a2490",
+      "title": "特别首领",
+      "summary": "每天可讨伐 1 只特别首领。击败前可反复挑战，伤害会保留到次日刷新。",
+      "labels": [
+        {
+          "x": 36,
+          "y": 266,
+          "width": 938,
+          "height": 123,
+          "text": "每日击败特别首领，领取丰厚奖励",
+          "style": "focus"
+        },
+        {
+          "x": 165,
+          "y": 632,
+          "width": 510,
+          "height": 93,
+          "text": "每天可讨伐 1 只。击败前可以无限次挑战，\n已造成的伤害会保留到次日刷新。",
+          "style": "note"
+        },
+        {
+          "x": 469,
+          "y": 741,
+          "width": 549,
+          "height": 57,
+          "text": "每天早上 5 点首领恢复全部 HP，可再次挑战\n实际界面因活动而异",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "032_01",
+      "sourceRgbaSha256": "a1532b585cc3d16e5c764de06744f06a8737287e52c9ecd0af6a3676cdc82928",
+      "title": "讨伐活动",
+      "summary": "通关消耗体力的任务或活动获取首领券，再挑战首领。",
+      "labels": [
+        {
+          "x": 23,
+          "y": 265,
+          "width": 577,
+          "height": 142,
+          "text": "击败强大的首领，获得讨伐奖章",
+          "style": "focus"
+        },
+        {
+          "x": 176,
+          "y": 678,
+          "width": 580,
+          "height": 84,
+          "text": "通关消耗体力的任务或活动，获取首领券",
+          "style": "tip"
+        },
+        {
+          "x": 420,
+          "y": 763,
+          "width": 598,
+          "height": 34,
+          "text": "首领和界面因活动而异",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "032_02",
+      "sourceRgbaSha256": "721595539ebdbcb4f3d50e6540e18f7b1c7f3d2de2b1a1505c984d7abbfcd5b8",
+      "title": "讨伐奖章",
+      "summary": "在兑换所使用收集的讨伐奖章，可换取本期活动装备等奖励。",
+      "labels": [
+        {
+          "x": 35,
+          "y": 281,
+          "width": 547,
+          "height": 143,
+          "text": "收集讨伐奖章，兑换丰厚奖励",
+          "style": "focus"
+        },
+        {
+          "x": 531,
+          "y": 676,
+          "width": 322,
+          "height": 73,
+          "text": "主要奖励为本期活动装备",
+          "style": "note"
+        },
+        {
+          "x": 563,
+          "y": 762,
+          "width": 455,
+          "height": 36,
+          "text": "具体奖励因活动而异",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "032_03",
+      "sourceRgbaSha256": "57f060854916f98514d25aad4e14e6520f5242506a3b962d02613f110ea55ac7",
+      "title": "挑战更强首领",
+      "summary": "用讨伐奖励强化星骑士和装备，再挑战等级更高的首领。",
+      "labels": [
+        {
+          "x": 28,
+          "y": 267,
+          "width": 576,
+          "height": 141,
+          "text": "用获得的奖励培养星骑士",
+          "style": "focus"
+        },
+        {
+          "x": 509,
+          "y": 521,
+          "width": 202,
+          "height": 72,
+          "text": "星骑士与 Sister 强化",
+          "style": "tip"
+        },
+        {
+          "x": 792,
+          "y": 533,
+          "width": 166,
+          "height": 56,
+          "text": "装备强化",
+          "style": "tip"
+        },
+        {
+          "x": 633,
+          "y": 667,
+          "width": 283,
+          "height": 72,
+          "text": "强化角色和装备后，\n再挑战更强的首领",
+          "style": "note"
+        },
+        {
+          "x": 32,
+          "y": 687,
+          "width": 556,
+          "height": 103,
+          "text": "挑战更高等级的首领",
+          "style": "focus"
+        }
+      ]
+    },
+    {
+      "sprite": "032_04",
+      "sourceRgbaSha256": "1d60d0444058f3a34dfe66fd44c0e85e45aaa86ac6a61c06f6c2c21d86e88fac",
+      "title": "讨伐增幅",
+      "summary": "难以击败首领时，可以开启 BOOST 增加我方伤害和 HP。",
+      "labels": [
+        {
+          "x": 18,
+          "y": 275,
+          "width": 566,
+          "height": 150,
+          "text": "开启 BOOST，提高伤害",
+          "style": "focus"
+        },
+        {
+          "x": 584,
+          "y": 322,
+          "width": 338,
+          "height": 80,
+          "text": "更轻松地推进战斗",
+          "style": "tip"
+        },
+        {
+          "x": 570,
+          "y": 487,
+          "width": 422,
+          "height": 68,
+          "text": "除了提高伤害，BOOST 还能增加我方队伍的 HP",
+          "style": "note"
+        },
+        {
+          "x": 418,
+          "y": 762,
+          "width": 600,
+          "height": 36,
+          "text": "首领和界面因活动而异",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "032_05",
+      "sourceRgbaSha256": "65fb7d79051dd7961c2d4e802229643cf75d1d6be634a96294b0983285b77acd",
+      "title": "讨伐模式",
+      "summary": "使用活动首页的切换按钮，在普通模式和伤害挑战之间切换。",
+      "labels": [
+        {
+          "x": 308,
+          "y": 273,
+          "width": 187,
+          "height": 41,
+          "text": "切换模式",
+          "style": "tag"
+        },
+        {
+          "x": 118,
+          "y": 315,
+          "width": 573,
+          "height": 65,
+          "text": "点击图示按钮，选择「伤害挑战」或「普通模式」",
+          "style": "note"
+        },
+        {
+          "x": 145,
+          "y": 688,
+          "width": 189,
+          "height": 49,
+          "text": "普通模式",
+          "style": "tip"
+        },
+        {
+          "x": 600,
+          "y": 709,
+          "width": 259,
+          "height": 51,
+          "text": "伤害挑战",
+          "style": "tip"
+        },
+        {
+          "x": 418,
+          "y": 762,
+          "width": 600,
+          "height": 36,
+          "text": "首领和界面因活动而异",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "033_01",
+      "sourceRgbaSha256": "15e7162969f40a2a14a789a60e630d479c0834863f3f0b3836f89bc35230bc55",
+      "title": "帮助",
+      "summary": "本页尚无详细内容。",
+      "labels": [
+        {
+          "x": 261,
+          "y": 487,
+          "width": 504,
+          "height": 51,
+          "text": "此处将显示教程图片",
+          "style": "note"
+        }
+      ]
+    },
+    {
+      "sprite": "033_02",
+      "sourceRgbaSha256": "15e7162969f40a2a14a789a60e630d479c0834863f3f0b3836f89bc35230bc55",
+      "title": "帮助",
+      "summary": "本页尚无详细内容。",
+      "labels": [
+        {
+          "x": 261,
+          "y": 487,
+          "width": 504,
+          "height": 51,
+          "text": "此处将显示教程图片",
+          "style": "note"
+        }
+      ]
+    },
+    {
+      "sprite": "033_03",
+      "sourceRgbaSha256": "15e7162969f40a2a14a789a60e630d479c0834863f3f0b3836f89bc35230bc55",
+      "title": "帮助",
+      "summary": "本页尚无详细内容。",
+      "labels": [
+        {
+          "x": 261,
+          "y": 487,
+          "width": 504,
+          "height": 51,
+          "text": "此处将显示教程图片",
+          "style": "note"
+        }
+      ]
+    },
+    {
+      "sprite": "034_01",
+      "sourceRgbaSha256": "72189344e42bea8b6706ccfa46cdcb45972ab33a027a1f3e18023fdd5b1e3a6e",
+      "title": "新手指引",
+      "summary": "从底部「任务」入口开始，推进主线并收集装备。",
+      "labels": [
+        {
+          "x": 39,
+          "y": 278,
+          "width": 496,
+          "height": 99,
+          "text": "挑战任务",
+          "style": "focus"
+        },
+        {
+          "x": 799,
+          "y": 298,
+          "width": 108,
+          "height": 45,
+          "text": "任务",
+          "style": "note"
+        },
+        {
+          "x": 207,
+          "y": 405,
+          "width": 317,
+          "height": 71,
+          "text": "进入任务页面，\n推进星骑士的主线任务",
+          "style": "note"
+        },
+        {
+          "x": 606,
+          "y": 398,
+          "width": 350,
+          "height": 100,
+          "text": "任务有机会掉落装备。\n给星骑士穿上装备，\n再去挑战其他关卡。",
+          "style": "note"
+        }
+      ]
+    },
+    {
+      "sprite": "034_02",
+      "sourceRgbaSha256": "05d346519092ed3f63c9fb6862b691f047b4e3a799ede043934d11893b2b3f30",
+      "title": "新手指引",
+      "summary": "前往「故事」，推进主线剧情来解锁新任务。",
+      "labels": [
+        {
+          "x": 13,
+          "y": 265,
+          "width": 548,
+          "height": 133,
+          "text": "推进主线，解锁更多内容",
+          "style": "focus"
+        },
+        {
+          "x": 789,
+          "y": 299,
+          "width": 122,
+          "height": 44,
+          "text": "故事",
+          "style": "note"
+        },
+        {
+          "x": 41,
+          "y": 694,
+          "width": 358,
+          "height": 71,
+          "text": "阅读主线故事后\n会解锁新的任务",
+          "style": "note"
+        },
+        {
+          "x": 618,
+          "y": 683,
+          "width": 357,
+          "height": 94,
+          "text": "可以阅读主线故事，\n也可以查看各位星骑士的个人故事",
+          "style": "note"
+        }
+      ]
+    },
+    {
+      "sprite": "034_03",
+      "sourceRgbaSha256": "247a9859b593a0c89f301202e296be797fc9b71b984dd83e9c05387e3c951fd8",
+      "title": "新手指引",
+      "summary": "在「星骑士」中提高亲密度等级，解锁相应角色的个人故事。",
+      "labels": [
+        {
+          "x": 14,
+          "y": 268,
+          "width": 581,
+          "height": 129,
+          "text": "提升亲密度，解锁更多剧情",
+          "style": "focus"
+        },
+        {
+          "x": 30,
+          "y": 416,
+          "width": 403,
+          "height": 69,
+          "text": "提高亲密度等级\n就能解锁星骑士故事",
+          "style": "note"
+        },
+        {
+          "x": 670,
+          "y": 307,
+          "width": 307,
+          "height": 102,
+          "text": "继续提升亲密度\n还可解锁该角色的特别剧情",
+          "style": "note"
+        },
+        {
+          "x": 103,
+          "y": 537,
+          "width": 104,
+          "height": 41,
+          "text": "星骑士",
+          "style": "note"
+        }
+      ]
+    },
+    {
+      "sprite": "034_04",
+      "sourceRgbaSha256": "f8462b58a1d3a0fbbceda1f1c40a115330ddcce0346e4059bd9a18d0e3a820cd",
+      "title": "新手指引",
+      "summary": "从首页进入任务页，查看新手任务和对应奖励。",
+      "labels": [
+        {
+          "x": 21,
+          "y": 270,
+          "width": 443,
+          "height": 126,
+          "text": "完成新手任务",
+          "style": "focus"
+        },
+        {
+          "x": 561,
+          "y": 704,
+          "width": 387,
+          "height": 72,
+          "text": "达成新手任务的目标，\n即可获得多种实用道具",
+          "style": "note"
+        }
+      ]
+    },
+    {
+      "sprite": "035_01",
+      "sourceRgbaSha256": "fa9a7934c7bba39e20ba7ae16a688a8ef174b1391c238bb7cf0ab3953df6d4a7",
+      "title": "奖池抽选",
+      "summary": "通关任务获得抽选卡。抽齐本池的主要奖励后，即可前往下一个奖池。",
+      "labels": [
+        {
+          "x": 664,
+          "y": 325,
+          "width": 158,
+          "height": 34,
+          "text": "进入下一奖池",
+          "style": "note"
+        },
+        {
+          "x": 631,
+          "y": 423,
+          "width": 329,
+          "height": 112,
+          "text": "抽齐主要奖励后即可切换至下一奖池，\n也可以留在当前奖池，\n继续抽取剩下的奖励。",
+          "style": "note"
+        },
+        {
+          "x": 46,
+          "y": 684,
+          "width": 264,
+          "height": 92,
+          "text": "使用通关任务获得的\n奖池抽选卡参与抽选",
+          "style": "note"
+        },
+        {
+          "x": 434,
+          "y": 616,
+          "width": 574,
+          "height": 141,
+          "text": "参加抽选，获取主要奖励",
+          "style": "focus"
+        },
+        {
+          "x": 462,
+          "y": 762,
+          "width": 556,
+          "height": 35,
+          "text": "实际界面因活动而异",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "036_01",
+      "sourceRgbaSha256": "3458ddbe1eb3bb760e6752342aa2515e9c9404aa4e4705fb168cdd5e527b491c",
+      "title": "数据关联",
+      "summary": "DMM GAMES／FANZA GAMES 端可从菜单进入「数据关联」。",
+      "labels": [
+        {
+          "x": 31,
+          "y": 263,
+          "width": 622,
+          "height": 132,
+          "text": "数据关联流程 · 网页及电脑端",
+          "style": "focus"
+        },
+        {
+          "x": 99,
+          "y": 438,
+          "width": 200,
+          "height": 50,
+          "text": "1  在菜单中选择数据关联",
+          "style": "tag"
+        },
+        {
+          "x": 378,
+          "y": 497,
+          "width": 213,
+          "height": 52,
+          "text": "2  设置关联密码",
+          "style": "tag"
+        },
+        {
+          "x": 695,
+          "y": 347,
+          "width": 185,
+          "height": 49,
+          "text": "3  记下 ID 和密码",
+          "style": "tag"
+        },
+        {
+          "x": 470,
+          "y": 699,
+          "width": 380,
+          "height": 68,
+          "text": "请妥善保管玩家 ID 和关联密码，\n不要告诉他人。",
+          "style": "note"
+        }
+      ]
+    },
+    {
+      "sprite": "036_02",
+      "sourceRgbaSha256": "36d051197b8a41d842d8fc1df6a2cf7a6e4a6b317ff2b4124b820f2cfa211b7c",
+      "title": "数据关联",
+      "summary": "在 iOS 或 Google Play 版标题画面选择「数据关联」，核对账号后确认。",
+      "labels": [
+        {
+          "x": 42,
+          "y": 263,
+          "width": 613,
+          "height": 127,
+          "text": "数据关联流程 · 手机端",
+          "style": "focus"
+        },
+        {
+          "x": 166,
+          "y": 391,
+          "width": 164,
+          "height": 48,
+          "text": "1  从标题画面进入",
+          "style": "tag"
+        },
+        {
+          "x": 195,
+          "y": 571,
+          "width": 280,
+          "height": 75,
+          "text": "2  输入先前记下的\n玩家 ID 和关联密码",
+          "style": "tag"
+        },
+        {
+          "x": 502,
+          "y": 393,
+          "width": 129,
+          "height": 43,
+          "text": "3  核对账号",
+          "style": "tag"
+        },
+        {
+          "x": 464,
+          "y": 657,
+          "width": 393,
+          "height": 56,
+          "text": "请仔细阅读注意事项再进行关联",
+          "style": "note"
+        },
+        {
+          "x": 10,
+          "y": 734,
+          "width": 690,
+          "height": 63,
+          "text": "图示为将 DMM／FANZA GAMES 的数据关联到手机端。\n如需反向关联，请先在手机端生成密码，再到电脑端输入。",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "037_01",
+      "sourceRgbaSha256": "41f26f79bc6eaf3e874d7263609bdc367dc72a765abadee6681740478f84e7c8",
+      "title": "种族交流会",
+      "summary": "选择目标并使用交流会券解锁。每个已解锁的首领最多可挑战 3 次。",
+      "labels": [
+        {
+          "x": 10,
+          "y": 267,
+          "width": 578,
+          "height": 127,
+          "text": "使用交流会券解锁首领",
+          "style": "focus"
+        },
+        {
+          "x": 704,
+          "y": 346,
+          "width": 286,
+          "height": 72,
+          "text": "解锁后最多可挑战 3 次",
+          "style": "note"
+        },
+        {
+          "x": 260,
+          "y": 702,
+          "width": 209,
+          "height": 68,
+          "text": "选择并解锁\n想要挑战的首领",
+          "style": "note"
+        },
+        {
+          "x": 482,
+          "y": 762,
+          "width": 536,
+          "height": 35,
+          "text": "3 次挑战中，每名星骑士和 Sister 各限使用 1 次",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "037_02",
+      "sourceRgbaSha256": "373aa7f31265f2cf149ec1f689fa990e339e6db3a01c82c7b4c9394bc0a524eb",
+      "title": "限时种族交流会",
+      "summary": "特别首领限时登场。3 次挑战之间会继承首领的剩余 HP。",
+      "labels": [
+        {
+          "x": 48,
+          "y": 266,
+          "width": 589,
+          "height": 118,
+          "text": "迎战限时特别首领",
+          "style": "focus"
+        },
+        {
+          "x": 660,
+          "y": 394,
+          "width": 336,
+          "height": 98,
+          "text": "3 次挑战会继承首领剩余 HP，\n争取在次数用尽前将其击败！",
+          "style": "note"
+        }
+      ]
+    },
+    {
+      "sprite": "037_03",
+      "sourceRgbaSha256": "6370eef475b57a668add5ddd4b005dd95495f1c6bdf9418d3b376a0d3ab689f2",
+      "title": "特别讨伐奖励",
+      "summary": "击败特别首领获得专用凭证，再用凭证换取限定装备。",
+      "labels": [
+        {
+          "x": 34,
+          "y": 276,
+          "width": 903,
+          "height": 131,
+          "text": "讨伐特别首领，兑换限定装备",
+          "style": "focus"
+        }
+      ]
+    },
+    {
+      "sprite": "038_01",
+      "sourceRgbaSha256": "b9e93d4876d9ef25b6ed1e3047a127e5767d8062aea4529a2ea5dbac701f9492",
+      "title": "新春奖池抽选",
+      "summary": "参加活动或完成任务获得御神签券，用券参加新春抽选。",
+      "labels": [
+        {
+          "x": 664,
+          "y": 325,
+          "width": 158,
+          "height": 34,
+          "text": "进入下一奖池",
+          "style": "note"
+        },
+        {
+          "x": 654,
+          "y": 428,
+          "width": 281,
+          "height": 78,
+          "text": "抽完全部奖励后，\n切换到下一奖池",
+          "style": "note"
+        },
+        {
+          "x": 159,
+          "y": 549,
+          "width": 133,
+          "height": 37,
+          "text": "抽取 10 次",
+          "style": "tip"
+        },
+        {
+          "x": 40,
+          "y": 686,
+          "width": 320,
+          "height": 75,
+          "text": "参加新春奖池抽选，\n赢取丰厚奖励",
+          "style": "note"
+        },
+        {
+          "x": 338,
+          "y": 582,
+          "width": 676,
+          "height": 87,
+          "text": "参加活动或完成任务",
+          "style": "focus"
+        },
+        {
+          "x": 389,
+          "y": 669,
+          "width": 628,
+          "height": 98,
+          "text": "使用获得的御神签券参加抽选",
+          "style": "tip"
+        },
+        {
+          "x": 562,
+          "y": 767,
+          "width": 456,
+          "height": 31,
+          "text": "获取方式因活动而异",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "042_01",
+      "sourceRgbaSha256": "a03b8860c617c60e3d852b1ea927a7e6a14c659a936baf044a4ec5860a7e1354",
+      "title": "里·菲尼斯塔",
+      "summary": "反复挑战高难度关卡。提高各层得分，积攒星星领取奖杯。",
+      "labels": [
+        {
+          "x": 36,
+          "y": 268,
+          "width": 588,
+          "height": 108,
+          "text": "挑战里·菲尼斯塔",
+          "style": "focus"
+        },
+        {
+          "x": 36,
+          "y": 378,
+          "width": 263,
+          "height": 73,
+          "text": "超高难度任务\n不限挑战次数",
+          "style": "note"
+        },
+        {
+          "x": 602,
+          "y": 376,
+          "width": 393,
+          "height": 75,
+          "text": "各层通关得分达到目标后\n即可获得相应奖励",
+          "style": "tag"
+        },
+        {
+          "x": 680,
+          "y": 688,
+          "width": 310,
+          "height": 73,
+          "text": "累计获得的星星达到指定数量\n即可获得奖杯",
+          "style": "note"
+        }
+      ]
+    },
+    {
+      "sprite": "043_01",
+      "sourceRgbaSha256": "f275e9db5b1ec435d826606c93ce811702b6a8bd30ddaab6948104926629abf9",
+      "title": "全服收集活动",
+      "summary": "为圣诞大作战收集圣诞马克杯。个人和全服收集进度可在活动页查看。",
+      "labels": [
+        {
+          "x": 212,
+          "y": 643,
+          "width": 786,
+          "height": 155,
+          "text": "圣诞大作战\n一起收集圣诞马克杯！",
+          "style": "focus"
+        }
+      ]
+    },
+    {
+      "sprite": "043_02",
+      "sourceRgbaSha256": "3572cbd3ac8df8af54c2ab2f48a1f80e28d8f0dcf385ebb2dd166fcb2494c10d",
+      "title": "全服收集活动",
+      "summary": "通关需要消耗体力的关卡，即可获得圣诞马克杯。",
+      "labels": [
+        {
+          "x": 11,
+          "y": 271,
+          "width": 1004,
+          "height": 129,
+          "text": "通关消耗体力的关卡，获得圣诞马克杯",
+          "style": "focus"
+        },
+        {
+          "x": 377,
+          "y": 670,
+          "width": 607,
+          "height": 121,
+          "text": "收集更多马克杯，领取丰厚奖励",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "044_01",
+      "sourceRgbaSha256": "ae5330c0b1597f596ec72c8e1118011675cf675019d473edaa5a8a98107b92f9",
+      "title": "挑战活动",
+      "summary": "根据活动主题编组，使用符合所属等指定条件的星骑士挑战首领。",
+      "labels": [
+        {
+          "x": 13,
+          "y": 275,
+          "width": 521,
+          "height": 138,
+          "text": "按主题编组，挑战强敌",
+          "style": "focus"
+        },
+        {
+          "x": 571,
+          "y": 322,
+          "width": 409,
+          "height": 72,
+          "text": "将符合所属等特定条件的星骑士编入队伍，\n争取战斗胜利",
+          "style": "note"
+        },
+        {
+          "x": 150,
+          "y": 705,
+          "width": 467,
+          "height": 82,
+          "text": "击败活动首领，争取更高等级的奖杯",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "045_01",
+      "sourceRgbaSha256": "77032b95542eae269b6010c192f23d453678cf0c61d6641d897a32a67a543b4b",
+      "title": "Sister 技能",
+      "summary": "消耗对应素材，提升 Sister 技能的效果。",
+      "labels": [
+        {
+          "x": 70,
+          "y": 291,
+          "width": 210,
+          "height": 70,
+          "text": "消耗所需道具",
+          "style": "note"
+        },
+        {
+          "x": 610,
+          "y": 296,
+          "width": 291,
+          "height": 53,
+          "text": "强化 Sister 技能！",
+          "style": "tag"
+        },
+        {
+          "x": 118,
+          "y": 677,
+          "width": 351,
+          "height": 94,
+          "text": "技能等级越高，效果越强",
+          "style": "tip"
+        },
+        {
+          "x": 508,
+          "y": 661,
+          "width": 496,
+          "height": 128,
+          "text": "强化 Sister 的技能",
+          "style": "focus"
+        }
+      ]
+    },
+    {
+      "sprite": "045_02",
+      "sourceRgbaSha256": "16ee21f38fce97366ec4aefd721541394577876965702ad69ec12d1e77747209",
+      "title": "Sister 能力解放",
+      "summary": "主动技能和队伍技能都达到 LV10 后，即可解放能力。",
+      "labels": [
+        {
+          "x": 26,
+          "y": 267,
+          "width": 392,
+          "height": 81,
+          "text": "解放能力",
+          "style": "focus"
+        },
+        {
+          "x": 72,
+          "y": 361,
+          "width": 389,
+          "height": 70,
+          "text": "主动技能和队伍技能均达到 LV10\n即可进行能力解放",
+          "style": "note"
+        },
+        {
+          "x": 642,
+          "y": 306,
+          "width": 244,
+          "height": 77,
+          "text": "大幅强化技能效果！",
+          "style": "tag"
+        },
+        {
+          "x": 306,
+          "y": 650,
+          "width": 169,
+          "height": 37,
+          "text": "能力解放",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "045_03",
+      "sourceRgbaSha256": "425903a8ca4190a2bfb477a0baa7915a1fdfb68deedcbd8d84c604d81429432c",
+      "title": "Sister 界限突破",
+      "summary": "完成能力解放的 Sister 可以进行界限突破，继续强化技能。",
+      "labels": [
+        {
+          "x": 24,
+          "y": 267,
+          "width": 395,
+          "height": 81,
+          "text": "进行界限突破",
+          "style": "focus"
+        },
+        {
+          "x": 81,
+          "y": 362,
+          "width": 372,
+          "height": 72,
+          "text": "已完成能力解放的 Sister\n可进行界限突破",
+          "style": "note"
+        },
+        {
+          "x": 650,
+          "y": 284,
+          "width": 239,
+          "height": 79,
+          "text": "进一步强化技能！",
+          "style": "tag"
+        },
+        {
+          "x": 309,
+          "y": 653,
+          "width": 162,
+          "height": 36,
+          "text": "界限突破",
+          "style": "note"
+        }
+      ]
+    },
+    {
+      "sprite": "046_01",
+      "sourceRgbaSha256": "edfe43bcffb1729a356f3233b9818311d39cd402c4e3636ea5a1d1a90a08668d",
+      "title": "人气投票",
+      "summary": "为喜欢的星骑士投票。",
+      "labels": [
+        {
+          "x": 31,
+          "y": 661,
+          "width": 964,
+          "height": 117,
+          "text": "为喜欢的星骑士投上一票！\n名列前茅的星骑士或许会收获惊喜……",
+          "style": "focus"
+        }
+      ]
+    },
+    {
+      "sprite": "047_01",
+      "sourceRgbaSha256": "7881e7e96b8f886d56bebe05a13af3fd1495ef2a28ea2b70f30f6a1d749db1f1",
+      "title": "七夕奖池抽选",
+      "summary": "参加首领连战或完成每日任务获得七夕抽奖券，用券抽取奖励。",
+      "labels": [
+        {
+          "x": 664,
+          "y": 325,
+          "width": 158,
+          "height": 34,
+          "text": "进入下一奖池",
+          "style": "note"
+        },
+        {
+          "x": 654,
+          "y": 428,
+          "width": 281,
+          "height": 78,
+          "text": "抽完全部奖励后，\n切换到下一奖池",
+          "style": "note"
+        },
+        {
+          "x": 159,
+          "y": 549,
+          "width": 133,
+          "height": 37,
+          "text": "抽取 10 次",
+          "style": "tip"
+        },
+        {
+          "x": 40,
+          "y": 686,
+          "width": 320,
+          "height": 75,
+          "text": "参加七夕奖池抽选，\n赢取丰厚奖励",
+          "style": "note"
+        },
+        {
+          "x": 338,
+          "y": 586,
+          "width": 678,
+          "height": 81,
+          "text": "参加首领连战或完成每日任务",
+          "style": "focus"
+        },
+        {
+          "x": 380,
+          "y": 667,
+          "width": 636,
+          "height": 119,
+          "text": "使用获得的七夕抽奖券参与抽选",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "048_01",
+      "sourceRgbaSha256": "530da7ae3ddb3ac0f20b09cd05a8293dc6d643507b2a7f053d189792978a0379",
+      "title": "首领连战",
+      "summary": "连续迎战各路首领，每位首领都可以反复挑战。",
+      "labels": [
+        {
+          "x": 14,
+          "y": 273,
+          "width": 525,
+          "height": 130,
+          "text": "逐个击败来袭的首领",
+          "style": "focus"
+        },
+        {
+          "x": 639,
+          "y": 317,
+          "width": 322,
+          "height": 69,
+          "text": "击败强大的首领，获得丰厚奖励",
+          "style": "note"
+        },
+        {
+          "x": 461,
+          "y": 742,
+          "width": 557,
+          "height": 56,
+          "text": "首领可以反复挑战，界面因活动而异",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "049_01",
+      "sourceRgbaSha256": "2323326304774056a928703267be60059e32bb8fd3fbadda6be4681aaf36d266",
+      "title": "英雄特训",
+      "summary": "为迎接平行世界的战斗，阿波罗将担任你的特训对手。",
+      "labels": [
+        {
+          "x": 11,
+          "y": 268,
+          "width": 591,
+          "height": 136,
+          "text": "与阿波罗一起备战平行世界",
+          "style": "focus"
+        },
+        {
+          "x": 86,
+          "y": 492,
+          "width": 199,
+          "height": 122,
+          "text": "让你见识一下\n我长大后的力量！",
+          "style": "note"
+        },
+        {
+          "x": 187,
+          "y": 630,
+          "width": 803,
+          "height": 135,
+          "text": "战胜不同形态的阿波罗，赢取丰厚奖励",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "050_01",
+      "sourceRgbaSha256": "5554979081d224333aae2cae6477411fe8eed8804bf0322d262c0d8dea632525",
+      "title": "世界讨伐战",
+      "summary": "全服玩家协力救出堕落的守护天使。可以租借好友的星骑士出战。",
+      "labels": [
+        {
+          "x": 39,
+          "y": 267,
+          "width": 889,
+          "height": 128,
+          "text": "集结全服之力，救出守护天使",
+          "style": "focus"
+        },
+        {
+          "x": 20,
+          "y": 397,
+          "width": 283,
+          "height": 96,
+          "text": "使用租借功能，\n借用好友的星骑士参战",
+          "style": "note"
+        },
+        {
+          "x": 520,
+          "y": 763,
+          "width": 498,
+          "height": 35,
+          "text": "活动首页因活动而异",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "050_02",
+      "sourceRgbaSha256": "c5c36f72da343ea45e33a2ecdce5935e39342ff925558d8300a404921c96dcb7",
+      "title": "世界讨伐战",
+      "summary": "每天发放 5 张五芒星券，用于挑战堕天使。",
+      "labels": [
+        {
+          "x": 17,
+          "y": 266,
+          "width": 822,
+          "height": 164,
+          "text": "使用每天发放的 5 张五芒星券\n挑战堕天使",
+          "style": "focus"
+        },
+        {
+          "x": 762,
+          "y": 629,
+          "width": 226,
+          "height": 96,
+          "text": "活动期间会逐日开放\n新的堕天使",
+          "style": "note"
+        },
+        {
+          "x": 568,
+          "y": 746,
+          "width": 450,
+          "height": 52,
+          "text": "也可挑战已讨伐的堕天使\n首领因活动而异",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "050_03",
+      "sourceRgbaSha256": "3eada3af075dab1249cf8efb33ac259f3002eab9ca05872d790f97ed1ea809e5",
+      "title": "世界讨伐战",
+      "summary": "赢得战斗，和全服玩家一起将堕天使的世界 HP 降到 0。",
+      "labels": [
+        {
+          "x": 15,
+          "y": 267,
+          "width": 1002,
+          "height": 164,
+          "text": "战胜堕天使，削减全服共享的世界 HP",
+          "style": "focus"
+        },
+        {
+          "x": 38,
+          "y": 486,
+          "width": 261,
+          "height": 70,
+          "text": "讨伐成功后\n可获得讨伐奖励",
+          "style": "note"
+        },
+        {
+          "x": 215,
+          "y": 738,
+          "width": 803,
+          "height": 60,
+          "text": "只有参加过对应堕天使战斗的玩家才能领奖，讨伐完成后参战也可领取\n首领因活动而异",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "050_04",
+      "sourceRgbaSha256": "aef758bb5c38bea6a93e139e1c26a95a4ff2d6b0d0c592d47a80158550978c42",
+      "title": "世界讨伐战",
+      "summary": "在活动兑换所使用五芒星奖章换取报酬。",
+      "labels": [
+        {
+          "x": 23,
+          "y": 265,
+          "width": 778,
+          "height": 141,
+          "text": "收集五芒星奖章，兑换丰厚奖励",
+          "style": "focus"
+        },
+        {
+          "x": 564,
+          "y": 762,
+          "width": 454,
+          "height": 36,
+          "text": "实际奖励因活动而异",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "051_01",
+      "sourceRgbaSha256": "23ef901d4ab73707fe223b3d93999529d7b84808b8afd89a0b3e94869e2c05a8",
+      "title": "租借星骑士",
+      "summary": "可设置自己的支援角色，也可在编组时借用好友的星骑士。",
+      "labels": [
+        {
+          "x": 14,
+          "y": 272,
+          "width": 620,
+          "height": 140,
+          "text": "设置可供好友租借的星骑士",
+          "style": "focus"
+        },
+        {
+          "x": 666,
+          "y": 311,
+          "width": 312,
+          "height": 73,
+          "text": "在编组画面中选择\n要向好友租借的星骑士",
+          "style": "note"
+        },
+        {
+          "x": 197,
+          "y": 673,
+          "width": 328,
+          "height": 99,
+          "text": "供人租借的星骑士战力越高，\n可获得的特尔斯就越多",
+          "style": "note"
+        },
+        {
+          "x": 591,
+          "y": 763,
+          "width": 427,
+          "height": 35,
+          "text": "仅部分活动可使用租借的星骑士",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "052_01",
+      "sourceRgbaSha256": "8e48c528867e6efd74a1cd944ca0a4a29f596f75eb1ff369f9da6554ca2a6a9f",
+      "title": "新手任务",
+      "summary": "新手任务每天陆续开放，完成第 3 天和全部任务可分别领取特别奖励。",
+      "labels": [
+        {
+          "x": 18,
+          "y": 263,
+          "width": 889,
+          "height": 155,
+          "text": "完成每天开放的新手任务，获取丰厚奖励",
+          "style": "focus"
+        },
+        {
+          "x": 31,
+          "y": 663,
+          "width": 418,
+          "height": 80,
+          "text": "完成全部新手任务后，可获得足够\n兑换 1 名 Sister 的妹星之力",
+          "style": "note"
+        },
+        {
+          "x": 595,
+          "y": 630,
+          "width": 405,
+          "height": 114,
+          "text": "完成第 3 天的全部任务，\n可获得用于自选 ★3 星骑士的道具",
+          "style": "note"
+        },
+        {
+          "x": 574,
+          "y": 762,
+          "width": 443,
+          "height": 36,
+          "text": "在「Sister 兑换所」使用妹星之力",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "053_01",
+      "sourceRgbaSha256": "aaa575ad31f9e5036fc5c5df922fa9c514b8ce998fe2c9b7492ddaf03088fe41",
+      "title": "世界讨伐战",
+      "summary": "协力击败所有堕天使后，最终首领将以个人战的形式开放。",
+      "labels": [
+        {
+          "x": 11,
+          "y": 263,
+          "width": 869,
+          "height": 176,
+          "text": "再战堕天使，和全服玩家一起削减世界 HP",
+          "style": "focus"
+        },
+        {
+          "x": 516,
+          "y": 440,
+          "width": 406,
+          "height": 108,
+          "text": "击败所有堕天使后，解锁最终首领\n「深渊玛格达莉娜」",
+          "style": "tag"
+        },
+        {
+          "x": 586,
+          "y": 623,
+          "width": 278,
+          "height": 101,
+          "text": "造成的伤害会保留，\n可反复挑战直至通关",
+          "style": "note"
+        },
+        {
+          "x": 392,
+          "y": 761,
+          "width": 626,
+          "height": 37,
+          "text": "最终首领为个人战，需要独自将其 HP 降到 0",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "054_01",
+      "sourceRgbaSha256": "8fb36b668933817785e6be14ed9209329f43851c3491b4ad1d63477bfc895340",
+      "title": "赛季通行证",
+      "summary": "完成每日任务和通行证专属特别任务，积攒赛季 PT 领取奖励。",
+      "labels": [
+        {
+          "x": 86,
+          "y": 267,
+          "width": 648,
+          "height": 132,
+          "text": "积攒赛季 PT，解锁丰厚奖励",
+          "style": "focus"
+        },
+        {
+          "x": 528,
+          "y": 678,
+          "width": 466,
+          "height": 95,
+          "text": "赛季 PT 可通过完成每日任务\n和专属特别任务获得",
+          "style": "note"
+        }
+      ]
+    },
+    {
+      "sprite": "055_01",
+      "sourceRgbaSha256": "3d094dbea069bd4f6f6d4bbd6b9e62e3d57fa68e6d416e6f4bef4089c17f998a",
+      "title": "奖杯",
+      "summary": "参加指定活动，收集不同的奖杯。",
+      "labels": [
+        {
+          "x": 25,
+          "y": 279,
+          "width": 675,
+          "height": 127,
+          "text": "参加活动，收集奖杯",
+          "style": "focus"
+        },
+        {
+          "x": 629,
+          "y": 764,
+          "width": 389,
+          "height": 34,
+          "text": "只有部分活动会提供奖杯",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "056_01",
+      "sourceRgbaSha256": "01eeac0a2d923b05589d061b8912e8cf678ec9aac7964483c8ef98d6d82ab338",
+      "title": "总力战",
+      "summary": "指挥多支队伍，在限定战斗次数内击败首领。",
+      "labels": [
+        {
+          "x": 10,
+          "y": 273,
+          "width": 618,
+          "height": 134,
+          "text": "指挥多支队伍，合力挑战强敌",
+          "style": "focus"
+        },
+        {
+          "x": 37,
+          "y": 692,
+          "width": 254,
+          "height": 41,
+          "text": "选择要挑战的首领",
+          "style": "note"
+        },
+        {
+          "x": 448,
+          "y": 687,
+          "width": 291,
+          "height": 60,
+          "text": "战斗次数有限，\n需在规定次数内击败首领",
+          "style": "note"
+        },
+        {
+          "x": 612,
+          "y": 763,
+          "width": 405,
+          "height": 35,
+          "text": "每名星骑士和 Sister 只能出击 1 次",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "056_02",
+      "sourceRgbaSha256": "7fa67ff46fd48d317ccfe08602f700c590e44469b850c76b07ebe30031cb76f0",
+      "title": "总力战轮次",
+      "summary": "达到规定的击败次数并赢得全部轮次，方可获得讨伐奖励。",
+      "labels": [
+        {
+          "x": 17,
+          "y": 270,
+          "width": 616,
+          "height": 135,
+          "text": "赢下所有轮次，获得讨伐奖励",
+          "style": "focus"
+        },
+        {
+          "x": 420,
+          "y": 693,
+          "width": 320,
+          "height": 73,
+          "text": "需要击败首领规定次数，\n才能完成讨伐",
+          "style": "note"
+        }
+      ]
+    },
+    {
+      "sprite": "056_03",
+      "sourceRgbaSha256": "4f1814a83acfac6897160810ef9f00cb759bef6f484fabb2df0b3c8e4d98346c",
+      "title": "总力战 WEAK 槽",
+      "summary": "在敌人发动 SP 技能前清空 WEAK 槽，使敌人进入破防状态。",
+      "labels": [
+        {
+          "x": 20,
+          "y": 269,
+          "width": 524,
+          "height": 116,
+          "text": "总力战的 WEAK 槽",
+          "style": "focus"
+        },
+        {
+          "x": 750,
+          "y": 268,
+          "width": 261,
+          "height": 90,
+          "text": "破防失败\n敌人发动 SP 技能",
+          "style": "tip"
+        },
+        {
+          "x": 504,
+          "y": 484,
+          "width": 114,
+          "height": 50,
+          "text": "失败",
+          "style": "tag"
+        },
+        {
+          "x": 503,
+          "y": 618,
+          "width": 98,
+          "height": 56,
+          "text": "成功",
+          "style": "tag"
+        },
+        {
+          "x": 694,
+          "y": 699,
+          "width": 318,
+          "height": 93,
+          "text": "破防成功！\n趁机造成大量伤害",
+          "style": "tip"
+        },
+        {
+          "x": 144,
+          "y": 700,
+          "width": 347,
+          "height": 67,
+          "text": "清空 WEAK 槽后，\n敌人会破防（BREAK）并被削弱",
+          "style": "note"
+        }
+      ]
+    },
+    {
+      "sprite": "056_04",
+      "sourceRgbaSha256": "9b937c9585027f0f1559f647fadb37a998e82ac511156eae2fbb8b56c0c2f0d8",
+      "title": "总力战挑战关卡",
+      "summary": "进入挑战关卡，以全部轮次的合计分数一较高下。",
+      "labels": [
+        {
+          "x": 13,
+          "y": 266,
+          "width": 850,
+          "height": 146,
+          "text": "挑战关卡登场！\n比拼所有轮次的总分",
+          "style": "focus"
+        }
+      ]
+    },
+    {
+      "sprite": "057_01",
+      "sourceRgbaSha256": "71135e2a396168ebe59f3fa4c522d1eabe4162645589d9e19358d997cba9ca36",
+      "title": "里·菲尼斯塔",
+      "summary": "克劳迪亚的挑战书  「来接受余的挑战吧！」",
+      "labels": [],
+      "posterTop": 699
+    },
+    {
+      "sprite": "057_02",
+      "sourceRgbaSha256": "e8efdbecf36494fea70a03c0e762e00beb85d33468624652ce022326c9be1a2c",
+      "title": "1.5 周年纪念总力战联动",
+      "summary": "这次玩过头了！？暴怒的通托罗！",
+      "labels": [],
+      "posterTop": 579
+    },
+    {
+      "sprite": "058_01",
+      "sourceRgbaSha256": "514452a04d2178d12a9ba415a73640d87194a7a8f9e591f22336c09825bb7609",
+      "title": "新春特别抽选",
+      "summary": "每张未中奖的特别抽选券均可获得参与奖。下列张数为各奖项的中奖券数。",
+      "labels": [
+        {
+          "x": 112,
+          "y": 284,
+          "width": 333,
+          "height": 129,
+          "text": "自选星骑士碎片【2025】×1,500\n免费星之宝石 ×30,000\n共 100 张",
+          "style": "focus"
+        },
+        {
+          "x": 450,
+          "y": 442,
+          "width": 283,
+          "height": 84,
+          "text": "自选星骑士碎片【2025】×750\n免费星之宝石 ×15,000\n共 300 张",
+          "style": "tip"
+        },
+        {
+          "x": 738,
+          "y": 442,
+          "width": 273,
+          "height": 84,
+          "text": "免费星之宝石 ×9,000\n共 10,000 张",
+          "style": "tip"
+        },
+        {
+          "x": 451,
+          "y": 672,
+          "width": 168,
+          "height": 69,
+          "text": "免费星之宝石\n×3,000\n共 30,000 张",
+          "style": "tip"
+        },
+        {
+          "x": 635,
+          "y": 687,
+          "width": 175,
+          "height": 55,
+          "text": "星之碎片 ×50\n共 250,000 张",
+          "style": "tip"
+        },
+        {
+          "x": 837,
+          "y": 686,
+          "width": 160,
+          "height": 56,
+          "text": "星之碎片 ×5\n共 1,500,000 张",
+          "style": "tip"
+        },
+        {
+          "x": 696,
+          "y": 751,
+          "width": 252,
+          "height": 37,
+          "text": "参与奖  10,000 特尔斯",
+          "style": "note"
+        },
+        {
+          "x": 18,
+          "y": 762,
+          "width": 480,
+          "height": 36,
+          "text": "每张未中奖的抽选券均可领取 1 份参与奖",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "059_01",
+      "sourceRgbaSha256": "a18d9b4e0089dc63b76a9572fcae4386625d81bde235f5eb223d25b967c7e196",
+      "title": "武具觉醒",
+      "summary": "将饰品升至 LV50，再消耗所需素材进行武具觉醒，解锁附魔。",
+      "labels": [
+        {
+          "x": 70,
+          "y": 287,
+          "width": 346,
+          "height": 72,
+          "text": "饰品达到 LV50 后，\n消耗所需道具",
+          "style": "note"
+        },
+        {
+          "x": 646,
+          "y": 294,
+          "width": 346,
+          "height": 53,
+          "text": "即可进行武具觉醒！",
+          "style": "tag"
+        },
+        {
+          "x": 169,
+          "y": 685,
+          "width": 300,
+          "height": 80,
+          "text": "附魔效果为随机赋予",
+          "style": "tip"
+        },
+        {
+          "x": 527,
+          "y": 636,
+          "width": 483,
+          "height": 150,
+          "text": "武具觉醒，解锁附魔",
+          "style": "focus"
+        }
+      ]
+    },
+    {
+      "sprite": "059_02",
+      "sourceRgbaSha256": "99f5ed3be535a40485262396dc12120542f89767c76afa69e56dda01c21b5b23",
+      "title": "觉醒强化",
+      "summary": "从相同饰品或指定道具中合计选取 2 件，解锁等级上限和超限附魔。",
+      "labels": [
+        {
+          "x": 101,
+          "y": 287,
+          "width": 301,
+          "height": 70,
+          "text": "从同款饰品或指定道具中\n合计选择 2 件",
+          "style": "note"
+        },
+        {
+          "x": 626,
+          "y": 301,
+          "width": 351,
+          "height": 52,
+          "text": "即可进行觉醒强化！",
+          "style": "tag"
+        },
+        {
+          "x": 134,
+          "y": 688,
+          "width": 358,
+          "height": 80,
+          "text": "解锁等级上限和超限附魔",
+          "style": "tip"
+        },
+        {
+          "x": 494,
+          "y": 581,
+          "width": 513,
+          "height": 142,
+          "text": "觉醒强化，解锁新槽位",
+          "style": "focus"
+        },
+        {
+          "x": 814,
+          "y": 723,
+          "width": 191,
+          "height": 43,
+          "text": "超限附魔",
+          "style": "tag"
+        }
+      ]
+    },
+    {
+      "sprite": "060_01",
+      "sourceRgbaSha256": "4a084322d4621c24af60045215a5fccc6cb326dbbb76f6048adee4469f2242a2",
+      "title": "附魔",
+      "summary": "消耗道具抽取新效果。确认结果后，可选择采用新效果或保留原效果。",
+      "labels": [
+        {
+          "x": 49,
+          "y": 287,
+          "width": 388,
+          "height": 43,
+          "text": "选择想要更换的附魔",
+          "style": "note"
+        },
+        {
+          "x": 712,
+          "y": 351,
+          "width": 254,
+          "height": 71,
+          "text": "消耗道具，随机抽取新效果",
+          "style": "note"
+        },
+        {
+          "x": 534,
+          "y": 660,
+          "width": 299,
+          "height": 46,
+          "text": "确认后即可更换附魔效果",
+          "style": "tag"
+        },
+        {
+          "x": 133,
+          "y": 689,
+          "width": 339,
+          "height": 85,
+          "text": "不满意新效果时，\n也可以保留原来的附魔",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "060_02",
+      "sourceRgbaSha256": "3b79daa5357d35f421c63e6247934f9b3e1c788d1120c82f896bc52755114a3c",
+      "title": "附魔重抽",
+      "summary": "使用星煌符可指定要更改的附魔，也可以只重抽效果数值。",
+      "labels": [
+        {
+          "x": 29,
+          "y": 381,
+          "width": 229,
+          "height": 72,
+          "text": "使用星煌符，\n选择要更换的附魔",
+          "style": "note"
+        },
+        {
+          "x": 204,
+          "y": 552,
+          "width": 262,
+          "height": 66,
+          "text": "保留原效果，\n只重抽效果数值",
+          "style": "note"
+        },
+        {
+          "x": 709,
+          "y": 362,
+          "width": 287,
+          "height": 43,
+          "text": "争取更高的效果数值",
+          "style": "note"
+        },
+        {
+          "x": 144,
+          "y": 692,
+          "width": 428,
+          "height": 85,
+          "text": "用星煌符只重抽数值时，\n更容易抽到较高数值",
+          "style": "tip"
+        },
+        {
+          "x": 619,
+          "y": 696,
+          "width": 359,
+          "height": 70,
+          "text": "超限附魔还会出现\n各类型专属的效果",
+          "style": "tag"
+        }
+      ]
+    },
+    {
+      "sprite": "061_01",
+      "sourceRgbaSha256": "4188b8bdfcc1dec7d4439f759cdfa64fd8098b6d682940922429636173ae7408",
+      "title": "伤害挑战",
+      "summary": "在战斗结束前尽量打出高伤害。两种难度的战斗时长不同。",
+      "labels": [
+        {
+          "x": 12,
+          "y": 266,
+          "width": 626,
+          "height": 161,
+          "text": "在时限内挑战最高伤害",
+          "style": "focus"
+        },
+        {
+          "x": 268,
+          "y": 710,
+          "width": 204,
+          "height": 67,
+          "text": "两种难度的\n战斗时长不同",
+          "style": "note"
+        },
+        {
+          "x": 622,
+          "y": 524,
+          "width": 337,
+          "height": 77,
+          "text": "造成的伤害越高，\n达到的 STEP 越高",
+          "style": "tag"
+        },
+        {
+          "x": 607,
+          "y": 637,
+          "width": 149,
+          "height": 37,
+          "text": "还有阶段奖励",
+          "style": "note"
+        },
+        {
+          "x": 548,
+          "y": 693,
+          "width": 465,
+          "height": 95,
+          "text": "冲击最高 STEP",
+          "style": "focus"
+        }
+      ]
+    },
+    {
+      "sprite": "062_02",
+      "sourceRgbaSha256": "0a57b7c4a8d6ca26f9f1873e85f17646702d29bccac9141639500241ca23f74a",
+      "title": "首领连战",
+      "summary": "在挑战关卡中尽量提高总伤害，冲击更高的 STEP 并领取阶段奖励。",
+      "labels": [
+        {
+          "x": 12,
+          "y": 266,
+          "width": 626,
+          "height": 161,
+          "text": "在时限内挑战最高伤害",
+          "style": "focus"
+        },
+        {
+          "x": 622,
+          "y": 524,
+          "width": 337,
+          "height": 77,
+          "text": "造成的伤害越高，\n达到的 STEP 越高",
+          "style": "tag"
+        },
+        {
+          "x": 607,
+          "y": 637,
+          "width": 149,
+          "height": 37,
+          "text": "还有阶段奖励",
+          "style": "note"
+        },
+        {
+          "x": 548,
+          "y": 693,
+          "width": 465,
+          "height": 95,
+          "text": "冲击最高 STEP",
+          "style": "focus"
+        }
+      ]
+    },
+    {
+      "sprite": "063_01",
+      "sourceRgbaSha256": "0b2119e73f4edff47d2378298e0e57974b569b1b28406f746f442756a52ede45",
+      "title": "伤害挑战",
+      "summary": "选择讨伐活动中的挑战按钮，争取在战斗结束前造成更多伤害。",
+      "labels": [
+        {
+          "x": 12,
+          "y": 266,
+          "width": 626,
+          "height": 161,
+          "text": "在时限内挑战最高伤害",
+          "style": "focus"
+        },
+        {
+          "x": 622,
+          "y": 524,
+          "width": 337,
+          "height": 77,
+          "text": "造成的伤害越高，\n达到的 STEP 越高",
+          "style": "tag"
+        },
+        {
+          "x": 607,
+          "y": 637,
+          "width": 149,
+          "height": 37,
+          "text": "还有阶段奖励",
+          "style": "note"
+        },
+        {
+          "x": 550,
+          "y": 693,
+          "width": 463,
+          "height": 95,
+          "text": "冲击最高 STEP",
+          "style": "focus"
+        }
+      ]
+    },
+    {
+      "sprite": "066_01",
+      "sourceRgbaSha256": "c3043c4a01fb644e0559e65a33360adbf7b28948a21d5d53261cb8a1faf1b4a0",
+      "title": "设置Sister效果",
+      "summary": "扫荡前选择能增加奖励的 Sister，应用效果后再开始扫荡。",
+      "labels": [
+        {
+          "x": 12,
+          "y": 652,
+          "width": 610,
+          "height": 137,
+          "text": "选好能增加奖励的 Sister，再开始扫荡",
+          "style": "focus"
+        },
+        {
+          "x": 674,
+          "y": 696,
+          "width": 268,
+          "height": 71,
+          "text": "应用所选 Sister 的效果",
+          "style": "tag"
+        }
+      ]
+    },
+    {
+      "sprite": "068_01",
+      "sourceRgbaSha256": "8de842aa6799e44d2ed1c656fa7c0d60d6a02633ed9a302d9316c5e40c6a8986",
+      "title": "2周年特训活动",
+      "summary": "在特训中击败维纳斯和菲欧娜，赢取丰厚奖励。",
+      "labels": [
+        {
+          "x": 10,
+          "y": 276,
+          "width": 505,
+          "height": 145,
+          "text": "维纳斯和菲欧娜来陪你特训！",
+          "style": "focus"
+        },
+        {
+          "x": 359,
+          "y": 491,
+          "width": 220,
+          "height": 84,
+          "text": "来和全力以赴的\n我们一决胜负吧！",
+          "style": "tag"
+        },
+        {
+          "x": 65,
+          "y": 640,
+          "width": 932,
+          "height": 129,
+          "text": "击败维纳斯和菲欧娜，赢取丰厚奖励！",
+          "style": "focus"
+        }
+      ]
+    },
+    {
+      "sprite": "068_02",
+      "sourceRgbaSha256": "d24c997eb0138f720be60a34374fe61f344a48aa85ee4d463f508719479ba8c4",
+      "title": "伤害挑战",
+      "summary": "挑战两位特训对手，在战斗结束前尽量提高总伤害。",
+      "labels": [
+        {
+          "x": 12,
+          "y": 266,
+          "width": 626,
+          "height": 161,
+          "text": "在时限内挑战最高伤害",
+          "style": "focus"
+        },
+        {
+          "x": 622,
+          "y": 524,
+          "width": 337,
+          "height": 77,
+          "text": "造成的伤害越高，\n达到的 STEP 越高",
+          "style": "tag"
+        },
+        {
+          "x": 607,
+          "y": 637,
+          "width": 149,
+          "height": 37,
+          "text": "还有阶段奖励",
+          "style": "note"
+        },
+        {
+          "x": 548,
+          "y": 693,
+          "width": 465,
+          "height": 95,
+          "text": "冲击最高 STEP",
+          "style": "focus"
+        }
+      ]
+    },
+    {
+      "sprite": "069_01",
+      "sourceRgbaSha256": "fd36db6977e44bc408007bdab893bd3c10f18bbf1668a5acb072d155902cee9c",
+      "title": "世界讨伐战",
+      "summary": "全服玩家合力挑战讨伐首领，也可以借用好友的星骑士。",
+      "labels": [
+        {
+          "x": 24,
+          "y": 273,
+          "width": 907,
+          "height": 121,
+          "text": "全服联手，击败讨伐首领",
+          "style": "focus"
+        },
+        {
+          "x": 20,
+          "y": 397,
+          "width": 283,
+          "height": 96,
+          "text": "使用租借功能，\n借用好友的星骑士参战",
+          "style": "note"
+        },
+        {
+          "x": 520,
+          "y": 763,
+          "width": 498,
+          "height": 35,
+          "text": "活动首页因活动而异",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "069_02",
+      "sourceRgbaSha256": "141b675355ba715ab4b3b43d3545e89b995e24eb140043eb3ef0da3422087eac",
+      "title": "世界讨伐战",
+      "summary": "每天发放5张战斗祭典券。新的首领会逐日开放，已讨伐的首领也能再次挑战。",
+      "labels": [
+        {
+          "x": 22,
+          "y": 268,
+          "width": 815,
+          "height": 173,
+          "text": "使用每天发放的5张战斗祭典券\n挑战讨伐首领",
+          "style": "focus"
+        },
+        {
+          "x": 761,
+          "y": 628,
+          "width": 224,
+          "height": 94,
+          "text": "随着活动推进，\n新的讨伐首领\n将逐日开放",
+          "style": "note"
+        },
+        {
+          "x": 567,
+          "y": 744,
+          "width": 451,
+          "height": 53,
+          "text": "已讨伐的首领仍可挑战\n首领因活动而异",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "069_03",
+      "sourceRgbaSha256": "e86fcda148b6b21dfd885014fd97775cd3d92ebe1be8b851211555809423efb6",
+      "title": "世界讨伐战",
+      "summary": "全服玩家合力削减世界HP。只要参加对应的首领战就能领取讨伐奖励。",
+      "labels": [
+        {
+          "x": 12,
+          "y": 266,
+          "width": 1003,
+          "height": 175,
+          "text": "赢得首领战，全服合力将世界HP削减至零！",
+          "style": "focus"
+        },
+        {
+          "x": 38,
+          "y": 484,
+          "width": 260,
+          "height": 70,
+          "text": "讨伐成功即可获得\n讨伐奖励！",
+          "style": "note"
+        },
+        {
+          "x": 238,
+          "y": 739,
+          "width": 780,
+          "height": 58,
+          "text": "首领因活动而异\n只有参加对应首领战的玩家才能获得奖励，讨伐后参战也算",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "069_04",
+      "sourceRgbaSha256": "8bb8b464824943e61a49be825b803fe86eae82d433f8611a2609f2ac6c0d120f",
+      "title": "世界讨伐战",
+      "summary": "收集战斗祭典奖章，在兑换所换取本期奖励。",
+      "labels": [
+        {
+          "x": 18,
+          "y": 268,
+          "width": 763,
+          "height": 139,
+          "text": "收集战斗祭典奖章，兑换丰厚奖励！",
+          "style": "focus"
+        },
+        {
+          "x": 567,
+          "y": 763,
+          "width": 451,
+          "height": 35,
+          "text": "奖励因活动而异",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "070_01",
+      "sourceRgbaSha256": "17660d2737483d510b611b603b37e2e8ae952482569468c6177fa2545fc320ab",
+      "title": "世界讨伐战",
+      "summary": "击败所有讨伐首领后，单独挑战维纳斯。已削减的HP会保留。",
+      "labels": [
+        {
+          "x": 8,
+          "y": 266,
+          "width": 890,
+          "height": 177,
+          "text": "再次赢得首领战，全服合力将世界HP削减至零！",
+          "style": "focus"
+        },
+        {
+          "x": 501,
+          "y": 454,
+          "width": 371,
+          "height": 119,
+          "text": "击败所有讨伐首领后，\n解锁最终首领【维纳斯】！",
+          "style": "tag"
+        },
+        {
+          "x": 587,
+          "y": 611,
+          "width": 271,
+          "height": 91,
+          "text": "已削减的HP会保留，\n可以反复挑战，争取通关！",
+          "style": "note"
+        },
+        {
+          "x": 449,
+          "y": 739,
+          "width": 569,
+          "height": 58,
+          "text": "首领因活动而异\n维纳斯为个人战，需要独力将她的HP削减至零",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "071_01",
+      "sourceRgbaSha256": "69e7910bc03aa265c38b879e8daf1f316bd01dcae2537c4f03ca1ed166136573",
+      "title": "Sister远征",
+      "summary": "编入培养好的 Sister，派她们出发远征，向第100层进发。",
+      "labels": [
+        {
+          "x": 11,
+          "y": 266,
+          "width": 590,
+          "height": 144,
+          "text": "将培养好的 Sister 编入队伍，派去远征！",
+          "style": "focus"
+        },
+        {
+          "x": 479,
+          "y": 694,
+          "width": 363,
+          "height": 80,
+          "text": "派出你引以为傲的 Sister，\n向第100层进发吧！",
+          "style": "tag"
+        }
+      ]
+    },
+    {
+      "sprite": "071_02",
+      "sourceRgbaSha256": "004e74d3d5f491ee7ade5099f66ef3ab293360475c8265781603dceb8a60f5c7",
+      "title": "Sister远征",
+      "summary": "可获得楼层通关奖励和时间累积奖励。最多累积至300%，记得定期领取。",
+      "labels": [
+        {
+          "x": 10,
+          "y": 264,
+          "width": 760,
+          "height": 131,
+          "text": "领取楼层通关奖励和时间累积奖励！",
+          "style": "focus"
+        },
+        {
+          "x": 692,
+          "y": 515,
+          "width": 298,
+          "height": 43,
+          "text": "查看楼层和通关用时",
+          "style": "note"
+        },
+        {
+          "x": 45,
+          "y": 700,
+          "width": 258,
+          "height": 68,
+          "text": "最多累积至300%，\n记得定期领取",
+          "style": "note"
+        },
+        {
+          "x": 399,
+          "y": 655,
+          "width": 230,
+          "height": 51,
+          "text": "领取",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "071_03",
+      "sourceRgbaSha256": "c7b5e9e86e5cf236c4c9028aa4fccf3ac624584cb4087d385e4ac970ebbec5aa",
+      "title": "Sister远征",
+      "summary": "在准备期间完成编队，活动开始后 Sister 会自动出击。",
+      "labels": [
+        {
+          "x": 309,
+          "y": 359,
+          "width": 248,
+          "height": 40,
+          "text": "光玉之塔",
+          "style": "tip"
+        },
+        {
+          "x": 307,
+          "y": 425,
+          "width": 244,
+          "height": 73,
+          "text": "准备期间",
+          "style": "note"
+        },
+        {
+          "x": 85,
+          "y": 559,
+          "width": 340,
+          "height": 71,
+          "text": "在准备期间\n完成 Sister 编队",
+          "style": "note"
+        },
+        {
+          "x": 373,
+          "y": 665,
+          "width": 642,
+          "height": 132,
+          "text": "活动开始时，Sister 会自动出击！",
+          "style": "focus"
+        }
+      ]
+    },
+    {
+      "sprite": "073_01",
+      "sourceRgbaSha256": "a884c889add950f01523941b5f1759138de5ef0fcad6dd3bbd0fa4d3603fdc85",
+      "title": "突袭首领活动",
+      "summary": "先通关消耗体力的任务或活动，再用获得的道具挑战首领，收集突袭首领奖章。",
+      "labels": [
+        {
+          "x": 34,
+          "y": 267,
+          "width": 939,
+          "height": 125,
+          "text": "击败首领，收集突袭首领奖章以获取奖励",
+          "style": "focus"
+        },
+        {
+          "x": 48,
+          "y": 679,
+          "width": 603,
+          "height": 80,
+          "text": "通关消耗体力的任务或活动，\n获得挑战首领所需的道具",
+          "style": "note"
+        },
+        {
+          "x": 549,
+          "y": 763,
+          "width": 469,
+          "height": 35,
+          "text": "道具和首领可能随活动变化",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "073_02",
+      "sourceRgbaSha256": "7fc396d4c3108f93d01ec1e87d5ed86169eb50c055624f3a1585b858c240622e",
+      "title": "突袭首领活动",
+      "summary": "击败首领会积累突袭值。突袭值越高越容易遇到突袭首领，满值时必定出现。",
+      "labels": [
+        {
+          "x": 18,
+          "y": 263,
+          "width": 838,
+          "height": 138,
+          "text": "击败首领可积累突袭值，突袭首领会随机出现！",
+          "style": "focus"
+        },
+        {
+          "x": 192,
+          "y": 656,
+          "width": 359,
+          "height": 100,
+          "text": "突袭值越高，首领越容易出现。\n突袭值蓄满时必定出现！",
+          "style": "note"
+        },
+        {
+          "x": 588,
+          "y": 599,
+          "width": 416,
+          "height": 163,
+          "text": "击败突袭首领，\n获得大量突袭首领奖章！",
+          "style": "focus"
+        },
+        {
+          "x": 549,
+          "y": 763,
+          "width": 469,
+          "height": 35,
+          "text": "道具和首领可能随活动变化",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "074_01",
+      "sourceRgbaSha256": "da9b885936583016a83de0d4e6d454a78593ee7f5040c0e4f17cba9849096913",
+      "title": "剧情活动",
+      "summary": "第一阶段和第二阶段均可获得活动兑换道具。第二阶段将在活动后半期开启。",
+      "labels": [
+        {
+          "x": 441,
+          "y": 277,
+          "width": 457,
+          "height": 44,
+          "text": "第二阶段从活动后半期开始开放",
+          "style": "note"
+        },
+        {
+          "x": 11,
+          "y": 595,
+          "width": 556,
+          "height": 203,
+          "text": "挑战第一、第二阶段\n收集活动兑换道具",
+          "style": "focus"
+        },
+        {
+          "x": 567,
+          "y": 695,
+          "width": 280,
+          "height": 78,
+          "text": "首领会掉落大量道具！",
+          "style": "tag"
+        }
+      ]
+    },
+    {
+      "sprite": "074_02",
+      "sourceRgbaSha256": "ccf6845ce006fdb3a5bcf91fca5d380002286904023ab3704c5f3655b9e00218",
+      "title": "剧情活动",
+      "summary": "通关剧情战斗，收集饰品和活动限定强化素材。",
+      "labels": [
+        {
+          "x": 101,
+          "y": 645,
+          "width": 900,
+          "height": 150,
+          "text": "通关剧情战斗，获得饰品和活动限定强化素材！",
+          "style": "focus"
+        }
+      ]
+    },
+    {
+      "sprite": "074_03",
+      "sourceRgbaSha256": "b75bf2da4877b9f82f12925f93311947d7bdef7f61ebd78dc9cdaf6c9e0d106d",
+      "title": "剧情活动",
+      "summary": "使用活动限定培养道具为星骑士解放上限、解锁并强化固有槽。",
+      "labels": [
+        {
+          "x": 49,
+          "y": 280,
+          "width": 379,
+          "height": 52,
+          "text": "集齐所需道具后",
+          "style": "note"
+        },
+        {
+          "x": 579,
+          "y": 289,
+          "width": 358,
+          "height": 62,
+          "text": "解锁并强化固有槽！",
+          "style": "tag"
+        },
+        {
+          "x": 46,
+          "y": 663,
+          "width": 411,
+          "height": 120,
+          "text": "用活动限定培养道具\n解放上限、强化固有槽！",
+          "style": "note"
+        },
+        {
+          "x": 475,
+          "y": 648,
+          "width": 532,
+          "height": 136,
+          "text": "在剧情活动中培养星骑士吧！",
+          "style": "focus"
+        }
+      ]
+    },
+    {
+      "sprite": "075_01",
+      "sourceRgbaSha256": "43dcd37a3a6ac43643e8f235f7b57eee8a2ff0af0f11b76bfb52e995027b23ca",
+      "title": "剧情战斗",
+      "summary": "剧情星骑士的能力固定，选拔星骑士则会沿用你所持角色的能力。",
+      "labels": [
+        {
+          "x": 184,
+          "y": 576,
+          "width": 131,
+          "height": 34,
+          "text": "剧情星骑士",
+          "style": "tag"
+        },
+        {
+          "x": 830,
+          "y": 576,
+          "width": 136,
+          "height": 34,
+          "text": "选拔星骑士",
+          "style": "tip"
+        },
+        {
+          "x": 53,
+          "y": 707,
+          "width": 338,
+          "height": 67,
+          "text": "剧情星骑士由系统指定，\n能力固定",
+          "style": "note"
+        },
+        {
+          "x": 601,
+          "y": 707,
+          "width": 369,
+          "height": 67,
+          "text": "选拔星骑士会沿用\n你所持星骑士的能力",
+          "style": "note"
+        }
+      ]
+    },
+    {
+      "sprite": "077_01",
+      "sourceRgbaSha256": "de595229bf3b8c0e2e2660ff008fe2342fed79453bf8a5a283d3c622fcc06dce",
+      "title": "剧情战斗活动",
+      "summary": "回顾过去的故事，解锁新剧情。还有机会再次获得往期活动奖励星骑士。",
+      "labels": [
+        {
+          "x": 16,
+          "y": 268,
+          "width": 685,
+          "height": 163,
+          "text": "回顾以往的故事，解锁新剧情！",
+          "style": "focus"
+        },
+        {
+          "x": 647,
+          "y": 514,
+          "width": 312,
+          "height": 67,
+          "text": "一次解锁多段往期活动剧情！",
+          "style": "note"
+        },
+        {
+          "x": 640,
+          "y": 709,
+          "width": 322,
+          "height": 76,
+          "text": "还有机会再次获得\n活动奖励星骑士！",
+          "style": "note"
+        }
+      ]
+    },
+    {
+      "sprite": "077_02",
+      "sourceRgbaSha256": "c89469a0b586560444e5e7560a94f93e2015a1244eb2483cab0e7bc7c8783cc9",
+      "title": "剧情战斗活动",
+      "summary": "在「十字军」中体验星骑士的战斗，在「挑战」中让自己的队伍上场，赢取奖励。",
+      "labels": [
+        {
+          "x": 62,
+          "y": 298,
+          "width": 312,
+          "height": 46,
+          "text": "「十字军」页签",
+          "style": "tag"
+        },
+        {
+          "x": 45,
+          "y": 344,
+          "width": 348,
+          "height": 44,
+          "text": "体验星骑士们的战斗！",
+          "style": "note"
+        },
+        {
+          "x": 695,
+          "y": 270,
+          "width": 262,
+          "height": 46,
+          "text": "「挑战」页签",
+          "style": "tag"
+        },
+        {
+          "x": 679,
+          "y": 316,
+          "width": 297,
+          "height": 63,
+          "text": "派出自己培养的星骑士，\n迎战敌人，赢取奖励！",
+          "style": "note"
+        },
+        {
+          "x": 188,
+          "y": 435,
+          "width": 158,
+          "height": 29,
+          "text": "十字军",
+          "style": "tip"
+        },
+        {
+          "x": 835,
+          "y": 435,
+          "width": 147,
+          "height": 29,
+          "text": "挑战",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "079_01",
+      "sourceRgbaSha256": "4a0ca355b1f3c1a91e982d205984ec22b65efabad74f96adc5f23d0df20a53ab",
+      "title": "剧情活动",
+      "summary": "先阅读活动剧情，再通过剧情战斗了解不同星骑士的特点和搭配。",
+      "labels": [
+        {
+          "x": 14,
+          "y": 275,
+          "width": 554,
+          "height": 108,
+          "text": "先阅读活动剧情",
+          "style": "focus"
+        },
+        {
+          "x": 568,
+          "y": 275,
+          "width": 100,
+          "height": 70,
+          "text": "STORY",
+          "style": "tip"
+        },
+        {
+          "x": 568,
+          "y": 355,
+          "width": 350,
+          "height": 74,
+          "text": "通过剧情战斗，\n体验星骑士们的精彩表现！",
+          "style": "note"
+        },
+        {
+          "x": 692,
+          "y": 665,
+          "width": 253,
+          "height": 72,
+          "text": "还能找到适合\n一起出战的星骑士哦！",
+          "style": "tag"
+        }
+      ]
+    },
+    {
+      "sprite": "081_01",
+      "sourceRgbaSha256": "5e3561935afeec1b688db445dc01570e97710a71a76a0898bf31e25889514b2f",
+      "title": "回忆活动",
+      "summary": "击败首领收集兑换道具，可以换取复刻星骑士和各类道具。每天5点恢复挑战次数。",
+      "labels": [
+        {
+          "x": 14,
+          "y": 270,
+          "width": 602,
+          "height": 117,
+          "text": "击败首领，收集兑换道具！",
+          "style": "focus"
+        },
+        {
+          "x": 177,
+          "y": 684,
+          "width": 290,
+          "height": 45,
+          "text": "每天5点恢复挑战次数",
+          "style": "note"
+        },
+        {
+          "x": 665,
+          "y": 455,
+          "width": 203,
+          "height": 48,
+          "text": "前往兑换所",
+          "style": "tag"
+        },
+        {
+          "x": 491,
+          "y": 737,
+          "width": 512,
+          "height": 50,
+          "text": "兑换复刻星骑士和各类道具！",
+          "style": "note"
+        },
+        {
+          "x": 8,
+          "y": 763,
+          "width": 478,
+          "height": 35,
+          "text": "图中的道具等因活动而异",
+          "style": "tip"
+        }
+      ]
+    },
+    {
+      "sprite": "081_02",
+      "sourceRgbaSha256": "2e7fe4be61e5862c4951de8a42ae9d2ff93ea8291f2faa42ce4d7fc2344cf8c6",
+      "title": "回忆活动",
+      "summary": "挑战首领时尽量提高总伤害，领取对应的阶段奖励。",
+      "labels": [
+        {
+          "x": 18,
+          "y": 267,
+          "width": 620,
+          "height": 106,
+          "text": "迎战挑战首领！",
+          "style": "focus"
+        },
+        {
+          "x": 627,
+          "y": 698,
+          "width": 321,
+          "height": 74,
+          "text": "造成更多伤害，\n领取阶段奖励！",
+          "style": "tag"
+        },
+        {
+          "x": 22,
+          "y": 763,
+          "width": 446,
+          "height": 35,
+          "text": "图中的敌人等因活动而异",
+          "style": "tip"
+        }
+      ]
+    }
+  ],
+  "bannerCaptions": [
+    {
+      "sprite": "m_common_event_0003",
+      "sourceRgbaSha256": "023fae9208b7a17089b018a37fc756debb22ade2a0330732e20ad615cd885714",
+      "title": "人类种族交流会"
+    },
+    {
+      "sprite": "m_common_gacha_0021",
+      "sourceRgbaSha256": "e0964a7efa40f89807679db73fd3b226e8f056dad758129a321fb11e71826054",
+      "title": "人类星骑士精选招募"
+    },
+    {
+      "sprite": "m_event_15004",
+      "sourceRgbaSha256": "eb64c4a47f9caf776863ab096a26c878f56464c9d67b1e60cd1c3e5a67091a44",
+      "title": "来自星骑士的礼物 · 闪耀圣诞夜"
+    },
+    {
+      "sprite": "m_event_20501",
+      "sourceRgbaSha256": "5997debfc8a8b1a63d96e593327c987b8beab17edf809bcfb7bf1b305a0a1cfa",
+      "title": "圣诞快乐，遵命长官！"
+    },
+    {
+      "sprite": "m_event_3045",
+      "sourceRgbaSha256": "892920e5e764b5d1ae92c376bfef5aedb5b493da031ce6abad09226280e2d843",
+      "title": "崩坏者再临 · 茱丽叶特的泳装特训！"
+    },
+    {
+      "sprite": "m_event_6316",
+      "sourceRgbaSha256": "dbc60775c7327bd31e02e16e3f0cd51434f29fbda3fbc8de5ce5ba2d0b0b123d",
+      "title": "侵蚀阿斯特拉总力战"
+    },
+    {
+      "sprite": "m_event_7000",
+      "sourceRgbaSha256": "9b83822c593aa956cfce5e771cc3e53b3ad31f3fadaa4ce80374472b4c375396",
+      "title": "往期活动档案"
+    },
+    {
+      "sprite": "m_event_7028",
+      "sourceRgbaSha256": "de8d0b40a69e4fe4ef0b59f75920c553419fc81cbb9e6fe6050bb5be0d72c497",
+      "title": "里·菲尼斯塔 2026 圣诞篇"
+    },
+    {
+      "sprite": "m_event_70282",
+      "sourceRgbaSha256": "52a3e08ac3fe6a2d6210cb5bf38b38d156d9e39e97c00c86174f986f08439536",
+      "title": "里·菲尼斯塔 2026 圣诞篇 · 开放至第5层"
+    },
+    {
+      "sprite": "m_event_8007",
+      "sourceRgbaSha256": "ec65b8643d561caceaa3cca73b52e59d5c4fa107ae7d409570c28a9fa2444863",
+      "title": "女神会在圣夜微笑吗？"
+    },
+    {
+      "sprite": "m_event_8200",
+      "sourceRgbaSha256": "0f6ea1d33c4f6e24a82f7fc013faef50beb4c6783cbd85a8e7a3ef8bf25fbc5c",
+      "title": "与永远老师特训 · 伤害挑战"
+    },
+    {
+      "sprite": "m_gacha_0355",
+      "sourceRgbaSha256": "b1d4a9d4a51301998db92b182894b3728363232e2140c4fa8fd6043d325e2992",
+      "title": "崩坏者再临 · 精选招募"
+    },
+    {
+      "sprite": "m_gacha_0356",
+      "sourceRgbaSha256": "d56599e46c157de1c58d04c6e0db42e586cab4b821a832a1b3e0e37cc622c226",
+      "title": "自选概率提升招募"
+    },
+    {
+      "sprite": "m_gacha_0357",
+      "sourceRgbaSha256": "95e0a2ffa282ab74dbab96fca88ad0b004d0ac8ff44c3f4c0f56afa2c25069e7",
+      "title": "3.5周年前夜祭 · 圣诞维纳斯限定招募"
+    },
+    {
+      "sprite": "m_gacha_0358",
+      "sourceRgbaSha256": "d03a9d66b89858f9c8ce3348daf18ab9bd68d292f908ba69906ca8d0d13de457",
+      "title": "3.5周年纪念免费10连招募"
+    },
+    {
+      "sprite": "m_mission_0120",
+      "sourceRgbaSha256": "fecd228cacc19c808a20316e4a16fdc8934597c3f8459184298d2a642ab59743",
+      "title": "圣域降临特别任务"
+    },
+    {
+      "sprite": "m_other_0955",
+      "sourceRgbaSha256": "30694381d45ab61dbe2c25ebf3f1727921d0acac3af8a786db8608cd7abd9cad",
+      "title": "支线故事第2部追加第4章"
+    },
+    {
+      "sprite": "m_other_0958",
+      "sourceRgbaSha256": "aee1051f72952c72e6bdd2caef8118df3247f87a1dfa1295bcfbcf0e733cc38b",
+      "title": "星骑士广播站 · 3.5周年前特别节目"
+    },
+    {
+      "sprite": "page_bg_0358_front",
+      "sourceRgbaSha256": "766657436a9a208a69262222afc8e2a61e38a5649ed1428c64a564387085ea19",
+      "title": "活动期间最多免费150抽，第150抽必得★3星骑士！",
+      "placement": "lower",
+      "cacheRgbaSha256": "b5a67d524633bc0e6c3c919ad43c66e90808369222f856f9fd4b1c70294adee9"
+    },
+    {
+      "sprite": "page_bg_0357_front",
+      "sourceRgbaSha256": "bb7c545d89f87d2cc1e4853f1b44ac87b6a6e7d6eb21f7d17e50876af3a89c40",
+      "title": "[庆典的幕后推手] 维纳斯 · 固有能量",
+      "placement": "left",
+      "variantFolder": true,
+      "cacheRgbaSha256": "ecd6e39ec74be27ccbacf84f6725963ec3b872e12cc526945ef7adb1dc2ca996"
+    },
+    {
+      "sprite": "page_bg_0356_front",
+      "sourceRgbaSha256": "a15a57003750c9806aaf21117934d5416586475b1c87a1e18c71c648dc402ce7",
+      "title": "锁定你心仪的星骑士！",
+      "placement": "middle",
+      "cacheRgbaSha256": "5d8912643186f4e086c79a5ea8e1f711fd12a288b905b4b15510480c92ffdcc6"
+    },
+    {
+      "sprite": "page_bg_0355_front",
+      "sourceRgbaSha256": "1cfafd123217d417888d5384d0f98190266b12cfcb86f34e661ee0a48a46d038",
+      "title": "安洁、茱丽叶特可增加活动兑换道具获取量",
+      "placement": "left-high",
+      "cacheRgbaSha256": "69081c457a6e97e87d72f757db2d828adcb3679876acd0465d4a70880f3cd16f"
+    },
+    {
+      "sprite": "page_common_bg_0021_front",
+      "sourceRgbaSha256": "322099e178b73fd986bb86b31cf068ca2d101abdf68ccdf9e9049e8aa3c56395",
+      "title": "★3只会抽到人类星骑士！",
+      "placement": "left",
+      "cacheRgbaSha256": "bb7174e75688d8e03282d9fe4c9b6a1109366865572f207773042f287591ba8d"
+    },
+    {
+      "sprite": "page_bg_0059_front",
+      "sourceRgbaSha256": "43715f960c7563a1cb9a6c0fc24ddeca8402022e6289fc5b06b93ba353a9a23b",
+      "title": "至少可获得1名★3星骑士！",
+      "placement": "lower"
     }
   ]
 }

@@ -107,6 +107,20 @@ public partial class MainWindow : Window
                     var tabEncoder = new PngBitmapEncoder(); tabEncoder.Frames.Add(BitmapFrame.Create(tabBitmap));
                     using var tabFile = File.Create(Path.ChangeExtension(output, $"tab-{tab}.png")); tabEncoder.Save(tabFile);
                 }
+                var mockIndex = Array.IndexOf(arguments, "--smoke-labels");
+                if (mockIndex >= 0 && mockIndex + 1 < arguments.Length)
+                {
+                    var editor = new LocalLabelsWindow(arguments[mockIndex + 1]) { Owner = this };
+                    editor.Show();
+                    await Dispatcher.InvokeAsync(() => editor.UpdateLayout(), DispatcherPriority.ApplicationIdle);
+                    var child = (FrameworkElement)editor.Content;
+                    var image = new RenderTargetBitmap((int)child.ActualWidth, (int)child.ActualHeight, 96, 96, PixelFormats.Pbgra32);
+                    image.Render(child);
+                    var png = new PngBitmapEncoder();
+                    png.Frames.Add(BitmapFrame.Create(image));
+                    using (var stream = File.Create(Path.ChangeExtension(output,"labels.png"))) png.Save(stream);
+                    editor.Close();
+                }
                 File.WriteAllText(output + ".json", JsonData.Write(new { loaded = workspace != null, rows = allRows.Count, visible = Rows.Items.Count }));
                 Application.Current.Shutdown(workspace == null ? 1 : 0);
                 return;
@@ -516,13 +530,38 @@ public partial class MainWindow : Window
     private async void Preview_Click(object sender, RoutedEventArgs e) => await Perform(async () =>
     {
         var built = await PreparePackage();
-        var plugins = Path.Combine(GamePath.Text.Trim(), "BepInEx/plugins");
-        if (!Directory.Exists(plugins)) throw new InvalidOperationException("游戏目录中没有 BepInEx/plugins。");
-        var destination = Path.Combine(plugins, "TSKHook/ui_preview.jsonl");
-        Directory.CreateDirectory(Path.GetDirectoryName(destination)!);
-        var temporary = destination + ".tmp";
-        await Task.Run(() => { File.Copy(built.Compilation.AssetPath, temporary, true); TranslationPackageStore.Verify(temporary, built.Manifest); File.Move(temporary, destination, true); });
-        Log("本地预览已安装。在游戏 F1 设置中开启“本地预览模式”，再重新进入要检查的页面。");
+        var game = GamePath.Text.Trim();
+        await Task.Run(() => PreviewInstaller.Text(built,game));
+        Log("已安装文字预览。F1 开启本地预览模式后，界面文字会自动刷新，已获取的列表数据可重新进入页面查看。");
+    });
+    private async void PreviewImages_Click(object sender, RoutedEventArgs e) => await Perform(async () =>
+    {
+        var root = workspace?.Root ?? throw new InvalidOperationException("先加载工作目录。");
+        var game = GamePath.Text.Trim();
+        var installed = await Task.Run(() => PreviewInstaller.Images(root,game));
+        Log($"已安装图片预览 {installed.Version}，共 {installed.Sprites.Count} 个精灵、{installed.Spine.Count} 张卡片、{installed.Tutorials.Count} 页教程和 {installed.BannerCaptions.Count} 条横幅标题。插件 1.8.0 开启本地预览模式后会自动刷新。");
+    });
+    private void LocalLabels_Click(object sender, RoutedEventArgs e)
+    {
+        try { new LocalLabelsWindow(GamePath.Text.Trim()) { Owner = this }.ShowDialog(); }
+        catch (Exception error) { Log("无法打开本地修词。" + error.Message); }
+    }
+    private async void ExportHandbook_Click(object sender, RoutedEventArgs e) => await Perform(async () =>
+    {
+        var root = workspace?.Root ?? throw new InvalidOperationException("先加载工作目录。");
+        var dialog = new SaveFileDialog { Filter="离线中文手册 (*.html)|*.html", DefaultExt=".html",
+            FileName="星骑士中文手册.html", OverwritePrompt=true };
+        if (dialog.ShowDialog(this) != true) return;
+        var file = dialog.FileName;
+        var count = await Task.Run(() => HandbookExporter.Export(root,file));
+        Log($"已导出 {count} 篇帮助文章。用浏览器打开 {file} 即可离线阅读和搜索。");
+    });
+    private async void PreviewNames_Click(object sender, RoutedEventArgs e) => await Perform(async () =>
+    {
+        var root = workspace?.Root ?? throw new InvalidOperationException("先加载工作目录。");
+        var game = GamePath.Text.Trim();
+        var count = await Task.Run(() => PreviewInstaller.Names(root, game));
+        Log($"已安装 {count} 条剧情人名。启用本地预览后，游戏下一次读取人名时会使用新译名。");
     });
     private async void Publish_Click(object sender, RoutedEventArgs e) => await Perform(async () =>
     {

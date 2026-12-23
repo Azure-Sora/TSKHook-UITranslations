@@ -2,6 +2,21 @@
 
 这是可选的 BepInEx 6 / IL2CPP 开发工具，独立生成 `TSKHook.UiInspector.dll`。它借鉴 MaaDotAbyss 的 Canvas 遍历、主线程队列和事件射线点击思路，与正式 `TSKHook.dll` 分开安装，不加入正式插件的单 DLL 发行流程。
 
+## 离线核对菜单和横幅
+
+使用装有 UnityPy 的 Python 3.11 环境，在翻译仓根目录运行。以下工具读取游戏已缓存的资源，不要求打开游戏或安装调试桥。建议先建立本机 `.local` 目录。界面快照由调试桥另行生成，仅在需要对照实机渲染时使用。
+
+```powershell
+$game = 'E:\Games\DMM\Twinkle_StarKnightsX'
+python tools/UiInspector/scan_prefab_labels.py --game-path $game --output .local/prefabs.jsonl
+dotnet run --project tools/CompileUiRuntime -- . .local/ui.jsonl
+dotnet run --project tools/CompileUiRuntime -- --missing-labels .local/ui.jsonl .local/prefabs.jsonl
+python tools/UiInspector/check_banners.py --game-path $game --output .local/banners.jsonl --fail-on-change
+python tools/UiInspector/check_tutorials.py --game-path $game --output .local/tutorials.jsonl --fail-on-change
+```
+
+横幅核对支持重复传入 `--ui 路径` 检查实机快照。预制体中含测试文本、占位符、专名和隐藏组件，未命中项只供人工筛选。未缓存和原图已变化要分开看，只有重新核对过的像素才能更新规则。扫描结果和快照留在本机。
+
 ## 为什么需要它
 
 当前正式插件的捕获入口为 `HttpClient.FormatData` 的 JSON 响应。TMP `text` setter 和 `OnEnable` 能应用已有译文，但不收集新的原文；旧 `UnityEngine.UI.Text` 也没有这条渲染翻译路径。因此，未进入网络响应的 UI 文本可能始终无法在工作台出现。

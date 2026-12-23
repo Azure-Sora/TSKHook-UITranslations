@@ -37,9 +37,10 @@ finally { if (File.Exists(temporary)) File.Delete(temporary); }
 using var stream = File.OpenRead(archive);
 using var sha = SHA256.Create();
 var update = new ImagePackageManifest { Version = manifest.Version, Size = stream.Length,
+    MinimumPluginVersion = manifest.Tutorials.Count > 0 || manifest.BannerCaptions.Count > 0 ? "1.8.0" : "1.6.0",
     Sha256 = Convert.ToHexString(sha.ComputeHash(stream)).ToLowerInvariant(),
     DownloadUrl = $"https://github.com/{repository}/releases/download/images-{manifest.Version}/ui_images.zip" };
-update.Validate("1.6.0");
+update.Validate("1.8.0");
 ImagePackageStore.VerifyArchive(archive, update);
 var verification = Path.Combine(directory, Guid.NewGuid().ToString("N"));
 try { ImagePackageStore.Extract(archive, verification); ImagePackageStore.VerifyDirectory(verification, update); }

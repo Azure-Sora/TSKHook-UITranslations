@@ -36,6 +36,7 @@ public sealed partial class TranslationWorkspace
             }
             var working = entries.ToDictionary(x => x.Key, x => x.Value.Copy(), StringComparer.Ordinal);
             var mapping = new Dictionary<string, string>(StringComparer.Ordinal);
+            var byHash = entries.Values.ToLookup(x => x.SourceHash, StringComparer.Ordinal);
             var reused = 0;
             foreach (var group in proposals.GroupBy(x => x.Value.Key))
             {
@@ -57,7 +58,7 @@ public sealed partial class TranslationWorkspace
                     ValidationRules.Check(next).Count == 0 ? "translated" : "needs_review";
                 if (next.Status != "excluded" && string.IsNullOrWhiteSpace(next.Translation))
                 {
-                    var candidates = entries.Values.Where(x => TranslationGroups.IsReady(x) && !x.Protected &&
+                    var candidates = byHash[next.SourceHash].Where(x => TranslationGroups.IsReady(x) && !x.Protected &&
                         !ReviewQueue.IsCaptureConflict(x) && x.Source == next.Source && x.SourceHash == next.SourceHash &&
                         (IsEnemyName(next.Field) ? IsEnemyName(x.Field) : TranslationGroups.ContentKey(x) == TranslationGroups.ContentKey(next)))
                         .Where(x => ValidationRules.Check(x).Count == 0).Select(x => x.Translation).Distinct().ToArray();

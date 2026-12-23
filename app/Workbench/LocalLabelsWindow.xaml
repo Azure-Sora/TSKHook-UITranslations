@@ -1,0 +1,75 @@
+<Window x:Class="TSKHook.Workbench.Desktop.LocalLabelsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="本地修词 · TSKHook" Background="#F4F6FB" Foreground="#182643"
+        Width="862" Height="570" MinWidth="680" MinHeight="460"
+        FontFamily="Microsoft YaHei UI" FontSize="14"
+        WindowStartupLocation="CenterOwner" UseLayoutRounding="True">
+  <Window.InputBindings>
+    <KeyBinding Key="S" Modifiers="Control" Command="Save"/>
+  </Window.InputBindings>
+  <Window.CommandBindings>
+    <CommandBinding Command="Save" Executed="Save_Executed"/>
+  </Window.CommandBindings>
+  <Border Background="#F4F6FB" Padding="22,18">
+  <DockPanel>
+    <StackPanel DockPanel.Dock="Top" Margin="0,0,0,14">
+      <DockPanel>
+        <Border DockPanel.Dock="Right" Padding="12,5" CornerRadius="12" Background="#E7EEFF" VerticalAlignment="Center">
+          <TextBlock Foreground="#3459D6" Text="仅在本机生效"/>
+        </Border>
+        <TextBlock FontSize="23" FontWeight="SemiBold" Text="本地修词"/>
+      </DockPanel>
+      <TextBlock Margin="0,8,0,0" TextWrapping="Wrap" Foreground="#425371" LineHeight="22"
+                 Text="填写完整的日文或当前显示的中文。相同的单行文字会一起替换，数字和符号请保留原样。"/>
+      <TextBlock TextWrapping="Wrap" Foreground="#425371" LineHeight="22"
+                 Text="在游戏中按 F1 开启本地预览，保存后约两秒自动刷新。删除对应行并保存即可还原。"/>
+    </StackPanel>
+    <StackPanel DockPanel.Dock="Bottom" Margin="0,12,0,0">
+      <TextBlock x:Name="Status" TextWrapping="Wrap" Margin="0,0,0,12" Foreground="#4B5D7C"/>
+      <DockPanel>
+        <StackPanel DockPanel.Dock="Right" Orientation="Horizontal">
+          <Button Content="关闭" Click="Close_Click"/>
+          <Button Content="保存修改" Style="{StaticResource Primary}" Command="Save" ToolTip="Ctrl + S" Margin="0"/>
+        </StackPanel>
+        <StackPanel Orientation="Horizontal">
+          <Button Content="添加一行" Click="Add_Click"/>
+          <Button Content="删除选中行" Click="Delete_Click" x:Name="DeleteButton"/>
+        </StackPanel>
+      </DockPanel>
+      <TextBlock x:Name="Location" Foreground="#657798" FontSize="12" Margin="0,14,0,0" TextTrimming="CharacterEllipsis"/>
+    </StackPanel>
+    <Border BorderThickness="1" Background="White" BorderBrush="#DCE3F0" CornerRadius="6" Padding="1">
+      <Grid>
+        <DataGrid x:Name="Table" AutoGenerateColumns="False" CanUserAddRows="False" CanUserDeleteRows="False"
+                  CanUserReorderColumns="False" CanUserSortColumns="False" HeadersVisibility="Column"
+                  SelectionMode="Extended" SelectionUnit="FullRow" SelectionChanged="SelectionChanged"
+                  BorderThickness="0" Background="White" GridLinesVisibility="All" RowHeight="38"
+                  VerticalGridLinesBrush="#E1E7F2" HorizontalGridLinesBrush="#EBEFF6" AlternatingRowBackground="#FAFBFF">
+          <DataGrid.Resources>
+            <Style TargetType="DataGridColumnHeader">
+              <Setter Property="FontWeight" Value="SemiBold"/><Setter Property="Padding" Value="12,10"/>
+              <Setter Property="Foreground" Value="#364C72"/><Setter Property="Background" Value="#EBF0FB"/>
+            </Style>
+            <Style x:Key="Display" TargetType="TextBlock">
+              <Setter Property="VerticalAlignment" Value="Center"/><Setter Property="Padding" Value="10,0"/>
+              <Setter Property="TextTrimming" Value="CharacterEllipsis"/>
+              <Setter Property="ToolTip" Value="{Binding Text, RelativeSource={RelativeSource Self}}"/>
+            </Style>
+          </DataGrid.Resources>
+          <DataGrid.Columns>
+            <DataGridTextColumn Width="*" Header="日文原文或现有中文" ElementStyle="{StaticResource Display}"
+                                Binding="{Binding Source, UpdateSourceTrigger=PropertyChanged}"/>
+            <DataGridTextColumn Width="*" Header="改成" ElementStyle="{StaticResource Display}"
+                                Binding="{Binding Target, UpdateSourceTrigger=PropertyChanged}"/>
+          </DataGrid.Columns>
+        </DataGrid>
+        <StackPanel x:Name="Hint" IsHitTestVisible="False" VerticalAlignment="Center" HorizontalAlignment="Center">
+          <TextBlock TextAlignment="Center" FontSize="16" FontWeight="SemiBold" Text="添加一行，写下想修改的文字"/>
+          <TextBlock TextAlignment="Center" Foreground="#657798" Margin="0,9,0,0" Text="例如，把「自选类别」改成「自选分类」"/>
+        </StackPanel>
+      </Grid>
+    </Border>
+  </DockPanel>
+  </Border>
+</Window>

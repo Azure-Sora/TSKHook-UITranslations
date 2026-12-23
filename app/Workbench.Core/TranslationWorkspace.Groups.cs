@@ -45,13 +45,27 @@ public sealed partial class TranslationWorkspace
                 var ready = group.Where(TranslationGroups.IsReady).ToArray();
                 var texts = ready.Select(x => x.Translation).Distinct(StringComparer.Ordinal).ToArray();
                 if (texts.Length != 1 || ready.Any(x => ValidationRules.Check(x).Count != 0)) continue;
-                foreach (var row in group.Where(x => !x.Protected && x.Status is "new" or "stale"))
+                foreach (var row in group.Where(x => !x.Protected && x.Status is "new" or "stale" &&
+                    !MainQuestNames.Applies(x) && !HomeNames.Applies(x)))
                 {
                     var next = row.Copy(); next.Translation = texts[0]; next.Status = "translated";
                     changes.Add(next);
                 }
             }
             var alreadyChanged = changes.Select(x => x.Key).ToHashSet();
+            MainQuestNames? quests = null;
+            HomeNames? home = null;
+            foreach (var row in entries.Values.Where(x => x.Status == "new" && !alreadyChanged.Contains(x.Key)))
+            {
+                var map = MainQuestNames.Applies(row);
+                if (!map && !HomeNames.Applies(row)) continue;
+                var next = row.Copy();
+                var reused = map ? (quests ??= new MainQuestNames(entries.Values)).TryReuse(next) :
+                                   (home ??= new HomeNames(entries.Values)).TryReuse(next);
+                if (!reused) continue;
+                next.Status = "translated";
+                changes.Add(next);
+            }
             foreach (var family in entries.Values.Where(x => NumberedNames.Template(x) != null).GroupBy(NumberedNames.FamilyKey))
             {
                 var ready = family.Where(TranslationGroups.IsReady).ToArray();

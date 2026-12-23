@@ -4,7 +4,7 @@
     <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="*"/><RowDefinition Height="112"/></Grid.RowDefinitions>
     <Border Background="White" Padding="24,18" BorderBrush="#E0E6EF" BorderThickness="0,0,0,1">
       <DockPanel>
-        <Border DockPanel.Dock="Right" Background="#EAF0FF" CornerRadius="12" Padding="12,6" VerticalAlignment="Center"><TextBlock Text="维护者工作台 · 0.5.2" Foreground="#3459D6"/></Border>
+        <Border DockPanel.Dock="Right" Background="#EAF0FF" CornerRadius="12" Padding="12,6" VerticalAlignment="Center"><TextBlock Text="维护者工作台 · 0.6.0" Foreground="#3459D6"/></Border>
         <StackPanel><TextBlock Text="TSKHook  /  翻译工作台" FontSize="23" FontWeight="SemiBold"/><TextBlock Text="收集新文本，处理需要你判断的内容，再发布给所有玩家。" Margin="0,5,0,0" Foreground="#748098"/></StackPanel>
       </DockPanel>
     </Border>
@@ -115,7 +115,20 @@
         <Grid Margin="24"><Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="*"/></Grid.RowDefinitions>
           <TextBlock Text="先在本机确认，再让玩家获取更新" FontSize="19" FontWeight="SemiBold"/>
           <WrapPanel Grid.Row="1" Margin="0,18,0,14"><TextBlock Text="版本" VerticalAlignment="Center" Margin="0,0,8,0"/><TextBox x:Name="Version" Width="190" Margin="0,0,18,0"/><TextBlock Text="GitHub 仓库" VerticalAlignment="Center" Margin="0,0,8,0"/><TextBox x:Name="Repository" Width="320" Text="Azure-Sora/TSKHook-UITranslations"/></WrapPanel>
-          <StackPanel Grid.Row="2"><WrapPanel><Button Content="生成技能正式文本" Click="GenerateSkills_Click"/><Button Content="编译并检查" Click="Compile_Click"/><Button Content="安装到本机预览" Click="Preview_Click"/><Button Content="发布翻译更新…" Style="{StaticResource Primary}" Click="Publish_Click"/><Button Content="打开输出目录" Click="OpenPackage_Click"/></WrapPanel><TextBlock Text="编译时自动补齐技能正式文本：去掉已翻译升级预览的 color 标签，保留原数值，不推算未捕获等级。预览后在游戏 F1 设置中开启“本地预览模式”。" Foreground="#748098" TextWrapping="Wrap" Margin="0,12,0,14"/></StackPanel>
+          <StackPanel Grid.Row="2">
+            <WrapPanel>
+              <Button Content="生成技能正式文本" Click="GenerateSkills_Click"/>
+              <Button Content="编译并检查" Click="Compile_Click"/>
+              <Button Content="安装文字预览" Click="Preview_Click"/>
+              <Button Content="安装图片预览" Click="PreviewImages_Click"/>
+              <Button Content="安装剧情人名" Click="PreviewNames_Click" ToolTip="将工作目录的 TskNames.json 安装为 story_preview/names.json，替换原人名预览"/>
+              <Button Content="本地修词…" Click="LocalLabels_Click" ToolTip="修改这台电脑上的界面用词，不写入共享词库"/>
+              <Button Content="导出中文手册…" Click="ExportHandbook_Click" ToolTip="将帮助文章导出成可离线搜索的 HTML 文件"/>
+              <Button Content="发布翻译更新…" Style="{StaticResource Primary}" Click="Publish_Click"/>
+              <Button Content="打开输出目录" Click="OpenPackage_Click"/>
+            </WrapPanel>
+            <TextBlock Text="编译时自动生成去除颜色标签的技能说明，保留原数值。插件 1.8.0 在 F1 开启本地预览后，文字、图片和剧情人名可独立安装，约每两秒检查变更。F10 可手动重载。" Foreground="#748098" TextWrapping="Wrap" Margin="0,12,0,14"/>
+          </StackPanel>
           <TextBox Grid.Row="3" x:Name="PackageSummary" IsReadOnly="True" AcceptsReturn="True" TextWrapping="Wrap" VerticalContentAlignment="Top" VerticalScrollBarVisibility="Auto" Background="#F7F9FC" Text="编译后显示条目数、校验结果和包版本。发布前可在这里检查本次结果。"/>
         </Grid>
       </TabItem>

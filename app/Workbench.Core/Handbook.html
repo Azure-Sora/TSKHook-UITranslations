@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>闪耀☆星骑士 · 中文手册</title>
+<style>
+:root{--ink:#1d3152;--blue:#234faa;--line:#dce5f3;--mid:#526789;--paper:#fff;--sky:#f3f7fd;--accent:#1e56b8;--top:78px;scroll-padding-top:calc(var(--top) + 25px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--sky);color:var(--ink);font:16px/1.8 "Microsoft YaHei UI","PingFang SC","Noto Sans CJK SC",sans-serif;overflow-wrap:anywhere}
+a,button{color:var(--blue);text-decoration:none;transition:background .15s ease}
+a:hover{text-decoration:underline}
+button,input{font:inherit}
+button{cursor:pointer;background:white;border:1px solid var(--line);border-radius:10px;padding:6px 14px;white-space:nowrap}
+button:hover{background:#edf5ff}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #729bfc;outline-offset:3px}
+#top{position:sticky;top:0;background:#fff;box-shadow:0 1px 0 var(--line);z-index:3}
+.bar,.reader{max-width:1450px;margin:0 auto;padding:0 40px}
+.bar{height:var(--top);display:flex;align-items:center;gap:24px}
+.brand{display:flex;align-items:center;gap:13px;color:#183367;font-weight:700;font-size:20px;line-height:1.3;letter-spacing:.05em;flex-shrink:0}
+.brand:hover{text-decoration:none}
+.brand small{display:block;font-size:12px;color:var(--mid);font-weight:500;letter-spacing:.1em;margin-top:4px}
+.star{position:relative;display:grid;place-items:center;background:linear-gradient(140deg,#3466df,#26479f);border-radius:16px 4px;width:43px;height:43px;color:#fff;line-height:1;font:30px/1 Georgia}
+.star::after{content:"✦";position:absolute;right:-5px;top:-9px;color:#eda91f;font-size:20px}
+.search{position:relative;flex:1;max-width:535px;margin:auto;display:none}
+#search{background:#f3f6fc;border:1px solid #d9e4f5;width:100%;padding:9px 85px 9px 43px;border-radius:11px;font-size:15px;color:var(--ink)}
+.search::before{content:"";position:absolute;left:17px;top:15px;width:11px;height:11px;border-radius:50%;border:2px solid #6d80a3}
+.search::after{content:"";position:absolute;left:28px;top:29px;width:7px;height:2px;transform:rotate(45deg);background:#6d80a3}
+.search kbd{position:absolute;top:12px;right:12px;background:#fff;border-radius:5px;color:var(--mid);border:1px solid #d9e3f3;padding:2px 7px;font:12px/1.4 Consolas,monospace;pointer-events:none}
+#search:focus~kbd{display:none}
+#search:focus{padding-right:14px}
+#tools{display:none;align-items:center;gap:17px;color:var(--mid);font-size:14px}
+#drawer,#side,#outline,#pages,.compact{display:none}
+.enhanced #tools,.enhanced .search{display:flex}
+.reader{padding-top:28px;padding-bottom:70px}
+main{min-width:0;max-width:880px;margin:auto}
+.enhanced .reader{display:grid;align-items:start;gap:30px;grid-template-columns:267px minmax(0,1fr) 205px}
+.enhanced main{width:100%}
+.enhanced #side,.enhanced #outline{display:block;position:sticky;top:calc(var(--top) + 28px);overflow:auto;max-height:calc(100vh - var(--top) - 48px);scrollbar-color:#c3d1e9 transparent;scrollbar-width:thin}
+#side{padding-right:9px;padding-bottom:24px}
+details{border-bottom:1px solid var(--line);padding:4px 0 5px}
+details[open]{padding-bottom:10px}
+summary{list-style:none;display:flex;gap:9px;align-items:center;cursor:pointer;font-size:15px;color:#283d62;font-weight:650;line-height:1.5;padding:11px 7px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";margin:0 3px 0 auto;border-right:1.5px solid #8294ae;border-bottom:1.5px solid #8294ae;width:6px;height:6px;transform:rotate(45deg)}
+details[open] summary::after{transform:rotate(225deg)}
+summary small{font:12px/1 Consolas,monospace;letter-spacing:.02em;color:#5778ad}
+#side a,#outline a{display:block;font-size:14px;line-height:1.6;letter-spacing:.02em;border-radius:8px;padding:8px 9px 8px 32px;color:#40597f}
+#side a:hover,#outline a:hover{background:#eaf1fd;text-decoration:none}
+#side [aria-current],#outline [aria-current]{background:#e0ebff;color:var(--accent);font-weight:700;position:relative}
+#side [aria-current]::before{content:"";width:4px;position:absolute;left:9px;top:10px;bottom:10px;background:#416fdf;border-radius:9px}
+#outline{padding:10px 0 0 4px}
+#outline h2{font-size:13px;margin:0 0 14px;color:#516a92;letter-spacing:.12em}
+#outline a{font-size:13px;padding:7px 12px;border-left:2px solid #d7e1f1;border-radius:0}
+#outline [aria-current]{border-color:#4876da}
+#outline .toplink{margin-top:18px;border:0;color:#315caa}
+article,.results{border:1px solid var(--line);border-radius:20px;background:var(--paper);box-shadow:0 7px 26px #293d7208;overflow:hidden}
+article+article{margin-top:28px}
+article header{padding:29px clamp(26px,3.6vw,55px) 25px;position:relative;overflow:hidden;isolation:isolate;border-bottom:1px solid #dbe6fa;background:linear-gradient(113deg,#edf6ff,#e4edff 75%,#e7e5ff)}
+article header::after,article header::before{content:"";position:absolute;pointer-events:none;z-index:-1;border:1px solid #ffffffcf;width:360px;height:109px;top:23px;right:-93px;transform:rotate(-24deg);border-radius:50%}
+article header::before{transform:rotate(32deg);top:82px;right:-116px}
+.category{color:#406192;font-size:13px;font-weight:700;letter-spacing:.1em}
+.category::after{content:"✦";color:#f3b32c;position:absolute;right:10%;top:25%;font:34px/1 Georgia;text-shadow:38px -21px 0 #fff,-66px 35px 0 #fff}
+h1{font-size:clamp(25px,2.45vw,36px);line-height:1.35;letter-spacing:.025em;margin:6px 0;color:#17366c}
+[lang=ja]{color:#566d91;font-size:13px}
+.copy{padding:26px clamp(26px,3.6vw,55px) 32px}
+h3,h4{line-height:1.48}
+h3{font-size:21px;margin:32px 0 14px;padding-bottom:9px;border-bottom:1px solid var(--line);color:#173d7d}
+h4{font-size:17px;margin:23px 0 8px;color:#23539e}
+.copy>:first-child{margin-top:0}
+p{margin:0 0 .85em;line-height:1.95;text-wrap:pretty}
+p.term{margin-bottom:9px}
+strong{color:#23539e}
+.note{border-left:3px solid #e49a34;background:#fff7e8;color:#70461a;padding:11px 16px;border-radius:0 9px 9px 0;font-size:.94em}
+footer{color:#647693;font-size:13px;text-align:center;line-height:1.7;margin:26px 8px}
+.enhanced article,.enhanced section>h2,.enhanced section,.enhanced .searching #pages{display:none}
+.enhanced section.active,.enhanced article.active{display:block;margin:0}
+.enhanced #pages{display:flex;gap:14px;margin-top:18px}
+#pages a{flex:1;display:block;border:1px solid var(--line);background:#fff;padding:12px 20px;border-radius:13px;font-size:15px;font-weight:600}
+#pages a:hover{text-decoration:none;background:#f8fbff;border-color:#90b3f1}
+#pages a.next{text-align:right}
+#pages small{display:block;color:var(--mid);font-weight:400}
+.results{padding:28px clamp(22px,3vw,46px)}
+.results h2{font-size:21px;display:flex;align-items:center;justify-content:space-between;margin:0 0 12px}
+.results button{font-size:14px}
+.results a{display:block;padding:17px 3px;border-top:1px solid var(--line);font-weight:700;color:#144fba}
+.results p{margin:4px 0 0;line-height:1.8;font-weight:400;color:#41587a;font-size:15px}
+.results a:hover{text-decoration:none;background:#f7faff}
+mark{background:#ffe8aa;color:#412d0b;border-radius:3px}
+@media(max-width:1200px){.enhanced .reader{grid-template-columns:248px minmax(0,1fr);gap:20px}.enhanced #outline{display:none}.bar,.reader{padding-left:24px;padding-right:24px}}
+@media screen and (max-width:1200px){
+ .compact{display:block;padding:4px 18px;background:#f6f9ff}
+ .compact a{display:block;padding:5px 10px;font-size:14px}
+}
+@media(max-width:810px){
+ :root{--top:112px}
+ .bar,.reader{padding-left:14px;padding-right:14px}
+ .bar{display:grid;grid-template-columns:auto 1fr auto;grid-template-rows:auto auto;gap:5px 14px;padding-top:8px;padding-bottom:9px}
+ .brand{font-size:17px;gap:9px}.star{width:29px;height:29px;font-size:21px;border-radius:10px 3px}.brand small,.search kbd,#stats{display:none}
+ #tools button,#drawer{font-size:14px;padding:5px 10px}
+ .enhanced #drawer{display:block}.search{max-width:none;width:100%;grid-column:1/-1;grid-row:2}#search{padding-right:12px;font-size:16px}
+ .enhanced .reader{display:block;padding-top:14px}
+ .enhanced #side{display:none;position:fixed;top:var(--top);left:0;bottom:0;max-height:none;z-index:2;max-width:94%;background:#fff;width:300px;padding:13px 18px;box-shadow:10px 14px 40px #20386433}
+ .enhanced #side.open{display:block}article header,.copy{padding:22px}#pages a{padding:10px}
+ .category::after{display:none}
+}
+@media print{
+ :root{--top:0px}
+ body{font:11pt/1.6 sans-serif;color:#111;background:white}
+ .enhanced #top,.enhanced #side,.enhanced #outline,.enhanced #pages,#top,.results,footer{display:none!important}
+ .reader,.enhanced .reader,.enhanced section,.enhanced section>h2,.enhanced article,article,main{display:block!important;margin:0;padding:0;max-width:none;border:0;box-shadow:none;overflow:visible}
+ article header,.copy,.note{background:white;padding:0}.category,[lang=ja],article header::before,article header::after{display:none}
+ section:not(:first-child){break-before:page}h2,h3,h4,article header{break-after:avoid}p{orphans:2;widows:2}
+}
+</style>
+<body>
+<header id="top"><div class="bar">
+<button id="drawer" aria-controls="side" aria-expanded="false">目录</button>
+<a class="brand" href="#"><span class="star" aria-hidden="true">✦</span><span>闪耀☆星骑士<small>中文手册</small></span></a>
+<label class="search"><input type="search" id="search" autocomplete="off" placeholder="搜索机制、道具、日文标题…" aria-label="搜索全部文章" maxlength="100"><kbd>Ctrl K</kbd></label>
+<div id="tools"><span id="stats"></span><button id="print">打印全册</button></div>
+</div></header>
+<div class="reader">
+<nav id="side" aria-label="手册目录"></nav>
+<main>
+<div id="results" class="results" hidden></div>
+<div id="book">
+<!--ARTICLES-->
+</div>
+<nav id="pages" aria-label="翻页"></nav>
+<footer>闪耀☆星骑士 · 非官方中文手册<br>内容来自本地帮助译文，活动条件与数值请以当前游戏内说明为准。</footer>
+</main>
+<nav id="outline" aria-label="本篇目录"></nav>
+</div>
+<script>
+(() => {
+"use strict";
+const $ = s=>document.querySelector(s);
+const book=$("#book"), side=$("#side"), pages=$("#pages"), outline=$("#outline");
+const search=$("#search"), results=$("#results"), drawer=$("#drawer");
+const articles=Array.from(book.querySelectorAll("article"));
+const make=(parent,tag,text,cls)=>{
+    const el=document.createElement(tag);
+    if(text)el.textContent=text;
+    if(cls)el.className=cls;
+    parent.appendChild(el);
+    return el;
+};
+const link=(parent,id,title,cls)=>{
+    const el=make(parent,"a",title,cls);
+    el.href="#"+id;
+    return el;
+};
+const title=a=>a.querySelector("h1").textContent;
+const category=a=>a.querySelector(".category").textContent;
+const nav=new Map();
+for(const group of book.children){
+    const menu=make(side,"details");
+    const label=make(menu,"summary");
+    make(label,"small",group.dataset.number);
+    label.append(group.querySelector("h2").textContent);
+    for(const article of group.querySelectorAll("article"))
+    {
+        nav.set(article,link(menu,article.id,title(article)));
+        const headings=article.querySelectorAll("h3");
+        if(headings.length>1){
+            const compact=make(article,"details","","compact");
+            make(compact,"summary","本篇目录");
+            for(const h of headings)link(compact,h.id,h.textContent);
+            article.querySelector("header").after(compact);
+        }
+    }
+}
+$("#stats").textContent=book.children.length+" 章 · "+articles.length+" 篇";
+$("#print").onclick=()=>window.print();
+function toggle(state){
+    side.classList.toggle("open",state);
+    drawer.setAttribute("aria-expanded",String(state));
+}
+drawer.onclick=()=>toggle(!side.classList.contains("open"));
+document.addEventListener("pointerdown",e=>{
+    if(!side.contains(e.target)&&!drawer.contains(e.target))toggle(false);
+});
+let sections=[], active;
+function progress(){
+    if (!sections.length || !results.hidden) return;
+    const top=$("#top").getBoundingClientRect().bottom+55;
+    let pick = sections[0];
+    for (const row of sections) if(row.h.getBoundingClientRect().top<=top)pick=row;
+    if(window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-2)
+        pick=sections[sections.length-1];
+    for(const row of sections) {
+        if(row===pick)row.a.setAttribute("aria-current","location");
+        else row.a.removeAttribute("aria-current");
+    }
+}
+function show(hash,scroll=true){
+    toggle(false);
+    results.hidden=true;
+    results.textContent="";
+    document.querySelector("main").classList.remove("searching");
+    search.value="";
+    const tgt=document.getElementById(hash.slice(1));
+    const article=(tgt&&tgt.closest("#book article"))||articles[0];
+    for(const el of book.querySelectorAll("details[open]"))el.open=false;
+    if(active){
+        active.classList.remove("active");
+        active.parentElement.classList.remove("active");
+        nav.get(active).removeAttribute("aria-current");
+    }
+    active=article;
+    article.parentElement.classList.add("active");
+    article.classList.add("active");
+    const entry=nav.get(article);
+    entry.parentNode.open=true;
+    entry.setAttribute("aria-current","page");
+    document.title=title(article)+" · "+category(article)+" | 星骑士中文手册";
+    const pos=articles.indexOf(article);
+    pages.textContent="";
+    function nextPage(a,dir,label){
+        if(!a)return;
+        const btn=link(pages,a.id,"",dir);
+        make(btn,"small",label+"　"+category(a));
+        btn.append(title(a));
+    }
+    nextPage(articles[pos-1],"prev","← 上一篇");
+    nextPage(articles[pos+1],"next","下一篇 →");
+    outline.textContent="";
+    make(outline,"h2","本篇目录");
+    sections=Array.from(article.querySelectorAll("h3"),h=>({h,a:link(outline,h.id,h.textContent)}));
+    if(!sections.length)link(outline,article.id,title(article));
+    link(outline,article.id,"↑ 回到开头","toplink");
+    if(scroll){
+        if(tgt && tgt.tagName==="H3")tgt.scrollIntoView({block:"start"});
+        else window.scrollTo(0,0);
+    }
+    const r=entry.getBoundingClientRect(),s=side.getBoundingClientRect();
+    if(r.top<s.top || r.bottom>s.bottom)side.scrollTop+=r.top-s.top-50;
+    progress();
+}
+const lower=t=>t.normalize("NFKC").toLowerCase();
+const searchIndex=articles.map(a=>({
+    a,heading:lower(category(a)+" "+title(a)+" "+a.querySelector("[lang=ja]").textContent),
+    lines:[...a.querySelector(".copy").children].map(el=>({el,text:el.textContent,normalized:lower(el.textContent)}))
+}));
+function find(){
+    const q=lower(search.value.trim());
+    if(!q){show(location.hash);return;}
+    toggle(false);
+    const hits=[];
+    for(const item of searchIndex){
+        const {a,lines,heading}=item;
+        const text=lines.find(line=>line.normalized.includes(q));
+        const inTitle=heading.includes(q);
+        if(!text&&!inTitle)continue;
+        const row=text||lines[0];
+        let el=row.el;
+        while(el&&el.tagName!=="H3")el=el.previousElementSibling;
+        const where=!inTitle && el ? el.id : a.id;
+        const score=lower(title(a))===q ? 4 : inTitle ? 3 : row.el.tagName==="H3"?2:1;
+        hits.push({a,where,row,score});
+    }
+    hits.sort((a,b)=>b.score-a.score);
+    active.parentElement.classList.remove("active");
+    results.textContent="";
+    results.hidden=false;
+    outline.textContent="";
+    $("main").classList.add("searching");
+    const head=make(results,"h2",hits.length+" 篇相关内容");
+    const exit=make(head,"button","返回阅读");
+    exit.onclick=()=>show(location.hash);
+    if(!hits.length)make(results,"p","没有匹配的文章。试试更短的关键词，例如“眩晕”“附魔”或“LV强化”。");
+    for(const hit of hits){
+        const linkEl=link(results,hit.where,category(hit.a)+"　/　"+title(hit.a));
+        const s=hit.row.text, i=hit.row.normalized.indexOf(q);
+        const p=make(linkEl,"p");
+        const first=Math.max(0,i-30), last=Math.min(s.length,Math.max(82,i+q.length+45));
+        if(i<0)p.textContent=s.slice(0,82);
+        else{
+            p.append((first?"…":"")+s.slice(first,i));
+            make(p,"mark",s.slice(i,i+q.length));
+            p.append(s.slice(i+q.length,last));
+        }
+        if(last<s.length)p.append("…");
+    }
+    window.scrollTo(0,0);
+}
+document.addEventListener("click",e=>{
+    const a=e.target.closest("a");
+    if(!a||e.ctrlKey||e.altKey||e.shiftKey||e.metaKey||e.button!==0)return;
+    if(a.hash===location.hash){e.preventDefault();show(a.hash);}
+});
+search.addEventListener("input",e=>{if(!e.isComposing)find();});
+search.addEventListener("compositionend",find);
+document.addEventListener("keydown",e=>{
+    if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==="k"){
+        e.preventDefault();search.focus();search.select();
+    }else if(e.key==="Escape"){
+        if(!results.hidden)show(location.hash);
+        toggle(false);search.blur();
+    }else if(e.key==="Enter"&&document.activeElement===search&&!e.isComposing){
+        const first=results.querySelector("a");
+        if(first){search.blur();first.click();}
+    }
+});
+window.addEventListener("hashchange",()=>show(location.hash));
+window.addEventListener("scroll",progress,{passive:true});
+window.addEventListener("resize",progress);
+document.documentElement.classList.add("enhanced");
+show(location.hash,Boolean(location.hash));
+})();
+</script>
+</body>
+</html>

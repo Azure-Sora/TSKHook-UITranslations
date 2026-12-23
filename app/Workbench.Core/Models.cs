@@ -43,7 +43,10 @@ public sealed class CaptureRecord
 
 public sealed record ValidationIssue(string Key, string Kind, string Message, bool Fatal);
 public sealed record ImportResult(int Added, int Changed, int Reused, int Conflicts, int Read);
-public sealed record CompileResult(string AssetPath, int Entries, IReadOnlyList<ValidationIssue> Issues);
+public sealed record CompileResult(string AssetPath, int Entries, IReadOnlyList<ValidationIssue> Issues)
+{
+    public string MinimumPluginVersion { get; init; } = "1.4.3";
+}
 public sealed record PackageResult(string Directory, TranslationManifest Manifest, CompileResult Compilation);
 
 public sealed class ModelSettings
